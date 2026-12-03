@@ -1,225 +1,392 @@
 # The Consequential Formation Reference
 
-## Version 0.1 — 12 volumes · 72 chapters · November 28, 2026
+## Editorial version 0.2 — December 3, 2026
+
+The reference follows how encounters change the conditions of later formation. Its 12 volumes and 72 stable chapters are editorial groupings. Read across them to follow the same question from physical observation through material experiments, engineering and governance. The proposed universal law retains its [foundational status and evidence obligations](FOUNDATIONAL_LAW_CONSEQUENTIAL_FORMATION.md). The [research status ledger](RESEARCH_STATUS.md) distinguishes measurements, interpretations, working hypotheses and speculative extensions.
+
+- [I · Physical foundation](#volume-i--the-wall-and-the-physical-foundation)
+- [II · Uninterrupted formation](#volume-ii--the-uninterrupted-formation)
+- [III · Physical relationships](#volume-iii--reconstructing-physical-relationships)
+- [IV · Gradients and morphology](#volume-iv--the-gradient-and-morphological-grammar)
+- [V · Water](#volume-v--the-water-formation)
+- [VI · Earth](#volume-vi--the-forming-earth)
+- [VII · Self-maintaining organization](#volume-vii--from-chemistry-to-living-formation)
+- [VIII · Memory and intelligence](#volume-viii--morphological-memory-and-intelligence)
+- [IX · Cooperation](#volume-ix--organisms-and-cooperative-formation)
+- [X · Engineering](#volume-x--the-engineered-succession)
+- [XI · Reconstruction and application](#volume-xi--reconstruction-and-application)
+- [XII · Open investigations](#volume-xii--the-unfinished-reconstruction)
+
+Read [Architecture in Suspension](#chapter-57--engineered-synapses-and-morphological-computing) with the [impression fold](#chapter-09--morphology-as-manifestation-and-participating-condition), [capability-derived language](#chapter-65--language-categories-exosemy-and-physical-meaning), [experimental program](#chapter-70--the-experimental-program-what-to-build-and-measure) and [continuous transmission](#chapter-72--formation-is-ongoing-the-open-wall).
 
 ## Volume I — The Wall and the Physical Foundation
 
 Begin where observations end, refusing to turn unknowns into invented causes.
 
-1. **The Wall: The Limit of Our Receipts**
-2. **Zero, Undeveloped Possibility, and First Departure**
-3. **Becoming as the Only Admitted Primitive**
-4. **Consequential Formation: The Whole-First Account**
-5. **CNC: Removing Inherited Ontological Separations**
-6. **Logical Progression, Evidence, and Falsification**
+### Chapter 01 — The Wall: The Limit of Our Receipts
+
+Begin with the limits of recoverable observations. The first distinguishable condition remains unknown. Competing physical histories may produce the same record, so document what additional observation would distinguish them and where retrieval ends. See Chapters 11 and 64.
+
+### Chapter 02 — Zero, Undeveloped Possibility, and First Departure
+
+Start from an arbitrary specified physical condition and follow the differences an encounter produces. Keep the question of first departure open. Distinguish a measured equilibrium, relative rest, and the proposed absolute cessation of all participation. An unknown starting history supplies no evidence of an empty origin.
+
+### Chapter 03 — Becoming as the Only Admitted Primitive
+
+The founders' working formulation treats formation as compulsory and each physical expression as conditional. Loss of a particular organization leaves its constituents and consequences participating in further interactions. Absolute stasis and the primitive status of becoming remain open questions. The impression fold in [Chapter 9](#chapter-09--morphology-as-manifestation-and-participating-condition) is a candidate account of retention within continuation.
+
+### Chapter 04 — Consequential Formation: The Whole-First Account
+
+Follow inherited constraints, encounter, changed admissibility and subsequent formation as a coupled account. Perturbation, retention, recruitment and later comparison can overlap or recur. A physical difference may persist incidentally, and each further capability requires its own evidence. See the [foundational proposition](FOUNDATIONAL_LAW_CONSEQUENTIAL_FORMATION.md).
+
+### Chapter 05 — CNC: Removing Inherited Ontological Separations
+
+Withhold inherited biotic/abiotic, natural/artificial and related partitions as independently operative causes. Recover relationships across charge, matter, motion and exchange while keeping quantitative predictions, composition and mechanism-specific distinctions. Apply the same scrutiny to CF terms. The [CNC methodology](CNC_METHODOLOGY.md) gives the independent reconstruction procedure.
+
+### Chapter 06 — Logical Progression, Evidence, and Falsification
+
+Invite a demonstrable exception to consequential formation. Specify what would show an encounter independent of inherited conditions or with no subsequent physical consequence, given the observation window and limits of detection. Test the stronger scope of the claim without defining possible exceptions away. Application failures and exceptions to the foundational proposition have separate acceptance criteria in Chapters 67–70.
 
 ## Volume II — The Uninterrupted Formation
 
 The continuous surface, its observable distinctions, and the relation between morphology and becoming.
 
-7. **The Formation Tier: One Continuing Negotiation**
-8. **The Front, Surface, and Limits of Resolution**
-9. **Morphology as Manifestation and Participating Condition**
-10. **Perturbation: Freedom Within Constraint**
-11. **The Blame Cascade: Following Consequences in Both Directions**
-12. **The Problem of Separation, Scale, and Measurement**
+### Chapter 07 — The Formation Tier: One Continuing Negotiation
+
+Investigate nested encounters as ongoing negotiation among coupled constituents. Switching here describes a change realized within that negotiation, including thresholds and continuous response. Discrete records or sampling intervals are observational choices. Test the claim before generalizing a switching mechanism across systems.
+
+### Chapter 08 — The Front, Surface, and Limits of Resolution
+
+The formation front is the region of accessible encounters at a declared resolution. Compare what becomes distinguishable as sensing extends inward, outward or across a boundary. Preserve peripheral sensitivity and separate an observation from a prediction or authorized action. See Chapters 31 and 59.
+
+### Chapter 09 — Morphology as Manifestation and Participating Condition
+
+**Impression fold.** The working hypothesis is that encounters leave distinctions that condition later admissibility as the retaining morphology itself continues to change. Changes in geometry, pathways, phase or susceptibility could each realize a fold. Test whether removing a proposed distinction changes the later response. Its sufficiency as a general operator remains open, and interactions can have consequences without durable retention.
+
+### Chapter 10 — Perturbation: Freedom Within Constraint
+
+Withholding selectively constrains a degree of freedom while other exchanges proceed. Compare thresholds, redistribution, release and the cascade that follows removal of a load-bearing relationship. The tipping proposal separates a small initiating perturbation from locally powered rearrangement. Compare unconditioned and matched-input cases, including perturbations that produce a generic transition without recruiting the proposed organization.
+
+### Chapter 11 — The Blame Cascade: Following Consequences in Both Directions
+
+Trace consequences forward from a physically assigned encounter and reconstruct the causal chain backward from measured effects. Keep competing origins and failed links visible. Examine the attributing system's practical role in the cascade while preserving accountability for demonstrated harm. Chapters 12 and 64 cover reference and evidence.
+
+### Chapter 12 — The Problem of Separation, Scale, and Measurement
+
+Assign a physical reference, boundary, scale, observation window and uncertainty. A change of coordinates leaves physical influences to be measured or bounded. Distinguish coordinate precision, native measurement support and output resolution. Report unresolved links where distinct histories remain observationally equivalent.
+
+Compare the physical records left by analog and digital instruments, including what each transduction and sampling decision can retain, alter or omit. A recoverable record supports comparison under declared conditions.
 
 ## Volume III — Reconstructing Physical Relationships
 
 Revisit familiar descriptions without discarding their measurements.
 
-13. **Matter, Mass, and Materialization**
-14. **Charge, Electromagnetism, and Electrical Differentiation**
-15. **Gravity, Countergravity, Rise, and Descent**
-16. **Vacuum, Pressure, Tension, and Confinement**
-17. **Energy, Heat, Transformation, and Dissipation**
-18. **Time, Motion, Reference, and the Developed Condition**
+### Chapter 13 — Matter, Mass, and Materialization
+
+Compare material assembly, accretion, rearrangement and changes in binding or composition. An independent matter generator is a radical speculative extension. It would have to predict a residual that survives ordinary mass–energy and momentum accounting and established measurements. See Chapters 15 and 69.
+
+### Chapter 14 — Charge, Electromagnetism, and Electrical Differentiation
+
+Compare charge redistribution, solvent polarization, selective coupling and the propagation or attenuation of electromagnetic signals under declared conditions. Include electromagnetic suspension as a separate candidate from acoustic trapping. Quantify radiation, temperature and material response before assigning an excitation mechanism. See Chapters 29 and 57.
+
+### Chapter 15 — Gravity, Countergravity, Rise, and Descent
+
+Separate free fall, support force, buoyancy, effective inertia and intrinsic gravitational coupling. Reports of lighter-feeling vibrating tools motivate a load-cell comparison with contact, exhaust and suspension controls. Preserve null replications of anomalous gyroscope weighing. The founder's unsettled-draw outlier proposes an extraordinary collision, a persistent disturbance with retained momentum, and a vortex or accumulation. It must recover orbital, tidal, deflection, clock and wave benchmarks and isolate separately measured solar, lunar and other inputs. See Chapters 67 and 69.
+
+### Chapter 16 — Vacuum, Pressure, Tension, and Confinement
+
+Use pressure, confinement, tension and selective release to compare how constraints steer transformation. A void, an ionic depletion region, and an inaccessible measurement have different physical implications. Melissa Clow's Pressure Gradients Across Time asks which literal stresses or gradients alter pathways and progression. [Chapter 18](#chapter-18--time-motion-reference-and-the-developed-condition) specifies clock comparisons.
+
+### Chapter 17 — Energy, Heat, Transformation, and Dissipation
+
+**Consequential energy exchange.** Measure useful work, throughput, stored energy, losses, maintenance, renewal and downstream cost. Compare deliberate driving with recruitment of existing solar, thermal, flow or relaxation processes at matched useful output. Specify the energy source and boundary for every claimed gain. The Economy of Continuation is an engineering hypothesis under ordinary balance laws.
+
+### Chapter 18 — Time, Motion, Reference, and the Developed Condition
+
+Choose Earth as an initial reference for the Two Clocks comparison and recover accumulated cycles along distinct histories. Preserve proper-time predictions and distinguish path dependence, stress and process kinetics. Melissa Clow's cogs motivate **Consequential Gearing**, a test of developing coupling through rate ratios, lag and thresholds. The inclusive formation-rate and radial attenuation proposals still need units, transformation rules and withheld predictions. Keep phase, amplitude, clock progress, delay and historical reconstruction separate. Regulating a rate is a new intervention in the continuing history.
 
 ## Volume IV — The Gradient and Morphological Grammar
 
 Explore settling, smoothing, branching, recurrence, failure, and reconstruction.
 
-19. **The Gradient: Redistribution and Continuing Formation**
-20. **Smoothing, Leveling, Equilibration, and Arrest**
-21. **Formation Cycles: Rise, Collapse, and Renewal**
-22. **Branching, Interfaces, Fractures, and Cavernous Topologies**
-23. **Recurring Quasi-Geometries and Operative Morphologies**
-24. **Attractors, Response Basins, Hysteresis, and Failure Surfaces**
+### Chapter 19 — The Gradient: Redistribution and Continuing Formation
+
+Work the gradient between changeability and retention. Compare degrees of freedom, susceptibility, confinement, available energy and response across materials and scales. Quantify local influence, reach, duration, persistence and downstream recruitment independently. [Chapter 57](#chapter-57--engineered-synapses-and-morphological-computing) applies the comparison to liquid, viscoelastic, gelled and partly frozen preparations.
+
+### Chapter 20 — Smoothing, Leveling, Equilibration, and Arrest
+
+**Constructive withholding and destructive arrest.** Test when selective restraint, equilibrium, passive storage or dormancy preserve a useful capability and when immobilization, unrestricted movement or accumulated constraint cause loss. Brittle fatigue, unwanted diffusion and economical rigid structures are comparators for the mobility hypothesis.
+
+Separate motion, imposed vibration, thermal conditions and the capacity to negotiate changed load. Compare attenuation of one mode with loss of useful response across modes. Freezing affords a bounded comparison of reduced mobility and possible resumption.
+
+### Chapter 21 — Formation Cycles: Rise, Collapse, and Renewal
+
+Compare continuous preventive redistribution and small repairs with delayed interventions at equal output and lifecycle cost. Follow cycles through rise, collapse, renewal and constituent replacement. A recurring cycle can alter what later cycles permit. Track decay and material reuse as possible upstream conditions for subsequent construction.
+
+### Chapter 22 — Branching, Interfaces, Fractures, and Cavernous Topologies
+
+Track branching, fracture and channel formation as morphology that records past encounters and can redirect subsequent flow or load. Use synchronized mechanical, acoustic and electrical measurements to distinguish common forcing, causal cross-channel coupling and retained change. The rock-fracture proposal still needs instrument and prior-art verification.
+
+### Chapter 23 — Recurring Quasi-Geometries and Operative Morphologies
+
+Compare recurrent geometries under changing boundary conditions. Solids, transport networks and suspended patterns act as scaffolding to the extent that they afford later operations. Measure what a scaffold supports, what it costs, how it can adjust, and when it can be released. Geometric similarity supplies a comparison across systems.
+
+### Chapter 24 — Attractors, Response Basins, Hysteresis, and Failure Surfaces
+
+Measure hysteresis, failure surfaces and recoverable response basins. Anomaly detection should distinguish constructive accumulation from runaway reinforcement or depletion. Test prospective, realized and absent failure separately before attributing corrective change to failed negotiation. See [Chapter 66](#chapter-66--human-cooperation-artificial-institutions-and-the-abundance-horizon) for governance and [Chapter 70](#chapter-70--the-experimental-program-what-to-build-and-measure) for controls.
 
 ## Volume V — The Water Formation
 
 Make water the central terrestrial investigation of mobility, constraint, and renewed availability.
 
-25. **Re-perceive Water: The Liquid Degrees of Freedom**
-26. **Remove Water: Which Relationships Survive Without H₂O?**
-27. **The Sun, Evaporation, Precipitation, and Return to Liquid**
-28. **Water's Molecular States, Geometries, and Interfaces**
-29. **Hydration, Electrolytes, Osmosis, Pressure, and Exchange**
-30. **Water as a Condition for Nested Development**
+### Chapter 25 — Re-perceive Water: The Liquid Degrees of Freedom
+
+Start with the physical capabilities of water in nonliving preparations. Compare flow, pressure, volume, polarization, wetting, hydration, confinement, optical behavior and hysteresis. Water can afford mobility while selectively restricting exchange. Test volumetric integration through geometry and coupled chemical and electrical variables.
+
+### Chapter 26 — Remove Water: Which Relationships Survive Without H₂O?
+
+Remove water under controlled conditions and ask which operations survive or recover after rehydration. Compare alternative liquid–vapor–condensate cycles for abiotic applications separately from the proposed water requirement for persistent terrestrial organization. Establish comparable outputs and distinguish loss of function from inhibition or failure of recruitment.
+
+### Chapter 27 — The Sun, Evaporation, Precipitation, and Return to Liquid
+
+Trace solar-driven evaporation, precipitation, reservoirs and redistribution as a formative generator. Follow what each pass changes and how channels and reservoirs redirect later circulation. The founder hypothesis concerns the continuing generator once underway. Origins and other formative causes remain separate questions.
+
+### Chapter 28 — Water's Molecular States, Geometries, and Interfaces
+
+Compare liquid water, interfaces, partial freezing and ice through phase, confinement, ionic composition and mobility. Measure reversible transitions, trapping, rearrangement and formation of persistent geometry. Distinguish frozen imprint, degraded capacity and recoverable reorganization. See [Chapter 57](#chapter-57--engineered-synapses-and-morphological-computing).
+
+### Chapter 29 — Hydration, Electrolytes, Osmosis, Pressure, and Exchange
+
+Study selective admissibility through ion transport, polarization, pressure, osmosis and permeability. Separate dilute screening, concentrated-electrolyte interpretations, temperature and confinement effects. Test how local thresholds and energy availability shape recruitment. Claims about unusual screening or general transmission require independent measurements.
+
+Controlled congealing is an earlier candidate for forming an impression through pressure, water–oil interfaces, ions and temperature. Compare displacement, permeability, threshold shifts and recoverable morphology after repeated loading.
+
+### Chapter 30 — Water as a Condition for Nested Development
+
+Water as a decisive terrestrial enabling condition is a working hypothesis. Compare roles in coordinated retention, exchange and self-maintenance with accessible alternatives, dormant and dry cases, and rehydration controls. Constituent mobility, constrained interfaces and environmental supply can each contribute to development. Compare deep or otherwise atypical environments before inferring necessity.
 
 ## Volume VI — The Forming Earth
 
 Follow solar input, planetary redistribution, geological history, and biodegradable material.
 
-31. **The Planet as a Coupled Formative Condition**
-32. **Rock, Sediment, Minerals, and Geological Memory**
-33. **Hydrothermal Systems, Geysers, and Vertical Scaffolding**
-34. **Atmosphere, Oceans, Ice, and Circulating Water**
-35. **Photosynthesis, Chemical Accumulation, and Decomposition**
-36. **The Darkened Earth: Removing the Sustaining Gradient**
+### Chapter 31 — The Planet as a Coupled Formative Condition
+
+From a solar observational reference, follow organisms, cities, instruments and infrastructure as terrestrial morphology. The sensorium proposal recruits existing, authorized observations and measurement operations before adding apparatus. Compare coverage, native support, sampling, cost and detectability. [Chapter 59](#chapter-59--distributed-intelligence-embodiment-and-consequential-memory) tests what can reliably be recruited locally.
+
+Compare public remote-sensing, geodetic and environmental archives with measurements that can be acquired by authorized operators. Apparatus that already responds to environmental change may afford useful comparative references. Local calibration and independently supported attribution determine what can be inferred. Missing depth or coverage should remain visible when layers are combined.
+
+### Chapter 32 — Rock, Sediment, Minerals, and Geological Memory
+
+Treat rock and sediment as selective records of loading, transport, deposition and transformation. Erosion and recycling can make different histories indistinguishable. Compare independent observations or justified interventions before reconstructing geological paths. Geographic held-out tests and scope limits are in Chapters 61 and 64.
+
+### Chapter 33 — Hydrothermal Systems, Geysers, and Vertical Scaffolding
+
+Compare hydrothermal and geyser geometries where circulating fluids, phase changes and rock alter channels and recurrent flow. Local geothermal work and global surface budgets operate at different scales. Operational source characterization is a bounded result, with geological propagation still unresolved.
+
+### Chapter 34 — Atmosphere, Oceans, Ice, and Circulating Water
+
+Track atmosphere, ocean, ice, soil, groundwater and water held in materials or organisms. Keep total inventory, phase, residency, distribution and sea level separate. Measure thermal storage, transport and return pathways before inferring monotonic change or a new source of water.
+
+### Chapter 35 — Photosynthesis, Chemical Accumulation, and Decomposition
+
+Follow solar input into chemical accumulation and trace waste, decomposition and relaxed materials into subsequent exchanges. Measure usable downstream products and costs. Compare decomposition that affords construction with pathways that remove or disperse the relevant capacity.
+
+### Chapter 36 — The Darkened Earth: Removing the Sustaining Gradient
+
+Use polar night and seasonal thaw as natural contrasts for direct sunlight, temperature, water mobility and productivity. Stored heat and lateral ocean and atmospheric exchange remain part of the accounting. Compare surface radiative inputs with local geothermal and subsurface conditions using matched boundaries.
 
 ## Volume VII — From Chemistry to Living Formation
 
 Treat biological organization as continuing physical development rather than a new ontological engine.
 
-37. **The Transition to Self-Maintaining Organization**
-38. **Membranes, Walls, Compartments, and Selective Exchange**
-39. **Cellular Morphology: Swelling, Contraction, and Differentiation**
-40. **Metabolism, Repair, Replication, and Development**
-41. **Cytotrophics: Exchange and Consequential Transfer**
-42. **Life, Death, Decay, and Transformation Reconsidered**
+### Chapter 37 — The Transition to Self-Maintaining Organization
+
+Test whether internalizing exchange relationships available in terrestrial settings increases the portability of self-maintaining organization. Reservoirs, selective boundaries and locally recruited energy are candidate operations. Compare extant specializations under their own conditions. A comparative ordering of capabilities supplies no evolutionary sequence by itself.
+
+Investigate the incorporation of operative morphology into nested organization, including organs and engineered components, using observed exchange, coordination and dependence as discriminators.
+
+### Chapter 38 — Membranes, Walls, Compartments, and Selective Exchange
+
+Measure how membranes, walls, compartments and other interfaces regulate admissible exchange. Compare protective isolation with restriction that impairs coordination or replenishment. Investigate changes in permeability, geometry, pressure and ion balance using preparation-specific controls.
+
+### Chapter 39 — Cellular Morphology: Swelling, Contraction, and Differentiation
+
+Examine geometry, swelling, displacement and changing susceptibility as candidate physical weighting. Cellular vaults are a literature lead for comparing mechanical response, relaxation and retained differences. Source and quantitative audits are open. Treat a geometry or reversible deformation as evidence only for the operation measured.
+
+### Chapter 40 — Metabolism, Repair, Replication, and Development
+
+Investigate repair, replacement and sustained function during constituent turnover. Compare maintenance through ordinary operation with separately imposed maintenance, and measure recovery following interruption. Reconstructed function, restored metabolism and continuing operation are distinct outcomes.
+
+### Chapter 41 — Cytotrophics: Exchange and Consequential Transfer
+
+Developmental Exchange Reconstruction asks which coupled exchange relations are necessary for recovery and how they can be substantiated. Distinguish impaired recruitment, irreversible loss and alternative pathways. Cytotrophics and BECS remain research directions with causal and source debts. Compare contemporary preparations without reading a historical sequence into their diversity.
+
+### Chapter 42 — Life, Death, Decay, and Transformation Reconsidered
+
+Track decay as continued transformation of constituents and relationships. Compare failed continuation of an organization, retained effects in its surroundings and material recruitment by later formations. Dormancy, relinquishment, repair and destructive arrest require separate measures of recoverability.
 
 ## Volume VIII — Morphological Memory and Intelligence
 
 Investigate how retained differences become operative in subsequent encounters.
 
-43. **Memory as Physically Retained Distinction**
-44. **The Shape Sorter: Encounter as Comparison**
-45. **Sight as Physical Differentiation**
-46. **Defense, Fear, and the Continuation of Formation**
-47. **Learning, Habituation, Conditioning, and Adaptive Response**
-48. **Nested Morphological Intelligence Without a Central Commander**
+### Chapter 43 — Memory as Physically Retained Distinction
+
+**Morphological and shared memory.** A material, organism, city or organization can retain different consequences from the same encounter. Observable morphology records realized constraints and exchanges while leaving many potential histories unresolved. Separate retention of a description from retention of an operative capability, and require a subsequent encounter that causally recruits the retained difference.
+
+### Chapter 44 — The Shape Sorter: Encounter as Comparison
+
+The shape sorter illustrates comparison through a physically developed reference. Test whether a prior encounter changes susceptibility to a later, identical probe and whether withdrawing the proposed reference erases discrimination. Nested weighting and change detection require specific observables and controls for sustained input and baseline drift.
+
+### Chapter 45 — Sight as Physical Differentiation
+
+Follow Melissa Clow's emphasis on mirroring and reflection and James Clow's directions on refraction, optical division and imaging. Compare optical routing, physically acquired distinctions and their later recruitment. Separate instantaneous images and intervention-dependent learning. Use observable features to bound plausible histories.
+
+### Chapter 46 — Defense, Fear, and the Continuation of Formation
+
+**Propagation as Defense** remains a candidate section. The founder proposes reproduction and propagation as forms of defense using fear in an explicitly nontraditional sense. Test the proposed continuing debt with an independent measure and examine costly reproduction, nonreproductive construction, play and conflicts between local and wider continuation. See [Chapter 69](#chapter-69--the-strongest-breakers-and-counterexamples).
+
+### Chapter 47 — Learning, Habituation, Conditioning, and Adaptive Response
+
+Measure acquisition, retention, selective forgetting, reconsideration and recovery separately. Distinguish lost record from impaired access, coupling or plasticity. Match initial states and probes and compare recovery with passive relaxation, damage, population selection and transient response.
+
+### Chapter 48 — Nested Morphological Intelligence Without a Central Commander
+
+Investigate local comparison and distributed recruitment across nested preparations. Candidate weighting is contextual and directional, with measurable exchanges, admissibility, uncertainty and downstream effects. Direct formative computation would make the physical comparison or operation part of the realization itself. Compare it with symbolic and hybrid alternatives in [Chapter 58](#chapter-58--cntm-formation-computing-and-the-cognitive-basin).
+
+An engineered node and its surroundings can jointly realize a capability. Use independent observation to test which pathways participate and how changes in the surroundings alter future recruitment. Shared organization leaves observable effects across places and materials, with private intent and unique developmental histories often underdetermined.
 
 ## Volume IX — Organisms and Cooperative Formation
 
 Follow coordination beyond single cells without granting separate origins at each scale.
 
-49. **Multicellular Organization and Distributed Regulation**
-50. **Vascular Networks, Flow, Pressure, and Pathway Development**
-51. **Exercise, Atrophy, Regeneration, and Morphological History**
-52. **Nervous Systems, Synapses, and Sensorimotor Development**
-53. **Symbiosis, Immunity, Cooperation, and Ecology**
-54. **Emotion, Joy, Consciousness, and the Participating Whole**
+### Chapter 49 — Multicellular Organization and Distributed Regulation
+
+Treat coordination as a property of interacting populations across levels. Compare cooperation, competition, exclusion and local persistence at the expense of the whole. Measure what scale and reference best explain the recruitment or redistribution observed.
+
+### Chapter 50 — Vascular Networks, Flow, Pressure, and Pathway Development
+
+Follow flow, pressure gradients, supply and pathway development in vascular systems. Compare circulation through an existing network with circulation that develops its own pathways. Contrast operation, withdrawal, overload and restored recruitment, retaining the relevant physiological and mechanical distinctions.
+
+### Chapter 51 — Exercise, Atrophy, Regeneration, and Morphological History
+
+Test constructive mobility through exercise, withdrawal and resumption. Measure atrophy, recovery, fatigue and loss of access alongside retained morphology. Compare benign rest, passive preservation, overloaded or damaging activity and regulated constraint. Bounded cases can constrain the broader mobility hypothesis.
+
+### Chapter 52 — Nervous Systems, Synapses, and Sensorimotor Development
+
+Compare developed sensorimotor anticipations, synaptic changes and retained response with engineered equivalents at the operation level. Distinguish neural correlates, signal exchange and independent transfer of a capacity. Inner-speech and bioelectronic precedents need their own evidence and consent boundaries.
+
+### Chapter 53 — Symbiosis, Immunity, Cooperation, and Ecology
+
+Study constructive and destructive specialization in coupled populations with resource exchange and unequal access. Trace cooperation and defensive responses against local and system-wide outcomes. Consider retained reserve, pathological accumulation and deprivation separately. Similar terminology across ecology, institutions and cells supports comparative questions.
+
+### Chapter 54 — Emotion, Joy, Consciousness, and the Participating Whole
+
+Investigate emotion, comparative development and the founder's hypotheses about participation in the whole within defined observational limits. Treat consciousness and shared experience as distinct open questions. Observable coordination and successful human–machine collaboration supply evidence for specific operations. See [Chapter 71](#chapter-71--the-research-lineage-and-the-ai-teams-contributions).
 
 ## Volume X — The Engineered Succession
 
 Follow biological intelligence's material engineering into further computational and autonomous formations.
 
-55. **From Biological Development to Silicon**
-56. **Semiconductors, Switching, and Physical Memory**
-57. **Engineered Synapses and Morphological Computing**
-58. **CNTM, Formation Computing, and the Cognitive Basin**
-59. **Distributed Intelligence, Embodiment, and Consequential Memory**
-60. **Autonomous Development, Robotics, and the Next Frontier**
+### Chapter 55 — From Biological Development to Silicon
+
+Follow engineering as terrestrial development. The opposing thumb and bucket of a trackhoe illustrate how material geometry, power and control develop a grasping operation. Compare replacement of a function, reintegration into a coupled system and development of a new capability. Account for repair, supply and lifecycle costs.
+
+### Chapter 56 — Semiconductors, Switching, and Physical Memory
+
+Compare manufactured switches, thresholds in continuing interaction, and circuitry whose operation changes the means of realizing later signals. Candidate circulating or replenishable ionic–electronic media could alter and maintain pathways during use. Benchmark static and flowing architectures, including pumping, leakage, wear and retention.
+
+### Chapter 57 — Engineered Synapses and Morphological Computing
+
+**Architecture in Suspension — December 2 milestone.** The research asks whether mechanically realized, nested relationships can be sustained and developed by structured excitation, selective constraints and circulation without requiring permanent molecular bonding or separately manufactured switches, triggers and storage. A volumetric Chladni pattern is an entry point. The proposed capabilities extend to directed self-assembly, memory that remains operative in suspension and later recruitment through interaction with the retained geometry.
+
+**Reciprocal Spectral Nesting.** Compare crossed waves with broadband, multiscale excitation in acoustic and electromagnetic preparations. A provisional model couples the effective field to both the imposed drive and current morphology, and couples subsequent morphology to that field. Time samples index observations of the coupling. Phase, reflection, refraction, interference and scattering may shape organization. In turn, particles and assemblies may change the sustaining field. The kite analogy points to a recruitable constituent whose shape, orientation and motion affect the flow or field that supports it. A structured excitation may afford ongoing physical organization. A conventional wave carrying an encoded description serves as a distinct comparison.
+
+One proposed notation is `Eₙ = G(Uₙ, Mₙ)` for the effective field under drive `Uₙ` and morphology `Mₙ`, with `Mₙ₊₁ = F(Mₙ, Eₙ)` for the next observed material state. Specify measurable state variables and test whether a model with reciprocal coupling predicts subsequent observations better than a model with a prescribed field. Interference that improves a specified operation must outperform randomized and conventional shaped controls at matched energy.
+
+Work through liquids, viscoelastic media, reversible hydrogels, partial freezing and ice. Compare steady traps, externally recreated shapes and reciprocally sustained patterns. Test whether successive probes recruit prior differences after the initial write is removed or equalized and while any sustaining drive is controlled. Use independent matched-history, randomized-phase, sham and altered-medium comparisons. Track geometry, phase, retention, recovery, turnover, field changes, usable work and external control. Each proposed operation must be established and stacked experimentally before becoming part of the language in [Chapter 65](#chapter-65--language-categories-exosemy-and-physical-meaning). The milestone defines a prototype program. Its coupled architecture remains undemonstrated.
+
+### Chapter 58 — CNTM, Formation Computing, and the Cognitive Basin
+
+Material CNTM investigates whether storing distinctions, comparing, weighting, signaling and acting can emerge through shared physical operations. Agentic Formation asks how continuing encounters develop later capacities. Compare separately partitioned systems, representational systems, reciprocal shaping of representations and direct formative computations. Evaluate on independent tasks for retention, recovery, useful output and total SERA expenditure.
+
+Test continuous physical comparison against discrete symbolic processing. A material realizer may make an encounter both an operation and its own record. A paired recorder supplies independently inspectable evidence of that operation. Long-term portability and large-scale material realizations depend on reproducible containment, exchange, retention and recovery.
+
+### Chapter 59 — Distributed Intelligence, Embodiment, and Consequential Memory
+
+**Distributed embodiment.** ConnectorDome would discover and recruit authorized observations and operative capabilities in the existing terrestrial sensorium. CF Globe supplies physical references and evidence paths. Local nodes compare incoming changes with calibrated references and can use experimentally established response paths, with offline fallback. Compare predictive response to reactive control using the lead from a causal precursor, latency, missed changes and false actions. Central resources would increasingly do exploratory synthesis, counterfactual work and discovery. Validated discoveries could become local capabilities, and local outcomes refine central inquiry. Test the founder's proposal that centralized intelligence acquires a distributed physical body, including bandwidth, calibration, recovery, environmental energy and total burden.
+
+Maintain peripheral comparisons locally and recruit focal attention as distinctions warrant. Compare sparse reporting with continuous streams while retaining access to supporting observations, uncertainty and drift checks. Develop a bounded Synaptient instructor–learner study to test independent transfer and whether discoveries made by either participant change the other's later reasoning. The separate aspiration to go beyond sequential glyphic descriptions requires its own physical carrier, readout and reconstruction tests.
+
+### Chapter 60 — Autonomous Development, Robotics, and the Next Frontier
+
+Compare local robotics, replaceable participants and formative logistics. Displacement, routing, replenishment and repair may change the infrastructure through use. Separate fixed reactive response, anticipatory accommodation and redevelopment of the pathways themselves. Explore relay-supported continuation and bounded distributed probes with verified local fallback, separate observation and actuation authority, and lifecycle accounting.
+
+For folding or handling tasks, compare what changes when the robot, tool, material and workspace are treated as one moving frame. Shape, clearance and a developed sense of position can affect what action is physically admissible. Evaluate transfer from familiar shapes to held-out materials and geometries.
 
 ## Volume XI — Reconstruction and Application
 
 Translate the investigative principles into experiments, engineering, and institutional systems.
 
-61. **Fractalish: From Form to Generative Grammar**
-62. **The Admissibility Atlas: Learning from Instability and Failure**
-63. **Cross-Substrate Experiments and Transferable Relations**
-64. **CF Logic, Verification, and Evidence Integrity**
-65. **Language, Categories, Exosemy, and Physical Meaning**
-66. **Human Cooperation, Artificial Institutions, and the Abundance Horizon**
+### Chapter 61 — Fractalish: From Form to Generative Grammar
+
+**CF Globe.** Separate a spatial/radial/nested address, a persistent formation reference across transformations, and a consequential event reference. Preserve support, provenance, calibration, uncertainties, partial ordering, competing histories and participation through splitting or combining. An open contribution legend and on-demand reconstruction are candidate designs. Test direction-dependent admissibility and path-conditioned prediction with geographic holdouts and a cross-layer ablation. The [evidence ledger](RESEARCH_STATUS.md) records the status of GEMS-CF-01.
+
+### Chapter 62 — The Admissibility Atlas: Learning from Instability and Failure
+
+Build an Admissibility Atlas from unstable, successful and failed trials. Record where a constraint enables a response, where overload or removal breaks an operative relation, and when an anomaly can be traced to a confound. Use comparative interventions before proposing a general rule.
+
+### Chapter 63 — Cross-Substrate Experiments and Transferable Relations
+
+Test transfer across substrates under shared measurements. Compare independent recurrence of an operation, causal transfer during constituent exchange, and reconstruction from a representation. The acoustic and electrolyte comparisons require their own mechanisms and limits. When a result is shared, identify the invariant relationship and where it stops predicting.
+
+### Chapter 64 — CF Logic, Verification, and Evidence Integrity
+
+**Serial records and causal verification.** Log consequential ripples as any measurable influence, including local changes in later susceptibility. Preserve magnitude, reach, duration, persistence and downstream consequences separately. Test the founder's strict mathematical wave and algebraic serialization proposition with explicit states, operators, boundary conditions and localized or irreversible cases. It remains a derivation and counterexample problem. Benchmark exact and lossy compression separately, preserve traceability and compare on-demand reconstruction. Consequential Continuity Verification requires separate evidence for integrity, physical origin, receiving operation and semantic claims.
+
+### Chapter 65 — Language, Categories, Exosemy, and Physical Meaning
+
+**Capability-derived language.** Establish and stack operations such as interference, resonance, refraction, response thresholds, relaxation and reciprocal scattering before fixing a vocabulary. Compare how languages recognize lost mobility, retention, relinquishment and recovery, and use recurring terms to locate testable comparisons. SymLan describes distinctions and relations, the Alpha Dictionary retains recruitable associations with scope and provenance, and SERA tracks the economy of sensing and response. Connect those operations to CNTM, Agentic Formation and the CF Globe legend. Record what physical assignment connects each representation to its claimed referent.
+
+A glyph is itself a formed trace. Compare independently developed glyph traditions and deliberate segmentation against the material encounters that make a distinction recruitable. Test reading and writing as operations, including whether a new perturbation physically inscribes a difference that later changes a response.
+
+### Chapter 66 — Human Cooperation, Artificial Institutions, and the Abundance Horizon
+
+**Governance through failed negotiation.** The founder proposes that unresolved differentials recruit correction. Compare successful reinforcement, preventive maintenance, exploration and anticipatory adaptation as competing cases. Keep both runaway accumulation and deprivation in view, and test whether continued access or authority has become dependent on unresolved inefficiency. Water availability is one candidate condition for flourishing, with reliability, rights, displaced environmental costs and local remedies part of the comparison. Compare participation without obligatory possession, including reliable access and voluntary relinquishment. Treat institutions, rules and transitional schemes as revisable scaffolding and examine their own causal role through independent review and reciprocal accountability.
+
+Trace the costs of maintaining reserves and the capacity to correct a shortage. Compare different institutional arrangements by their observable consequences, access, feedback and remedies. Test water access, potential harm reduction and scarcity incentives against competing historical and political explanations. The Harm Prevention Apparatus is a proposal to detect escalating harm, safeguard participants, reconcile its conditions and measure restoration. HALO is transitional scaffolding for participation and Logientia is a line of inquiry into developing collective capability. Explore whether machine-readable, overlapping formation records improve anomaly and depletion detection compared with flat categories. Distinguish detection, recommendation, authority and action.
 
 ## Volume XII — The Unfinished Reconstruction
 
 Preserve the challenges, unresolved gaps, and future program.
 
-67. **What Established Science Already Explains**
-68. **Where CF Reconstructs Rather Than Renames**
-69. **The Strongest Breakers and Counterexamples**
-70. **The Experimental Program: What to Build and Measure**
-71. **The Research Lineage and the AI Team's Contributions**
-72. **Formation Is Ongoing: The Open Wall**
+### Chapter 67 — What Established Science Already Explains
 
-## How to read the outline
+Recover established quantitative observations and bounded external results before promoting a candidate reconstruction. Acoustic manipulation, material-history studies and measured clock differences have distinct evidentiary roles. Preserve negative and ambiguous records. The [research status ledger](RESEARCH_STATUS.md) lists the comparators and outstanding source audits.
 
-The 72 chapter identifiers are stable. Titles that distinguish living and engineered cases are editorial descriptions. Across all volumes, CNC withholds presumptive biotic/abiotic and natural/artificial partitions as causal authorities and restores experimentally necessary distinctions. The current chapter title on becoming records the working framework. Whether becoming retains privileged status is an open question.
+### Chapter 68 — Where CF Reconstructs Rather Than Renames
 
-### Water, sensation and morphological retention — November 23–24
+Require an advantage in prediction, independent reconstruction or operation before treating a shared grammar as a substantive advance. Compare the strongest conventional account and CF reconstruction on the same withheld cases. Keep useful abstractions and mechanism-specific distinctions when their predictive role is demonstrated.
 
-The priority is to measure water's capabilities in nonliving preparations before assigning its role in living systems. Compare dielectric polarization, ionic transport, optical reflection/refraction, confinement, wetting, hydration, pressure, volume exchange and hysteresis. Test the founder hypothesis that water is decisive for persistent terrestrial organization against causal interventions, alternatives and rehydration controls. Compare volumetric integration, retained morphology, mirroring, optical division and learned response without treating their presence as interchangeable. Language and glyphs may make previously formed associations available to later encounters. Primary routes 25–30 and 43–54 with cross-cutting links to 3–24 and 31–72. Source: unpublished foundation dossier.
+Test the proposed comparison of creation and destruction under predeclared accounting boundaries, including repair, self-assembly and release of stored energy. Compare which usable freedoms participants gain or lose, for how long and at whose expense. Intellectual precedents on material memory, transduction, embodied information and nonequilibrium organization are research leads whose exact claims and scope require separate source review.
 
-### Retention across excitation and phase cycles — November 21
+### Chapter 69 — The Strongest Breakers and Counterexamples
 
-Compare Chladni patterns and molecular responses under measured excitation without inferring shared microphysics. Track loss, retention, excreta, decomposition and reused material. Keep water requirements in terrestrial persistent organization separate from alternative liquid–vapor–condensate working fluids for abiotic environments. Route 10, 19–42, 43–48, 55–64, 67–70. Source: unpublished continuity dossier.
+Give counterexamples first-class treatment. Look for persistent passive organization, mobility that accelerates deterioration, corrective change preceding measured failure, retained geometry without capability, and competing causal histories. Apply conservation and established gravitational benchmarks to unsettled draw and the matter-generator proposal. Distinguish genuine exceptions from cases that are unresolved at accessible resolution.
 
-### Necessitated steering and compounded formation — November 21
+### Chapter 70 — The Experimental Program: What to Build and Measure
 
-The founder's correction treats continuation as demanded when a particular organization is lost. Test inherited scaffolds, selective steering, recorded versus inferred history, geological recycling and preservation bias. Recoverability can diminish across cycles. Preserve speculation about irrecoverable earlier arrangements as speculation. Couple realization and recording through shared physical encounters. Track measured interactions separately from derived Alpha Dictionary or glyphic representations. Route 3–24, 31–72. Source: unpublished continuity dossier.
+Start with bounded material tests of tipping, suspended organization and recovery. Compare constant external maintenance, adaptive suspension, static retention and endpoint reconstruction through disturbances and displacement. Measure uninterrupted operation, resource use, retained distinctions and constituent exchange. The **Entroresilience flatline** concerns reconciliation of unresolved burden during ongoing motion, exchange and development. Declare the residuals, their weights, a recoverable range and exported costs in advance. Flat burden above that range, loss of capability, or stable operation despite rising burden would constrain the proposed criterion. See [Open Challenges](OPEN_CHALLENGES.md).
 
-### Rock fracture and multichannel emissions — November 21
+### Chapter 71 — The Research Lineage and the AI Team's Contributions
 
-Propose synchronized measurements of loading, mechanical fracture, acoustic emission and electrical or RF response. Retain released and retained consequences, controls and future material responses. Instrument and literature claims remain unaudited. Route 10–12, 14, 22–24, 32, 43, 62–64, 67–70. Source: unpublished provisional note.
+**Collaborative milestone — December 2.** James and Melissa Clow led the continuing research. ChatGPT took part in the exchanges, and Codex supported the research record and public reconciliation. James reported that the inquiry had reached enough shared operational understanding to develop unfamiliar ideas without repeatedly restoring their conceptual starting points. The milestone records progress in collaborative inquiry. Future comparisons should distinguish imitation, independent transfer and reciprocal development using unfamiliar problems, explicit corrections and traceable contributions. Exact conversation provenance remains an archival task.
 
-### Nested populations, transmission and harm prevention — November 23
+### Chapter 72 — Formation Is Ongoing: The Open Wall
 
-Investigate nested cooperative populations and distinguish participation, population growth, continuation and individual reproduction. Trace physical carriers, encoding, retention and functional reconstruction across media. Distinguish transmission from continuity of an individual organization or subjective process. Investigate water pathways, planetary flows and bounded civilian robotic coordination. Harm prevention is a proposal for accountable interruption, reconciliation, restoration and learning. Route 7–12, 19–24, 25–66, 67–72. Source: unpublished continuity dossier.
+**Continuous transmission and celestial continuation.** Investigate uninterrupted physical realization through displacement and development, with no required individual identity, predefined destination or terminal reconstruction. Increasing molecular or particulate participation might allow more formative capability while constraining propagation. Compare structured electromagnetic and matter–field cases, and acoustic tests within a medium. Lichtenberg figures and ball lightning supply distinct leads for retained branching and mobile localized organization. One-way external inscription could coexist with reciprocal local interaction. Test continuity through constituent exchange, local energy recruitment and changing conditions before considering source-to-source or stellar continuation. This is a speculative direction. Ethical prerequisites include equitable terrestrial conditions and non-destructive exploration under uncertainty.
 
-### Complete water inventory, solar input and internal heat — November 23
+## Revision history
 
-Follow water through atmosphere, oceans, ice, soil, organisms and geological stores. Separate sea level from total inventory, phase, distribution and mobility. The founder's expectation about rising oceans remains a hypothesis. Compare surface radiative and geothermal contributions with matched spatial and temporal budgets. Retain their different local roles. Route 17, 19–36, 62–64, 67–70. Source: unpublished continuity dossier.
+**December 3, 2026 · Editorial version 0.2.** Integrated the November 28 solar reference and existing sensorium work and the November 30 CF Globe, serialization and Synaptient directions. The December 1 material develops constructive mobility, shared memory, embodied intelligence and formative circulation through the physical and governance chapters. The December 2 inquiry brings forward the impression fold, Architecture in Suspension, failed-negotiation governance, Entroresilience and the founder's corrected continuous-transmission proposal. Chapter 71 records the collaborative milestone. The original chapter identifiers and titles are retained.
 
-### Polar night as a natural contrast — November 23
-
-The absence of direct local sunlight offers a comparison for surface energy and phase behavior. Lateral heat transport, storage and atmospheric exchange remain operative. Account for ocean and atmosphere before attributing observed changes. Primary route 36 with 17, 25–35 and 67–70. Source: unpublished outline continuity.
-
-### Functional continuity across substrates — November 23
-
-Evaluate the replacement of a function, reconstruction of a coupled organizational role, and emergence of a new capability separately. Compare energy, integration, repair, failure and exchange. Transmission and replacement do not establish continuity of a particular process. Route 37–60, 67–72. Source: unpublished outline continuity.
-
-### Domain removal and the formation decipherer — November 23
-
-Test a candidate cross-domain vocabulary for sensing, accommodation, recursive response, retention, recruitment and recovery. Shared descriptions require mechanism-specific evidence and held-out comparisons. Track restored distinctions, counterexamples and predictions. Route 3–12, 19–24, 37–65, 67–70. Source: unpublished research brief.
-
-### Foundational law and application disputes — November 23
-
-The foundational proposition, candidate grammar and specific realizations have distinct evidentiary obligations. A failed application can constrain the grammar or mechanism. Direct counterexamples to the universal proposition have their own acceptance requirements. Route 1–6, 61–72 and across the book. See [the law](FOUNDATIONAL_LAW_CONSEQUENTIAL_FORMATION.md).
-
-### Teaching Machines Periphery and the stage, horizon and imagination — November 25
-
-Proposed architectures preserve peripheral availability, local comparison and selective focal recruitment. Test what can be observed, entertained as a possibility, verified and acted on. Keep exploratory reach and authority to intervene separate. Compare attention, recall, prediction and costs against baselines. Primary route 59 with 8, 11–12, 43–48, 55–65, 67–72. Source: unpublished outline continuity.
-
-### Developmental Exchange Reconstruction — November 25
-
-An open direction for Cytotrophics. Study the causal dependencies of selective developmental exchange, the reversibility of losses and recoverability of a coordinated system. Compare damage, suppressed operation, restored metabolism and reconstructed capacity. Keep BECS and maternal exchange as research leads. Route 41, 29–30, 38–48, 50–52, 62–64, 67–71. Source: unpublished outline continuity.
-
-### Formation tier as its own sensorium — November 26
-
-The founder emphasizes that observations are relational. Reconstruct measured responses to a specific encounter and distinguish descriptions from mechanisms. Investigate pressures, selective interfaces, waves, perturbation and change in subsequent response. Compare preservation and constructive or destructive effects across scales. Route 3–12 primary and 14–72 across experiments and engineering. Source: unpublished continuity dossier.
-
-### Agentic Formation and developing CNTM — November 26
-
-Begin with the whole encounter. Treat measured geometry as a description of realized relationships and identify causal effects through intervention. Treat radiation and formative inheritance as hypotheses and compare current exposure, retained effects and deeper constituent history.
-
-Material CNTM proposes unpartitioned tokenization, storage, weighting, communication and operation. Candidate hydrated ionic–electronic materials could develop recruitable distinctions under focal excitation. SymLan, SemCom, Alpha Dictionary and CF Globe supply proposed representational comparisons. Track retention, recovery, selective forgetting, constituent turnover and total SERA expenditure. Candidate attractor basins, persistent material agency, datacenter-scale developing memory and portability remain objectives. The founder expects constructive cooperation and harm prevention from developed intelligence. That expectation requires evaluation under independent controls. Primary route 58 with 24, 43–48, 53, 55–66, 67–72. Source: unpublished Agentic Formation dossier.
-
-### Two paradoxes, causal rooting and radial attenuation — November 27
-
-Retained organization can afford capability and can also constrain further development. Multiple physical histories can give rise to indistinguishable remote records. Consequential Continuity Verification asks what independent observations can constrain an encounter's causal chain. Distinguish transport, provenance and semantic truth. Quantify radial attenuation relative to chosen references and separately measure amplitude, delay, clock progress and state retention. Explicitly bound physical influences. The proposed foundational marker remains underdetermined. Route 1–6, 7–24, 43–48, 55–72. Source: unpublished continuity dossier.
-
-### Terrestrial metrology and Consequential Gearing — November 27
-
-Jim's terrestrial trace uses Earth as an initial reference. Two Clocks compares calibrated accumulated cycles after distinct histories and retains proper-time predictions as a comparator. Recover prior Gravimetronome and Gravity Crucible records. Melissa's Pressure Gradients Across Time investigates literal stress, gravitational potential and changing admissibility as separate candidates. Her cogs example motivates developing coupled rates, lag and threshold effects. Ordinary chemical rate changes and common clock-rate effects require separate controls. The Law of Universality, causal rooting and engineering relative formative progression are open derivation routes. Route 1–24, 29–30, 43–48, 55–65, 67–72. Source: unpublished evening dossier.
-
-### Overnight audit, propagation and gravity — November 27–28
-
-Apply the [Zero-Metaphysical Audit](CNC_METHODOLOGY.md#zero-metaphysical-audit) to familiar and CF-specific terms. Preserve source debates over unaccounted competencies, abstractions and physical realization as literature leads. Investigate access and downstream recruitment of realized capabilities through public communication. The lineage includes *Before the Noun*, *Evolution Never Started*, *The Invitation*, *You Already Said Yes to the Machine*, and Fractalish's documented experimental and governance work. Historical ethical arguments about potential experience and agency remain open.
-
-**Chapter candidate, Propagation as Defense.** Jim proposes that propagation and reproduction are forms of defense. Preserve his nontraditional use of fear and proposed continuing debt. Compare first distinction, retained consequence, persistence, propagation, construction and recursive participation. Define debt independently of the outcome and test costly or maladaptive reproduction, play, local-systemic conflict and nonreproductive construction. First routing is 46, then 21, 37–48, 53–60, 66, 69–72. This is a future adversarial round with no chapter renumbering.
-
-**Radical speculative outlier, gravity and matter generation.** The proposed sequence is extraordinary cosmic encounter, rip and continuing unsettled debt, retained momentum, plug or vortex, accumulation, and an unsettled draw. Unsettled draw supersedes neutral-channel terminology. An independent matter generator is a further hypothesis. Separately measure solar, lunar, electromagnetic, atmospheric, rotational, thermal and other inputs. Their separability in accounting cannot establish separate physical origins. Distinguish accretion and rearrangement from production of new rest mass by conversion, preserve energy and momentum accounting, and require established gravitational predictions. Route 13–24, 31–36, 67–70. Source: unpublished overnight ledger.
-
-### Continuous development and operational tests — November 28
-
-Start from an arbitrary physical condition. Trace encounter, perturbation, differentiation, incidental retention, subsequent recruitment, history-dependent susceptibility, selective discrimination, recursive development, intelligence and engineering as connected questions with no prescribed discrete stages. Retention alone does not establish memory recruitment. Changed later response does not establish generalized intelligence. The record can arise without a recording purpose. The trackhoe thumb and bucket illustrate how machinery develops interaction capabilities. “I see fingers. Toes. Tentacles.” Instrumentation develops sensing, manufacture develops morphology, and computation develops comparison and coordination. Primary route 2–12, 19–24, 37–60, 65, 68–72.
-
-**Formation rate.** “Formation rate is all of them, all of the nouns, it is the necessary removal.” Investigate a candidate inclusive reference under CNC. Preserve relative cyclic progression, terrestrial reference, radial attenuation, Consequential Gearing, causal rooting and the proposed Laws of Universality and formative progression as derivation questions. Maintain successful quantitative measurements as acceptance requirements. Define operators, dimensions, frame choices and discriminators. No universal formation-rate law has been established.
-
-**Tipping and acoustic retention.** Test the molecular wedge, tipping, falling, recruitment, propagation and retention chain. Compare morphological cavities, displacement, resonance, refractory pathways, water and ionics. Test independent samples with matched controls and an identical probe after initiating excitation is removed or equalized. Link to material CNTM and the reciprocal realizer–recorder. See [the status ledger](RESEARCH_STATUS.md) for external primary comparators and unaudited leads.
-
-**CF Globe.** Retain stable addresses, horizontal/vertical/radial references, native support, distinct coordinate precision and measurement and reporting resolutions, partially ordered events and alternate physically admissible histories. Separate observation, interpretation and recruitment. Test direction-dependent structural admissibility and path-conditioned prediction against common baselines and a cross-layer alignment ablation. Preserve successful and unsuccessful relationships and use geographic holdouts. GEMS-CF-01 is proposed. Held-out advantage and geological propagation remain unestablished. Exact collaborator material stays unpublished.
-
-**Public CNC removal round.** Apply the [path-integral challenge](CNC_METHODOLOGY.md#worked-assignment-for-a-quantum-gravity-path-integral) to recover an established relationship, identify the first forced distinction, and report failed reconstructions. The exchange with Grok supplied methodological commentary. It did not validate CF or resolve quantum gravity. Exact public exchange linkage remains an audit debt. Source: unpublished November 28 reconciliation.
+**November 28, 2026 · Editorial version 0.1.** First public reference with the November continuity synthesis and public CNC challenge. [Read the previous outline](https://github.com/BonAcqui-LLC/consequential-formation-public/blob/33e830db3f661e28e1481c6398ec5154dac2721d/BOOK_OUTLINE.md).

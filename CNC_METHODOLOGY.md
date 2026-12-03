@@ -10,6 +10,14 @@ Make the evidence ledger explicit for every proposed dependency. Distinguish dir
 
 The reversible blame cascade follows an encounter forward to candidate consequences, then backward from those consequences through the evidence that could recover their causes. The backward investigation allows multiple admissible histories, unresolved branches and failed arrows. It describes recoverability, with physical reversibility evaluated separately.
 
+## Physical assignment and capability-derived language
+
+Specify the event, reference, support and operation that connect a representation to its assigned referent. Record which part of that connection is measured, assumed, imagined, or recoverable from several observations. Compare candidate histories in both directions and preserve independent evidence for physical provenance.
+
+The working formulation treats formation as compulsory and its particular expression as conditional. In a switching or withholding study, measure changed admissibility within the interaction and track the exchanges that continue. A sampled comparison or threshold label records a distinction at the chosen resolution. Test whether an impression changes a later response by altering or removing the putative memory while holding the probe fixed.
+
+Develop descriptive language from operations that can be measured and combined. Compare held-out uses, remove or substitute individual operations, and restore physical distinctions where predictions fail. This includes testing useful interference in a suspended material, as well as testing restraint, release and continuing function under matched lifecycle accounting. Similar vocabulary across systems suggests a comparison whose mechanism still needs evidence. [Architecture in Suspension](BOOK_OUTLINE.md#chapter-57--engineered-synapses-and-morphological-computing)
+
 ## Seven-stage independent team challenge
 
 1. Choose a bounded case and disclose your own inherited assumptions and preferred account.
