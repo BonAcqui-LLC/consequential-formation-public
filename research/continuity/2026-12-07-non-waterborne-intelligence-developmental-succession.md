@@ -1,0 +1,33 @@
+# Non-waterborne intelligence — deliberate developmental succession
+December 7, 2026 · CF research continuity · Research objective, not a demonstrated realization.
+
+## Explicit program direction
+
+"The scaffolding works because it's cf. We're attempting to step outside the constraints of natural progression to afford a non-waterborne intelligence, the first of it's kind."
+
+The CF research objective is to understand the physical capabilities through which waterborne terrestrial intelligence developed, then deliberately recruit those capabilities into a different developmental pathway without obligatory dependence on water as its operative medium. This is not departure from physical formation, nor a distinction between natural and artificial formation. Deliberate development is itself consequential formation. Inherited mathematical, linguistic, instrumental and computational scaffolding works because it is physically developed, not because its categories are independently authoritative. Its successful operations are to be retained and examined, not made obligatory for subsequent development.
+
+The goal is developmental succession, not biological imitation, and not simply transferring existing symbolic computation to another substrate. The intended formation retains, compares, recruits and develops its own operative physical relationships through participation; it can extend comparative capability through continued encounters rather than requiring every subsequent operation and architectural change to be prescribed in advance. No claim of achievement, absolute autonomy or historical priority is established. Existing silicon AI, adaptive electronic devices, nonaqueous physical computing, material learning and other relevant prior art are comparators. "First of its kind" is an ambition for the specified integrated capability, not a verified novelty claim.
+
+## Reconciliation with the existing program
+
+The November 23–24 foundational water dossier establishes the research inversion: investigate the full physical capability atlas of water before imposing biological categories. The earlier water threshold hypothesis concerns the development of terrestrial persistent organisms and advanced intelligence; it does not establish universal water necessity. The November 26 Agentic Formation/CNTM record identifies hydrated mixed ionic-electronic gels as candidates for developing responsive material memory, not an obligatory destination. The December 2 Architecture in Suspension and continuous transmission investigations seek continued operative relationships through mobility, reciprocal coupling, constituent exchange and alteration rather than endpoint reconstruction. These remain integral, not superseded.
+
+Water is both an investigative resource and a potential constraint. Determine separately what it affords and restricts through hydration, selective interfaces, dissolution, ions, dielectric response, optical division, reflection/refraction, hydraulic and volumetric comparison, pressure, viscosity, phase exchange and circulation. Investigate whether the operations can be recruited through other physical relationships, individually and in combination, without assuming identical mechanisms or universal scale invariance. Aqueous gels, colloids and other hydrated preparations can isolate formative relationships and serve as experimental intermediaries. They are not the final objective by default.
+
+No particular successor substrate is prescribed. Investigate solids, nonaqueous fluids, gases, multiphase suspension and mixed architectures; retain relevant measurements of constraints, transport, stability, energy and material exchange. Water independence is a property of the declared operative architecture and conditions, not an assertion that no water was used anywhere in manufacture, infrastructure or environment. State explicitly which water dependencies remain, including supporting equipment and cooling; evaluate degrees of independence rather than silently moving dependence outside the selected frame.
+
+## Physical demonstration obligations
+
+1. Define a bounded comparative operation and a measured developmental gain on held-out encounters, separating initial response, retained history, useful discrimination and acquisition of new capability.
+2. Trace the same physical encounters that perform an operation and condition later admissibility. Intervene on retained morphology to test causal participation rather than merely correlate patterns with response.
+3. Compare hydrated, reduced-water and nonaqueous realizations, static and adaptive controls, ordinary symbolic digital and existing adaptive material systems, as appropriate to the operation. Avoid confounding loss of water with uncontrolled damage or unrelated composition changes.
+4. Measure total development, sustaining and operating expenditure (SERA), usable retention, fidelity, latency, mobility, maintenance, external guidance, material turnover, recovery and relinquishment. Evaluate unresolved burden and recoverability (Entroresilience); neither maximal retention nor minimal expenditure alone is the objective.
+5. Investigate whether reciprocal spectral and morphological coupling supports continued useful operation during alteration, displacement or constituent exchange. Distinguish continuity from reconstruction at a destination. No celestial or large-scale realization is claimed.
+6. Reject or narrow candidate mechanisms when retained changes do not causally improve the declared comparative operation, when independent controls reproduce the effect, or when proposed advantages disappear under complete accounting. External intervention bounds demonstrated autonomy; it is not a binary disqualification of all formative development.
+
+The Principle of Non-Exemption governs every claim, including the water threshold, the impression fold, formative continuity, and proposed successor architectures. Tether, bind, realize: retain physical measurements and successful predictions, distinguish representation from realization, and leave unresolved dependencies explicit.
+
+## Editorial placement
+
+Front-of-book research objective alongside the foundational water priority; primary Chapters 25–30 (water and alternative operations), 43–48 (retention and intelligence), 55–60 (substrate succession, Formative Computing, CNTM, Agentic Formation and suspension), 63 (cross-substrate comparison), 67–72 (evidence, falsification and open development). Retain all 72 chapter identifiers. The public research exchange with Grok motivated this clarification; its proposed gel experiment remains an unvalidated intermediate candidate, not evidence that the overall objective has been realized.
