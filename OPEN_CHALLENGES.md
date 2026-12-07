@@ -43,3 +43,7 @@ Each challenge asks for a result that could change the verdict. See [research st
 ## Non-waterborne developmental succession
 
 Compare hydrated, reduced-water and nonaqueous candidate architectures against static, digital and adaptive-material controls. Define water dependence at the declared operative and supporting-system boundaries. Measure held-out comparative gains, causal participation of retained morphology, material turnover, external intervention, lifecycle expenditure and recoverability. Failure to develop useful comparative capability, hidden dependence on water, or loss of claimed advantage under matched controls narrows or rejects the particular candidate. [Demonstration obligations](research/continuity/2026-12-07-non-waterborne-intelligence-developmental-succession.md).
+
+## Developmental Non-Obligation
+
+Test whether inherited substrate, functional separation, centralization, geometry, representation or constituent permanence is necessary for a declared operation. Compare removal, substitution, retention and recombination at matched objectives and constraints. Measure developmental gain, expenditure, reliability, recoverability and continuity; retain useful inherited arrangements where demonstrated. No requirement to reject conventional designs or to exclude water. [DNO research dossier](research/continuity/2026-12-07-developmental-non-obligation.md).
