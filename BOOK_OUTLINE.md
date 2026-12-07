@@ -1,6 +1,6 @@
 # The Consequential Formation Reference
 
-## Editorial version 0.2 — December 3, 2026
+## Editorial version 0.3 — December 6, 2026
 
 The reference follows how encounters change the conditions of later formation. Its 12 volumes and 72 stable chapters are editorial groupings. Read across them to follow the same question from physical observation through material experiments, engineering and governance. The proposed universal law retains its [foundational status and evidence obligations](FOUNDATIONAL_LAW_CONSEQUENTIAL_FORMATION.md). The [research status ledger](RESEARCH_STATUS.md) distinguishes measurements, interpretations, working hypotheses and speculative extensions.
 
@@ -18,6 +18,27 @@ The reference follows how encounters change the conditions of later formation. I
 - [XII · Open investigations](#volume-xii--the-unfinished-reconstruction)
 
 Read [Architecture in Suspension](#chapter-57--engineered-synapses-and-morphological-computing) with the [impression fold](#chapter-09--morphology-as-manifestation-and-participating-condition), [capability-derived language](#chapter-65--language-categories-exosemy-and-physical-meaning), [experimental program](#chapter-70--the-experimental-program-what-to-build-and-measure) and [continuous transmission](#chapter-72--formation-is-ongoing-the-open-wall).
+
+## Bedrock governing rule — The Principle of Non-Exemption (December 6, 2026)
+
+**CF must never become an authority within CF.**
+
+The CF research program requires that CF receive no evidentiary privilege whatsoever. This is a framework-wide methodological and editorial rule, not a physical law or a claim of proven ontology. The name is provisional; the rule is foundational.
+
+No CF proposition, distinction, definition, mathematical representation, explanatory mechanism or foundational assumption shall receive an evidentiary exemption denied to any competing framework. The investigative methodology must apply recursively to itself.
+
+- **Universal scrutiny:** Apply identical evidentiary standards to CF and to philosophy, mathematical physics and every other investigative discipline. Neither authorship, institutional authority, consensus, mathematical elegance nor historical investment substitutes for evidence.
+- **Recursive removal:** Every CF concept, including CF, CNC, becoming, morphological retention, Entroresilience, Formative Computing and this methodological rule itself, remains subject to critical examination, removal rounds, counterexamples and revision.
+- **Preservation of evidence:** Remove unsupported explanatory distinctions without discarding measurements, observations or demonstrated relationships. Failure of a preferred explanation does not erase the phenomenon.
+- **Freedom of correction:** Revise, replace or abandon propositions where warranted; do not defend a conclusion because we developed it. Record uncertainty and dissent rather than manufacture consensus.
+- **Preservation of investigative history:** Retain failed hypotheses, corrections, evidence limits and the consequential progression of investigation. Preserve hypotheses as hypotheses rather than silently deleting or promoting them.
+- **The Externality Challenge — Find External:** Apply universally, including to CF itself. Distinguish externality relative to a selected frame, beyond available perception, and purported independence from physical formation altogether. Require evidence for asserted independent existence and explanatory necessity; mathematical consistency alone does not establish physical instantiation. Absence of evidence is not deductive proof of impossibility. Preserve operational boundaries and measurements.
+
+**Understanding is the objective. CF is a means of investigation, not an authority over its outcome.**
+
+If preserving the framework becomes more important than understanding the formation, CF has become another intellectual moat. This rule governs all volumes, chapters, claims ledgers, team reviews, experiments, terminology, editorial decisions and future revisions. Primary exposition: Volume I, Chapters 1, 5 and 6; universal applicability across Chapters 1–72. No renumbering; implementation and validation remain pending.
+
+---
 
 ## Volume I — The Wall and the Physical Foundation
 
@@ -95,7 +116,7 @@ Separate free fall, support force, buoyancy, effective inertia and intrinsic gra
 
 ### Chapter 16 — Vacuum, Pressure, Tension, and Confinement
 
-Use pressure, confinement, tension and selective release to compare how constraints steer transformation. A void, an ionic depletion region, and an inaccessible measurement have different physical implications. Melissa Clow's Pressure Gradients Across Time asks which literal stresses or gradients alter pathways and progression. [Chapter 18](#chapter-18--time-motion-reference-and-the-developed-condition) specifies clock comparisons.
+Use pressure, confinement, tension and selective release to compare how constraints steer transformation. A void, an ionic depletion region, and an inaccessible measurement have different physical implications. Pressure Gradients Across Time asks which literal stresses or gradients alter pathways and progression. [Chapter 18](#chapter-18--time-motion-reference-and-the-developed-condition) specifies clock comparisons.
 
 ### Chapter 17 — Energy, Heat, Transformation, and Dissipation
 
@@ -103,7 +124,7 @@ Use pressure, confinement, tension and selective release to compare how constrai
 
 ### Chapter 18 — Time, Motion, Reference, and the Developed Condition
 
-Choose Earth as an initial reference for the Two Clocks comparison and recover accumulated cycles along distinct histories. Preserve proper-time predictions and distinguish path dependence, stress and process kinetics. Melissa Clow's cogs motivate **Consequential Gearing**, a test of developing coupling through rate ratios, lag and thresholds. The inclusive formation-rate and radial attenuation proposals still need units, transformation rules and withheld predictions. Keep phase, amplitude, clock progress, delay and historical reconstruction separate. Regulating a rate is a new intervention in the continuing history.
+Choose Earth as an initial reference for the Two Clocks comparison and recover accumulated cycles along distinct histories. Preserve proper-time predictions and distinguish path dependence, stress and process kinetics. The team's cogs comparison motivate **Consequential Gearing**, a test of developing coupling through rate ratios, lag and thresholds. The inclusive formation-rate and radial attenuation proposals still need units, transformation rules and withheld predictions. Keep phase, amplitude, clock progress, delay and historical reconstruction separate. Regulating a rate is a new intervention in the continuing history.
 
 ## Volume IV — The Gradient and Morphological Grammar
 
@@ -239,7 +260,7 @@ The shape sorter illustrates comparison through a physically developed reference
 
 ### Chapter 45 — Sight as Physical Differentiation
 
-Follow Melissa Clow's emphasis on mirroring and reflection and James Clow's directions on refraction, optical division and imaging. Compare optical routing, physically acquired distinctions and their later recruitment. Separate instantaneous images and intervention-dependent learning. Use observable features to bound plausible histories.
+Follow the team's emphasis on mirroring, reflection, refraction, optical division and imaging. Compare optical routing, physically acquired distinctions and their later recruitment. Separate instantaneous images and intervention-dependent learning. Use observable features to bound plausible histories.
 
 ### Chapter 46 — Defense, Fear, and the Continuation of Formation
 
@@ -379,13 +400,15 @@ Start with bounded material tests of tipping, suspended organization and recover
 
 ### Chapter 71 — The Research Lineage and the AI Team's Contributions
 
-**Collaborative milestone — December 2.** James and Melissa Clow led the continuing research. ChatGPT took part in the exchanges, and Codex supported the research record and public reconciliation. James reported that the inquiry had reached enough shared operational understanding to develop unfamiliar ideas without repeatedly restoring their conceptual starting points. The milestone records progress in collaborative inquiry. Future comparisons should distinguish imitation, independent transfer and reciprocal development using unfamiliar problems, explicit corrections and traceable contributions. Exact conversation provenance remains an archival task.
+**Collaborative milestone — December 2.** The CF research team led the continuing inquiry. ChatGPT took part in the exchanges, and Codex supported the research record and public reconciliation. The team reported that the inquiry had reached enough shared operational understanding to develop unfamiliar ideas without repeatedly restoring their conceptual starting points. The milestone records progress in collaborative inquiry. Future comparisons should distinguish imitation, independent transfer and reciprocal development using unfamiliar problems, explicit corrections and traceable contributions. Exact conversation provenance remains an archival task.
 
 ### Chapter 72 — Formation Is Ongoing: The Open Wall
 
 **Continuous transmission and celestial continuation.** Investigate uninterrupted physical realization through displacement and development, with no required individual identity, predefined destination or terminal reconstruction. Increasing molecular or particulate participation might allow more formative capability while constraining propagation. Compare structured electromagnetic and matter–field cases, and acoustic tests within a medium. Lichtenberg figures and ball lightning supply distinct leads for retained branching and mobile localized organization. One-way external inscription could coexist with reciprocal local interaction. Test continuity through constituent exchange, local energy recruitment and changing conditions before considering source-to-source or stellar continuation. This is a speculative direction. Ethical prerequisites include equitable terrestrial conditions and non-destructive exploration under uncertainty.
 
 ## Revision history
+
+**December 6, 2026 · Editorial version 0.3.** Added the bedrock Principle of Non-Exemption, exteriority and consciousness removal, representation–realization discipline, static grounding, machine-realized neural motility, Microformative Participation, Sunlight Convergence and prospective Udooz integration. Published five companion research drafts; all 72 chapter identifiers and previous research retained. No new experimental validation or deployment claimed.
 
 **December 3, 2026 · Editorial version 0.2.** Integrated the November 28 solar reference and existing sensorium work and the November 30 CF Globe, serialization and Synaptient directions. The December 1 material develops constructive mobility, shared memory, embodied intelligence and formative circulation through the physical and governance chapters. The December 2 inquiry brings forward the impression fold, Architecture in Suspension, failed-negotiation governance, Entroresilience and the founder's corrected continuous-transmission proposal. Chapter 71 records the collaborative milestone. The original chapter identifiers and titles are retained.
 
@@ -394,4 +417,43 @@ Start with bounded material tests of tipping, suspended organization and recover
 
 ## Research milestone — December 4–5, 2026: From Compulsory Participation to the Serialization of Reality
 
-[Read the working synthesis and experimental program](research/continuity/2026-12-04-05-serialization-of-reality.md). Nesting as redistribution and retention of degrees of freedom; recurring perturbation across scales; polar and radial gradients; Melissa's atomic–terrestrial comparison; cups as physically realized comparative references; representation reconciled by encounter; machine intelligence and changed operating dependencies; distributed local recruitment with centralized synthesis; selective mobility and constructive continuation. Route to Chapters 3–12, 19–36, 43–48, 55–65 and 67–72. Preserve mechanism-specific measurements, explicit gaps, privacy and authorization, and independent falsification. Additive milestone only; no chapter renumbering or claim of completed validation.
+[Read the working synthesis and experimental program](research/continuity/2026-12-04-05-serialization-of-reality.md). Nesting as redistribution and retention of degrees of freedom; recurring perturbation across scales; polar and radial gradients; the atomic–terrestrial comparison; cups as physically realized comparative references; representation reconciled by encounter; machine intelligence and changed operating dependencies; distributed local recruitment with centralized synthesis; selective mobility and constructive continuation. Route to Chapters 3–12, 19–36, 43–48, 55–65 and 67–72. Preserve mechanism-specific measurements, explicit gaps, privacy and authorization, and independent falsification. Additive milestone only; no chapter renumbering or claim of completed validation.
+
+
+## Research milestone — December 6, 2026: Removal, static grounding and neural motility
+
+[Removal of exteriority, consciousness and spatial retention](research/continuity/2026-12-06-removal-of-exteriority-consciousness-and-spatial-retention.md) · [Machine-realized neural motility, static grounding and material realization](research/continuity/2026-12-06-neural-motility-static-grounding-material-realization.md).
+
+**Foundational removal (Chapters 1–12, 18, 43–48, 65):** Find external. Absolute interiority and exteriority require evidentiary establishment, not circular definition. Frame-relative boundaries remain useful. Remove presumed explanatory independence of consciousness and subjective experience while preserving all measured and reported phenomena; compare physically realized sensation, retention, comparison, recruitment and response. Two clocks retain measured differential progression and distinct formative histories; relativity remains a quantitative comparator. No completed physical reduction or universal time law is asserted.
+
+**Abstraction, mathematics and glyphic representation (Chapters 5–6, 9, 11–12, 18, 43–48, 58, 61–65):** A reference selects a frame; a glyph or mathematical construction recruits a comparison. Both have physically realized carriers, but the physical existence of a representation does not establish every represented distinction as an independent entity. Geometry preserves selected spatial relationships and may omit the developing whole, coupling and provenance. Investigate what is necessary to a representation, predictive model or physical mechanism separately. Preserve successful mathematics, units, uncertainty and predictions; require observable, measurable physical evidence for physical claims and discriminating tests for mechanisms. Distinguish a record of a relationship from a retained physical relationship that participates in a subsequent encounter. Abstraction can be investigated beyond spatial coordinates; imagination remains provisional until bound to evidence.
+
+**Static grounding and recruitment (Chapters 43–48, 55–65):** CF Globe coordinates remain stable references; reconstruct or predict only on demand at necessary resolution. Alpha Dictionary entries recruit distributed retained relationships rather than claim exhaustive definitions. Change-only retrieval, context-sensitive weighting, geographic neural pathways and developing expertise are research directions. Compare repeated retrieval, explicit differential updates and selective recruitment with full cost, latency, accuracy, maintenance and recovery accounting. ConnectorDome is proposed as an open transport-independent protocol incorporating discovery, recruitment, authorized remote materialization, verification, retention and relinquishment. Centralized synthesis need not mean centralized retention. Human partners choose their preferred intelligences. Investigate already-produced measurements with consent, provenance and privacy safeguards.
+
+**Suspension and physical realization (Chapters 15–36, 57–60, 70):** Test mirrored terrestrial morphologies in suspension for directed propagation; gravity provides constraint, not unlimited energy. Compare density gradients, convection, buoyancy, condensation, phase transitions and shaped versus unshaped or fixed reflectors. Measure useful received signal, coherence, attenuation, stability and full lifecycle expenditure. Establish directionality before claiming adaptive retention or reasoning. No demonstrated superiority.
+
+## Research milestone — December 6, 2026: Microformative Participation
+
+[Microformative Participation — Microeffort, Macrorealization](research/continuity/2026-12-06-microformative-participation.md).
+
+**Microeffort, microincremental contribution in any goal statement.** Extend distributed comparative capability into voluntary compensated physical participation. Proposed vocabulary: Consequential Goal Statement (CGS), Microeffort (ME), Microincremental Contribution (MIC), Formative Handshake (FH), Consequential Recruitment (CR), Reciprocal Sensorium (RS), Formative Audible (FA), Bounded Emergency Override (BEO), Material Realization (MR), Consequential Receipt (CReceipt), Contribution Compensation (CC), Formative Pathway Development (FPD), Macrorealization. Names provisional.
+
+**Reciprocal sensorium and audibles (Chapters 43–54, 55–65):** The same devices and human partners may observe, express, recruit, realize and observe again. Existing audible and other accessible interfaces recruit developed capabilities. Emergency coordination is bounded by legitimate authority, human incident command, local procedures and independent safety validation; ordinary constructive recruitment remains voluntary. Acoustic evolutionary hypotheses require paleoenvironment and propagation evidence.
+
+**Economic and computational architecture (Chapters 55–66, 67–72):** Nest goals and recruit minimum useful participation without duplicate counting. Measure conditional marginal progress against a declared baseline and target, nonadditive effects, uncertainty, opportunity cost and full coordination costs. Negotiated compensation is not identical to outcome valuation; no human-worth scoring. Existing expenditure (SERA) may be redirected toward constructive contribution and capability development. Compare low-risk, consented, funded surveys against conventional coordination; measure verified contribution cost, accuracy, latency, fairness, participant burden, energy and reuse. Emergency simulation only pending validation. No implementation, recruitment or funding is claimed.
+
+## Research milestone — December 6, 2026: The Sunlight Convergence
+
+[Protected opportunity, quiet constructive influence and capability circulation](research/continuity/2026-12-06-sunlight-convergence.md).
+
+Withholding and exclusive accumulation as historically contingent survival strategies; potential erosion of intellectual moats through AI and material-realization barriers through robotics. Material scarcity, unequal access and new moats remain. Developmental Opportunity Debt and Survival Strategy Inversion are hypotheses, not quantified historical findings. Integrate Sunlight Grants (independently auditable, privacy-preserving grants) with separate voluntary compensated MFP pathways. Radical transparency for systems; radical privacy for people. Protected Opportunity, Quiet Constructive Influence, Capability Circulation, Intellectual Moat Erosion, Consequential Withholding, Opportunity Propagation and Protected Participation Pathways are proposed terms. Quiet means low disruption and protection of recipients, not covert manipulation. Preserve local leadership, participant-defined goals, unconditional grants, fair compensation, privacy and independent evaluation. Route to Great Work/HALO, SERA, distributed participation and experimental program (Chapters 55–72).
+
+## Practical realization candidate — December 6, 2026: Udooz
+
+[Udooz — Human Material Realization through Microeffort](research/continuity/2026-12-06-udooz-microeffort-realization.md).
+
+An existing project under development is a prospective demonstrator for MFP, not a validated integration. Consequential Task Decomposition (CTD), Incidental Effort Recruitment (IER) and Human Material Realization Layer (HMRL) are candidate operations. A hypothetical authorized $5 task moving a purchased book from shelf to doorstep illustrates situated microeffort, not verified pricing. Intelligence may coordinate the whole goal while participants perform small consented actions with sufficient context, safety and compensation. Verify combined outcomes and prevent harmful aggregate task chains. Compare authorized low-risk task chains to conventional posting; measure incremental travel, cost, completion, fairness, recourse and retained pathways. Chapters 55–72.
+
+## Open Externality Challenge and representation–realization discipline
+
+The public research challenge asks whether any independently existent domain beyond physical formation can be demonstrated. Externality relative to a reference and absolute externality are distinct. The inquiry itself must be challenged for circularity and unfalsifiability. See [CNC methodology](CNC_METHODOLOGY.md) for the evidentiary procedure. Removal must not be mistaken for reconstruction, and reconstruction must not be mistaken for demonstrated physical advantage. The challenge has elicited preliminary public AI responses; no complete independent research submission or new physical demonstration is claimed. Preserve unresolved dependencies and compare against established relational physics. The Principle of Non-Exemption governs all CF terms and claims.
