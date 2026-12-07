@@ -40,3 +40,7 @@ The reference preserves the distinction between an observation, a reproduction, 
 | Archival and experimental debts | Recover original removal-round submissions and universality formulations; compare separate reference invariance, CF law, translation grammar, retention–recruitment and morphological information candidates. Verify literature leads and audit existing code. |
 
 See the linked December 6 dossiers in the [book outline](BOOK_OUTLINE.md).
+
+## December 7 clarification
+
+Non-waterborne intelligence with developing operative physical morphology is an explicit program objective, not an established capability or priority claim. Existing silicon AI and adaptive material systems are mandatory comparators. Hydrated experiments remain investigative intermediaries; water dependence, causal acquisition, autonomy and lifecycle expenditure require controlled comparisons. [Research clarification](research/continuity/2026-12-07-non-waterborne-intelligence-developmental-succession.md).
