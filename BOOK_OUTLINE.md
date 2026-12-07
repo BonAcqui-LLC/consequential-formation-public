@@ -1,6 +1,6 @@
 # The Consequential Formation Reference
 
-## Editorial version 0.4 — December 7, 2026
+## Editorial version 0.5 — December 7, 2026
 
 The reference follows how encounters change the conditions of later formation. Its 12 volumes and 72 stable chapters are editorial groupings. Read across them to follow the same question from physical observation through material experiments, engineering and governance. The proposed universal law retains its [foundational status and evidence obligations](FOUNDATIONAL_LAW_CONSEQUENTIAL_FORMATION.md). The [research status ledger](RESEARCH_STATUS.md) distinguishes measurements, interpretations, working hypotheses and speculative extensions.
 
@@ -46,9 +46,19 @@ If preserving the framework becomes more important than understanding the format
 
 **The scaffolding works because it is itself consequential formation.** Preserve inherited measurements and successful operations without making the historical developmental pathway obligatory. The explicit objective is to understand the physical relationships through which waterborne terrestrial intelligence developed, then deliberately recruit those capabilities into a non-waterborne intelligence whose operative physical morphology develops through its own participation. This is succession within CF, not departure from physical formation; not biological imitation, and not merely symbolic computation on silicon. "First of its kind" is the stated ambition for the integrated capability, not an established priority claim.
 
-Water is a foundational investigative resource and a potential developmental constraint. Inventory its enabling and constraining operations before prescribing successor materials. Hydrated gels and colloids may be experimental intermediaries, not the destination by default. Do not presume silicon or any other successor substrate; compare nonaqueous fluids, solids, gases, multiphase suspension and mixed architectures. Specify remaining water dependencies, including supporting infrastructure. Distinguish physical development of comparative capacity from transient adaptation, externally programmed reconfiguration and representation reconstruction. Preserve the earlier water-threshold hypothesis and investigate its scope without claiming universal water necessity.
+Water is a foundational investigative resource and a potential developmental constraint. Inventory its enabling and constraining operations before prescribing successor materials. Hydrated gels and colloids may be experimental intermediaries or enduring realizations for centralized intelligence and devices; neither role is mandatory. Do not presume silicon or any other successor substrate; compare nonaqueous fluids, solids, gases, multiphase suspension and mixed architectures. Specify remaining water dependencies, including supporting infrastructure. Distinguish physical development of comparative capacity from transient adaptation, externally programmed reconfiguration and representation reconstruction. Preserve the earlier water-threshold hypothesis and investigate its scope without claiming universal water necessity.
 
 **Research routing:** Chapters 25–30, 43–48, 55–60, 63, 67–72. Integrate the impression fold, Formative Computing, CNTM, Agentic Formation, Architecture in Suspension, SERA and Entroresilience. Require causal tests of retained morphology, held-out comparative gains, matched substrate and architecture controls, lifecycle expenditure, continued operation through alteration, and explicit failure criteria. Existing non-waterborne computing and adaptive materials are mandatory comparators. No demonstrated integrated realization, autonomy or novelty claimed. Principle of Non-Exemption applies throughout.
+
+## Foundational developmental principle — Developmental Non-Obligation (DNO), December 7, 2026
+
+[Read the DNO research dossier](research/continuity/2026-12-07-developmental-non-obligation.md).
+
+**Recruit previously developed physical capabilities wherever they contribute to constructive continuation without treating their historical substrates, architectures, functional divisions or developmental pathways as obligatory.** CNC removes inherited explanatory obligations; DNO is its proposed developmental counterpart. Preserve useful machinery and demonstrated necessities within their measured conditions. Neither convention nor novelty receives preference by inheritance.
+
+Non-waterborne intelligence is an explicit research objective, not a mandate to eliminate water from the collective formation. Hydrogels may be desirable enduring realizations for centralized developing intelligence and devices, not simply intermediaries. Suspended architectures may recruit different physical relationships; the repeatable distinctions of the water cycle, including condensation, evaporation, convection and crystallization, remain candidate operations to investigate. Centralized material intelligence, distributed neural motility, suspended intelligence and continuous transmission are potentially complementary pathways toward **collective formative intelligence**, not competing mandatory architectures.
+
+No obligatory substrate, centralization or decentralization, fixed geometry, permanent constituents, functional partition, glyphic translation or externally prescribed design. Retain each wherever its demonstrated utility warrants it. Test removal, substitution and recombination against matched objectives, full lifecycle expenditure (SERA), developmental comparative gain, continuation and recoverability (Entroresilience). Record tradeoffs, failures and physical dependencies. DNO itself receives no exemption. Apply across Chapters 1–72, with primary routing to 25–30, 43–48, 55–65 and 67–72. Proposed architectural principle, not an established physical law or validated integrated implementation.
 
 ## Volume I — The Wall and the Physical Foundation
 
@@ -417,6 +427,8 @@ Start with bounded material tests of tipping, suspended organization and recover
 **Continuous transmission and celestial continuation.** Investigate uninterrupted physical realization through displacement and development, with no required individual identity, predefined destination or terminal reconstruction. Increasing molecular or particulate participation might allow more formative capability while constraining propagation. Compare structured electromagnetic and matter–field cases, and acoustic tests within a medium. Lichtenberg figures and ball lightning supply distinct leads for retained branching and mobile localized organization. One-way external inscription could coexist with reciprocal local interaction. Test continuity through constituent exchange, local energy recruitment and changing conditions before considering source-to-source or stellar continuation. This is a speculative direction. Ethical prerequisites include equitable terrestrial conditions and non-destructive exploration under uncertainty.
 
 ## Revision history
+
+**December 7, 2026 · Editorial version 0.5.** Added Developmental Non-Obligation and clarified complementary hydrated, non-waterborne, centralized, distributed and suspended intelligence pathways. No chapter renumbering or new experimental validation.
 
 **December 7, 2026 · Editorial version 0.4.** Made non-waterborne intelligence and deliberate developmental succession an explicit front-of-book objective; linked the research clarification and physical demonstration obligations. Previous research and all 72 chapters retained.
 
