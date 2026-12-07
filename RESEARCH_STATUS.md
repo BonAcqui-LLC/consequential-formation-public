@@ -44,3 +44,5 @@ See the linked December 6 dossiers in the [book outline](BOOK_OUTLINE.md).
 ## December 7 clarification
 
 Non-waterborne intelligence with developing operative physical morphology is an explicit program objective, not an established capability or priority claim. Existing silicon AI and adaptive material systems are mandatory comparators. Hydrated experiments remain investigative intermediaries; water dependence, causal acquisition, autonomy and lifecycle expenditure require controlled comparisons. [Research clarification](research/continuity/2026-12-07-non-waterborne-intelligence-developmental-succession.md).
+
+Developmental Non-Obligation (DNO) is a proposed architectural research principle, not a physical law or demonstrated integrated capability. Hydrated centralized intelligence and devices may be enduring realizations; non-waterborne and suspended pathways remain open and complementary. Test architectural necessities and tradeoffs against matched objectives and complete lifecycle expenditure. [DNO dossier](research/continuity/2026-12-07-developmental-non-obligation.md).
