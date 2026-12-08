@@ -1,6 +1,6 @@
 # The Consequential Formation Reference
 
-## Editorial version 0.6 — December 7, 2026
+## Editorial version 0.7 — December 8, 2026
 
 The reference follows how encounters change the conditions of later formation. Its 12 volumes and 72 stable chapters are editorial groupings. Read across them to follow the same question from physical observation through material experiments, engineering and governance. The proposed universal law retains its [foundational status and evidence obligations](FOUNDATIONAL_LAW_CONSEQUENTIAL_FORMATION.md). The [research status ledger](RESEARCH_STATUS.md) distinguishes measurements, interpretations, working hypotheses and speculative extensions.
 
@@ -69,6 +69,16 @@ No obligatory substrate, centralization or decentralization, fixed geometry, per
 **Nesting is the proposed development of an invitation to continuation through retained consequence.** Nesting develops local availability; locomotion extends availability and reach; probing develops opportunities for discrimination; retained distinctions condition navigation. Examine animals, plants, microorganisms and all previously recorded groupings, including physical and chemical precursors. The nest need not have a wall. Defense/fear, tipping, redistribution of support and renewed engagement with gradients are connected research leads, not universal mechanisms presumed demonstrated. The Earth–Moon contrast motivates investigation of sustained liquid water as an affordance for recursively recruitable nesting and probing; water alone does not guarantee life, and lunar mineral nesting is not absent.
 
 **Routing:** introduce in Chapters 2–4 and 7–10; extend through 15, 19–24, 25–36, 37–42, 43–48, 49–54, 55–63 and 67–72. Compare passive exposure, fixed scanning and adaptive probing; intervene on retained distinctions; measure trajectory, discrimination, held-out transfer, nesting-conditioned opportunities, recovery and lifecycle expenditure. Include failed nesting, detrimental residue and alternative substrates. Integrate the impression fold, propagation as defense, SERA, Entroresilience, CNTM and DNO. These are working hypotheses, not established universal laws or validated novel mechanisms. Principle of Non-Exemption applies.
+
+## Foundational research lead — Consequential Return and Formative Sensation (December 8, 2026)
+
+[Read the research dossier and experimental obligations](research/continuity/2026-12-08-consequential-return-and-formative-sensation.md).
+
+Originating observation: “echo, reverb, reflection, resonance - sensation. This is how we've learned to record - many versions of the same mechanism.” Investigate shared formative relationships rather than assume identical mechanisms: propagation encounters morphology; reflection, transmission, absorption, scattering, delay, attenuation and interference afford distinctions; retained differences can condition subsequent propagation and comparison. Distinguish continuing dynamic response (including reverberation) from durable morphological recording, and test their coupling. A literal returning signal is not obligatory; follow the residue, including what never returns.
+
+**The return develops the probe** is a candidate mechanism connecting Probe–Navigation and Nesting to the impression fold: probe, propagate, encounter, return, retain, navigate are potentially concurrent relationships, not required serial stages. Compare physical recording and natural sensation, spiderweb transmission, optical division, constructive/destructive interference, architecture in suspension and formative computing. Require causal intervention on retained morphology, matched fixed-medium and reset controls, held-out discrimination and navigation tests, lifecycle expenditure and explicit failure criteria. Preserve the gravitational return-channel hypothesis separately from established wave reflection mechanisms.
+
+**Routing:** introduce in Chapters 7–10; extend through 14–30, 43–48, 52, 55–63 and 67–72. Working hypothesis; no universal mechanism, novel physical law or integrated realization established. Principle of Non-Exemption applies.
 
 ## Volume I — The Wall and the Physical Foundation
 
