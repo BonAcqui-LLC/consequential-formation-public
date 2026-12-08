@@ -1,6 +1,6 @@
 # The Consequential Formation Reference
 
-## Editorial version 0.9 — December 8, 2026
+## Editorial version 0.10 — December 8, 2026
 
 The reference follows how encounters change the conditions of later formation. Its 12 volumes and 72 stable chapters are editorial groupings. Read across them to follow the same question from physical observation through material experiments, engineering and governance. The proposed universal law retains its [foundational status and evidence obligations](FOUNDATIONAL_LAW_CONSEQUENTIAL_FORMATION.md). The [research status ledger](RESEARCH_STATUS.md) distinguishes measurements, interpretations, working hypotheses and speculative extensions.
 
@@ -101,6 +101,14 @@ Investigate waveform generation through successive local constraint, accumulatio
 **Distributed expertise:** device-level agents continually develop local expertise, volunteer consequential differences to central synthesis, and make relevant verified changes available to incoming recruitment first, with deeper history accessible. Preserve operative availability without compulsory maximal expenditure. Test causal retention, local differentiation, integration gains and lifecycle costs. Programmatic semantic-symbolic representation remains a future research direction, not a substitute for physical evidence.
 
 **Routing:** Chapters 4–12, 14–30, 37–66 and 67–72; primary homes 43–54, 55–63 and 70. Connect Probe–Navigation, Consequential Return, physical inscription and mobility, DNO, SERA and ConnectorDome. Working hypotheses and architectural requirements; no universal mechanism or experimental validation asserted.
+
+## Curative research lead — Host-Cessation Signaling and Sequential Therapeutic Priming (December 8, 2026)
+
+[Read the Cytotrophics research dossier v0.1](https://github.com/BonAcqui-LLC/cytotrophics/blob/main/projects/cytotrophics-framework/host-cessation-signaling-and-sequential-therapeutic-priming.md).
+
+Investigate whether physical distinctions associated with host cessation can alter malignant cell state without compromising the living host, and whether resulting changes reveal a selective therapeutic vulnerability. The originating questions concern composite decomposition-associated signals, measurable disruption ("shock") and durable loss of malignant proliferation ("forfeiture"), potentially through sequential therapeutic priming. Preserve the additional hypothesis of sensory deprivation / competing-signal isolation, distinguished from depriving the living host of physiological support. No consciousness or intentional interpretation is attributed to cells. Bordonaro (2019) provides conceptual precedent; Buyko et al. (2026) provide comparative postmortem murine liver transcript measurements. Postmortem survival, defensive adaptation, isolation stress, sample degradation and death-associated tumor repopulation are competing explanations and safety concerns. No universal death signature, clinical utility or novelty established.
+
+**Routing:** Chapters 37–54, 67–70; connect Body as Probe, sensorium/reasoner, propagation as defense, Follow the Residue and Cytotrophics. Initial work restricted to literature and existing datasets; independent qualified institutional review required before any experimental protocol. No clinical interventions, doses, mixtures, animal experiments or deployment authorized. Principle of Non-Exemption applies.
 
 ## Volume I — The Wall and the Physical Foundation
 
