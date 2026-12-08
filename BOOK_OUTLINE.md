@@ -1,6 +1,6 @@
 # The Consequential Formation Reference
 
-## Editorial version 0.7 — December 8, 2026
+## Editorial version 0.8 — December 8, 2026
 
 The reference follows how encounters change the conditions of later formation. Its 12 volumes and 72 stable chapters are editorial groupings. Read across them to follow the same question from physical observation through material experiments, engineering and governance. The proposed universal law retains its [foundational status and evidence obligations](FOUNDATIONAL_LAW_CONSEQUENTIAL_FORMATION.md). The [research status ledger](RESEARCH_STATUS.md) distinguishes measurements, interpretations, working hypotheses and speculative extensions.
 
@@ -79,6 +79,16 @@ Originating observation: “echo, reverb, reflection, resonance - sensation. Thi
 **The return develops the probe** is a candidate mechanism connecting Probe–Navigation and Nesting to the impression fold: probe, propagate, encounter, return, retain, navigate are potentially concurrent relationships, not required serial stages. Compare physical recording and natural sensation, spiderweb transmission, optical division, constructive/destructive interference, architecture in suspension and formative computing. Require causal intervention on retained morphology, matched fixed-medium and reset controls, held-out discrimination and navigation tests, lifecycle expenditure and explicit failure criteria. Preserve the gravitational return-channel hypothesis separately from established wave reflection mechanisms.
 
 **Routing:** introduce in Chapters 7–10; extend through 14–30, 43–48, 52, 55–63 and 67–72. Working hypothesis; no universal mechanism, novel physical law or integrated realization established. Principle of Non-Exemption applies.
+
+## Foundational research priority — Encapsulation, waveform succession and the physical inscription (December 8, 2026)
+
+[Read the complete research dossier and experimental obligations](research/continuity/2026-12-08-encapsulation-waveforms-physical-inscription-and-mobility.md).
+
+Investigate waveform generation through successive local constraint, accumulation and release: the waveform generates the proposed dominoes rather than traversing a preconstructed chain. Extend from seismic and aquatic disturbances through light, preserving measured differences without a material/immaterial partition. CF Globe experiments must permit waveforms to emerge, not prescribe them; compare nonwave outcomes, radial gradients, tolerance and residue. The persistent vibrating bubble motivates perturbation-sustained encapsulation, volumetric deficit accounting, nested fluid comparators, pressure differentials and cavitation signaling. Sustained geometry alone is not demonstrated adaptive retention.
+
+**The Ħ inscription challenge:** a novel glyph encounter recruits existing associations and may develop a physical inscription. “Anesthesia, numbing, neurological disease/illness, sleep deprivation, exhaustion - the printer suffers.” Investigate failed inscription, retention, recruitment and recovery without assigning unresolved observations to an independent realm. The hydration–mobility hypothesis proposes that compromised operation may trace to loss of available mobility and inability to sustain prior rates of interaction and resolution. Preserve the full proposition as an open causal hypothesis, not a universal medical explanation; distinguish hydration, ionic transport, viscosity, injury, receptor effects and competing mechanisms. Test causal changes and restoration, not merely correlation.
+
+**Routing:** Chapters 5, 7–10, 14–30, 31–42, 43–54, 55–63, 67–72. Connect the November 23–24 water research, impression fold, Probe–Navigation, Consequential Return, SERA, Entroresilience, DNO and Architecture in Suspension. No universal waveform mechanism, integrated comparator or hydration etiology demonstrated. Principle of Non-Exemption applies.
 
 ## Volume I — The Wall and the Physical Foundation
 
