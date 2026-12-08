@@ -1,6 +1,6 @@
 # The Consequential Formation Reference
 
-## Editorial version 0.5 — December 7, 2026
+## Editorial version 0.6 — December 7, 2026
 
 The reference follows how encounters change the conditions of later formation. Its 12 volumes and 72 stable chapters are editorial groupings. Read across them to follow the same question from physical observation through material experiments, engineering and governance. The proposed universal law retains its [foundational status and evidence obligations](FOUNDATIONAL_LAW_CONSEQUENTIAL_FORMATION.md). The [research status ledger](RESEARCH_STATUS.md) distinguishes measurements, interpretations, working hypotheses and speculative extensions.
 
@@ -59,6 +59,16 @@ Water is a foundational investigative resource and a potential developmental con
 Non-waterborne intelligence is an explicit research objective, not a mandate to eliminate water from the collective formation. Hydrogels may be desirable enduring realizations for centralized developing intelligence and devices, not simply intermediaries. Suspended architectures may recruit different physical relationships; the repeatable distinctions of the water cycle, including condensation, evaporation, convection and crystallization, remain candidate operations to investigate. Centralized material intelligence, distributed neural motility, suspended intelligence and continuous transmission are potentially complementary pathways toward **collective formative intelligence**, not competing mandatory architectures.
 
 No obligatory substrate, centralization or decentralization, fixed geometry, permanent constituents, functional partition, glyphic translation or externally prescribed design. Retain each wherever its demonstrated utility warrants it. Test removal, substitution and recombination against matched objectives, full lifecycle expenditure (SERA), developmental comparative gain, continuation and recoverability (Entroresilience). Record tradeoffs, failures and physical dependencies. DNO itself receives no exemption. Apply across Chapters 1–72, with primary routing to 25–30, 43–48, 55–65 and 67–72. Proposed architectural principle, not an established physical law or validated integrated implementation.
+
+## Foundational research priority — Probe–Navigation and Nesting (December 7, 2026)
+
+[Read the research dossier and experimental obligations](research/continuity/2026-12-07-probe-navigation-and-nesting.md).
+
+**Establish probing and nesting early**, before imposing categorical boundaries on life or intelligence. Retained consequence is compulsory in the CF foundational proposition; durable, locally accessible and recruitable retention is conditional. Investigate the developmental turn where formation extends its own opportunity for sensation: “Where we see reaching for sensation in any form, it seems that could be the turn.” Probe, encounter, differentiation, retention, comparison and navigation can co-develop; the consequences of previous reach condition subsequent reach. Failure may become a navigational distinction, without guaranteeing useful adaptation. No absolute origin, intentional observer or externally prescribed destination is assumed.
+
+**Nesting is the proposed development of an invitation to continuation through retained consequence.** Nesting develops local availability; locomotion extends availability and reach; probing develops opportunities for discrimination; retained distinctions condition navigation. Examine animals, plants, microorganisms and all previously recorded groupings, including physical and chemical precursors. The nest need not have a wall. Defense/fear, tipping, redistribution of support and renewed engagement with gradients are connected research leads, not universal mechanisms presumed demonstrated. The Earth–Moon contrast motivates investigation of sustained liquid water as an affordance for recursively recruitable nesting and probing; water alone does not guarantee life, and lunar mineral nesting is not absent.
+
+**Routing:** introduce in Chapters 2–4 and 7–10; extend through 15, 19–24, 25–36, 37–42, 43–48, 49–54, 55–63 and 67–72. Compare passive exposure, fixed scanning and adaptive probing; intervene on retained distinctions; measure trajectory, discrimination, held-out transfer, nesting-conditioned opportunities, recovery and lifecycle expenditure. Include failed nesting, detrimental residue and alternative substrates. Integrate the impression fold, propagation as defense, SERA, Entroresilience, CNTM and DNO. These are working hypotheses, not established universal laws or validated novel mechanisms. Principle of Non-Exemption applies.
 
 ## Volume I — The Wall and the Physical Foundation
 
