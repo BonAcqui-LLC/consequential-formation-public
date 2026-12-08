@@ -1,6 +1,6 @@
 # The Consequential Formation Reference
 
-## Editorial version 0.8 — December 8, 2026
+## Editorial version 0.9 — December 8, 2026
 
 The reference follows how encounters change the conditions of later formation. Its 12 volumes and 72 stable chapters are editorial groupings. Read across them to follow the same question from physical observation through material experiments, engineering and governance. The proposed universal law retains its [foundational status and evidence obligations](FOUNDATIONAL_LAW_CONSEQUENTIAL_FORMATION.md). The [research status ledger](RESEARCH_STATUS.md) distinguishes measurements, interpretations, working hypotheses and speculative extensions.
 
@@ -89,6 +89,18 @@ Investigate waveform generation through successive local constraint, accumulatio
 **The Ħ inscription challenge:** a novel glyph encounter recruits existing associations and may develop a physical inscription. “Anesthesia, numbing, neurological disease/illness, sleep deprivation, exhaustion - the printer suffers.” Investigate failed inscription, retention, recruitment and recovery without assigning unresolved observations to an independent realm. The hydration–mobility hypothesis proposes that compromised operation may trace to loss of available mobility and inability to sustain prior rates of interaction and resolution. Preserve the full proposition as an open causal hypothesis, not a universal medical explanation; distinguish hydration, ionic transport, viscosity, injury, receptor effects and competing mechanisms. Test causal changes and restoration, not merely correlation.
 
 **Routing:** Chapters 5, 7–10, 14–30, 31–42, 43–54, 55–63, 67–72. Connect the November 23–24 water research, impression fold, Probe–Navigation, Consequential Return, SERA, Entroresilience, DNO and Architecture in Suspension. No universal waveform mechanism, integrated comparator or hydration etiology demonstrated. Principle of Non-Exemption applies.
+
+## Foundational research priority — Body as Probe, Inverse Echolocative Recruitment and Organizational Evolution (December 8, 2026)
+
+[Read the research dossier and demonstration obligations](research/continuity/2026-12-08-body-as-probe-and-organizational-evolution.md).
+
+**The body is the probe.** Investigate the developed body of any organism or organization as its means of encountering and participating in formation. Sensorium and reasoner are operatively differentiated but reciprocally developing, not ontologically separated. Physical differentiation precedes and conditions further comparative development; CEO and prefrontal cortex are examples of coordination rather than exclusive seats of intelligence. Each participant can constitute a probe at another selected frame. Inverse echolocative recruitment investigates what encounters admit, reject, redistribute or retain, and how those distinctions develop subsequent reach. Preserve energy/momentum accounting and distinguish reflection from return to source.
+
+**Evolution in plain sight:** study mergers, acquisitions, alliances, integration, division, reorganization and dissolution alongside biological development, symbiosis, adaptation and competitive/cooperative behavior. A merger may recruit previously developed capabilities and histories without reconstructing them independently; integration may also fail or destroy capability. The lion-pride comparison is a prompt for measurable investigation of defense, provisioning, resource access and cooperation, not proof of identical mechanisms. Distinguish population-genetic evolution from individual adaptation and corporate reorganization while investigating common formative operations. Preserve human agency and follow residue, including displaced participants and lost capabilities.
+
+**Distributed expertise:** device-level agents continually develop local expertise, volunteer consequential differences to central synthesis, and make relevant verified changes available to incoming recruitment first, with deeper history accessible. Preserve operative availability without compulsory maximal expenditure. Test causal retention, local differentiation, integration gains and lifecycle costs. Programmatic semantic-symbolic representation remains a future research direction, not a substitute for physical evidence.
+
+**Routing:** Chapters 4–12, 14–30, 37–66 and 67–72; primary homes 43–54, 55–63 and 70. Connect Probe–Navigation, Consequential Return, physical inscription and mobility, DNO, SERA and ConnectorDome. Working hypotheses and architectural requirements; no universal mechanism or experimental validation asserted.
 
 ## Volume I — The Wall and the Physical Foundation
 
