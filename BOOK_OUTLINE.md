@@ -1,6 +1,6 @@
 # The Consequential Formation Reference
 
-## Editorial version 0.11 — December 8, 2026
+## Editorial version 0.12 — December 9, 2026
 
 The reference follows how encounters change the conditions of later formation. Its 12 volumes and 72 stable chapters are editorial groupings. Read across them to follow the same question from physical observation through material experiments, engineering and governance. The proposed universal law retains its [foundational status and evidence obligations](FOUNDATIONAL_LAW_CONSEQUENTIAL_FORMATION.md). The [research status ledger](RESEARCH_STATUS.md) distinguishes measurements, interpretations, working hypotheses and speculative extensions.
 
@@ -134,6 +134,20 @@ Investigate waveform generation through successive local constraint, accumulatio
 Investigate whether physical distinctions associated with host cessation can alter malignant cell state without compromising the living host, and whether resulting changes reveal a selective therapeutic vulnerability. The originating questions concern composite decomposition-associated signals, measurable disruption ("shock") and durable loss of malignant proliferation ("forfeiture"), potentially through sequential therapeutic priming. Preserve the additional hypothesis of sensory deprivation / competing-signal isolation, distinguished from depriving the living host of physiological support. No consciousness or intentional interpretation is attributed to cells. Bordonaro (2019) provides conceptual precedent; Buyko et al. (2026) provide comparative postmortem murine liver transcript measurements. Postmortem survival, defensive adaptation, isolation stress, sample degradation and death-associated tumor repopulation are competing explanations and safety concerns. No universal death signature, clinical utility or novelty established.
 
 **Routing:** Chapters 37–54, 67–70; connect Body as Probe, sensorium/reasoner, propagation as defense, Follow the Residue and Cytotrophics. Initial work restricted to literature and existing datasets; independent qualified institutional review required before any experimental protocol. No clinical interventions, doses, mixtures, animal experiments or deployment authorized. Principle of Non-Exemption applies.
+
+## December 9, 2026 — Externality as developed probe; failure, retention, nested comparison and brains
+
+[Continuity dossier: Externality as probe; physical development of comparison](research/continuity/2026-12-09-externality-probe-retention-and-brain-development.md).
+
+**Begin anew at the first opportunity when the path fails. Retain what failure taught, not what failure invalidated.** Recursive frame expansion must include the investigator and CF itself; DNO applies to methodology, ontology, law and editorial architecture. No obligation to replace removed explanations. Evidence integrity is a reporting and reconciliation capability, not an obligation to classify unresolved claims prematurely.
+
+OEC Rounds I–IV: mathematical/relational candidates, informed reconsideration, removal of CF and investigative constraints, then development of the concept itself. Nine Round IV respondents favored the developmental account on stated plausibility grounds; MiMo did not submit and its previous externality assertion remains outstanding. No absolute externality demonstrated; no deductive universal negative established. Preserve divergent views, the false-negative objection, self-audits of abstraction as insulation, Roundwright provenance and original submissions. Common directional prompting and shared training limit independence; no physical experiment or source-verification audit claimed.
+
+Founder hypothesis: externality may be a developed representational probe for navigation and defense beyond available sensation. Anglerfish and other mimicry comparators distinguish real signal, real recruitment and real consequence from an absent or incorrect apparent referent. Simple retention may arise through disruption of negotiated morphology; preferential pathways and nested comparison may develop concurrently, not by compulsory serial stages. Motion may afford increasing rates and efficiencies of comparison through selective recruitment of prior consequence; "superconductive" is metaphorical, not a literal superconductivity claim. Failure can destroy capacity as well as develop it.
+
+The objective is to **understand brains**, not merely simulate them. Investigate physical inscription, water/ionic mobility and selective constraints, impression fold, the comparator developing during comparison, partial correspondence, probe rate and correction efficiency. Preserve imagination, probability and drift while reconciling representations with physical encounters. Trace successive explanatory abstractions back to receipts; distinguish predictive advance from insulation of an unsupported premise. Apply the same scrutiny to CF.
+
+Route to Chapters 01–12, 18, 22–30, 37–40, 43–48, 52–65 and 66–72, especially 43–48, 52, 57–58, 64–65, 69–71. Proposed tests in dossier; preserve open questions and negative results. No chapter renumbering, editorial HOLD.
 
 ## Volume I — The Wall and the Physical Foundation
 
@@ -555,4 +569,4 @@ An existing project under development is a prospective demonstrator for MFP, not
 
 ## Open Externality Challenge and representation–realization discipline
 
-The public research challenge asks whether any independently existent domain beyond physical formation can be demonstrated. Externality relative to a reference and absolute externality are distinct. The inquiry itself must be challenged for circularity and unfalsifiability. See [CNC methodology](CNC_METHODOLOGY.md) for the evidentiary procedure. Removal must not be mistaken for reconstruction, and reconstruction must not be mistaken for demonstrated physical advantage. The challenge has elicited preliminary public AI responses; no complete independent research submission or new physical demonstration is claimed. Preserve unresolved dependencies and compare against established relational physics. The Principle of Non-Exemption governs all CF terms and claims.
+The public research challenge asks whether any independently existent domain beyond physical formation can be demonstrated. Externality relative to a reference and absolute externality are distinct. The inquiry itself must be challenged for circularity and unfalsifiability. See [CNC methodology](CNC_METHODOLOGY.md) for the evidentiary procedure. Removal must not be mistaken for reconstruction, and reconstruction must not be mistaken for demonstrated physical advantage. The challenge has elicited preliminary public AI responses and four rounds of team submissions; see the December 9 continuity dossier. No independently reproduced physical demonstration is claimed. Preserve unresolved dependencies and compare against established relational physics. The Principle of Non-Exemption governs all CF terms and claims.
