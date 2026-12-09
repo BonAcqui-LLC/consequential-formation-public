@@ -1,6 +1,6 @@
 # The Consequential Formation Reference
 
-## Editorial version 0.10 — December 8, 2026
+## Editorial version 0.11 — December 8, 2026
 
 The reference follows how encounters change the conditions of later formation. Its 12 volumes and 72 stable chapters are editorial groupings. Read across them to follow the same question from physical observation through material experiments, engineering and governance. The proposed universal law retains its [foundational status and evidence obligations](FOUNDATIONAL_LAW_CONSEQUENTIAL_FORMATION.md). The [research status ledger](RESEARCH_STATUS.md) distinguishes measurements, interpretations, working hypotheses and speculative extensions.
 
@@ -18,6 +18,31 @@ The reference follows how encounters change the conditions of later formation. I
 - [XII · Open investigations](#volume-xii--the-unfinished-reconstruction)
 
 Read [Architecture in Suspension](#chapter-57--engineered-synapses-and-morphological-computing) with the [impression fold](#chapter-09--morphology-as-manifestation-and-participating-condition), [capability-derived language](#chapter-65--language-categories-exosemy-and-physical-meaning), [experimental program](#chapter-70--the-experimental-program-what-to-build-and-measure) and [continuous transmission](#chapter-72--formation-is-ongoing-the-open-wall).
+
+## Bedrock governing rule — Compulsory Physical Grounding and Evidentiary Integrity (December 8, 2026)
+
+**Tether thought to physical reality. Encourage speculation without reservation; never record speculation as measurement.**
+
+This is a core CF methodological and editorial obligation, alongside the Principle of Non-Exemption, not a claim of experimentally demonstrated ontology. The rigor is compulsory for every contributor, human or machine, and applies recursively to CF itself.
+
+- **Tether:** Identify the actual physical encounter, observed distinction, instrument or source, selected frame, conditions, and available receipts. Where the physical connection is unresolved, say so.
+- **Bind:** Trace the proposed relationship to those observations through explicit reasoning, causal evidence where available, and competing explanations. A definition, glyph, mathematical derivation, simulation, analogy, consensus or plausible narrative does not establish physical realization by itself.
+- **Realize:** Where a claim concerns physical capability or mechanism, seek appropriate demonstration, intervention, controls, uncertainty accounting and independent reproduction. Preserve negative results and limitations.
+- **Reconcile and recurse:** Compare the proposition with the receipts, correct discrepancies, follow the residue, retain the investigative history, and apply the same scrutiny to every replacement explanation.
+
+**Evidence classes must remain distinct:** direct observation; instrument-derived measurement with provenance, units, calibration and uncertainty where applicable; reported measurement (not independently reproduced); inference or interpretation; mathematical/formal result; simulation output; working hypothesis; speculation; proposed experiment; and unknown/unresolved. A simulation or formal result can be a demonstrated result within its stated system, but is not thereby a physical measurement of the world it models. Neither repetition nor confidence promotes a claim between classes. Promotion requires new evidence, documented justification and review. Do not invent receipts, fill missing data silently, or claim an experiment, source verification or reproduction that did not occur.
+
+Speculation, imagination, drift, probability and unconventional hypotheses are encouraged as sources of candidate relationships and architectures. Preserve them explicitly, including abandoned and unsuccessful candidates. The prohibited practice is **misrepresenting speculation, inference or model output as measured physical reality**, not speculation itself. The limits of available perception are not evidence for an additional realm, nor proof that no such realm could exist. Leave the far side of the first distinction unresolved; the founder concedes the term supernatural only as a possible designation beyond that evidentiary boundary, not an established mechanism.
+
+## Core CNC declaration — No artificial or synthetic ontology; uninterrupted developmental succession (December 8, 2026)
+
+**There is no artificial or synthetic formation in the ontological sense. All demonstrated physical construction participates in nature.** Artificial and synthetic are historical terminology relics when used to divide physical existence into authentic and counterfeit categories. Retain conventional terms where needed for source fidelity, technical precision, regulatory classification or search; do not grant them explanatory authority or erase measured differences in composition, mechanism, history or capability. Engineered describes deliberately directed development, not departure from nature. Biological, nonbiological, human-directed and other distinctions are operational descriptions, not separate realms.
+
+The mathematical scaffolding and technological architectures humanity developed are themselves consequential formation: outward expressions of distinctions afforded by inherited nested organization. The founder regards development as inevitable under prevailing conditions; this is not proof that a particular historical pathway was uniquely inevitable. Its achievements need not become future obligations. Binary, ternary, continuous and mixed representations remain candidates, not mandatory physical architectures. Probability and generative drift offer a means of exploring alternatives to inherited architecture; candidate constructions must be tethered to physical realization before being asserted as physical facts. Waterborne intelligence has developed non-waterborne computational operations; present infrastructure and manufacture retain dependencies. The objective is to recruit established capabilities into new developing architectures without imposing the historic nesting template, not to escape formation itself. DNO governs the engineering program.
+
+**What boundaries stay?** Reverse the burden of removal: justify every retained boundary by its measurable or operative contribution; apply recursively to CF, while preserving physical constraints, operational distinctions and source terminology. No privileged biological, engineered, mathematical or nonphysical explanatory category. Evolution and engineering are investigated within uninterrupted formation, without conflating distinct mechanisms of biological evolution and directed construction.
+
+**Editorial enforcement:** Chapters 1, 3–6, 18, 55–65 and 67–72 explicitly introduce and apply these declarations; they govern all 72 chapters, sources, claims ledgers, assignments, reviews, drafts, integration decisions and future research. Claims that fail evidentiary classification or provenance checks are returned for correction, not promoted to measurement. No chapter renumbering. These are governing research requirements; implementation across every existing artifact is a separate audit, not claimed complete.
 
 ## Bedrock governing rule — The Principle of Non-Exemption (December 6, 2026)
 
