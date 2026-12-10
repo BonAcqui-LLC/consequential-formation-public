@@ -1,6 +1,6 @@
 # The Consequential Formation Reference
 
-## Editorial version 0.13 — December 10, 2026
+## Editorial version 0.14 — December 10, 2026
 
 The reference follows how encounters change the conditions of later formation. Its 12 volumes and 72 stable chapters are editorial groupings. Read across them to follow the same question from physical observation through material experiments, engineering and governance. The proposed universal law retains its [foundational status and evidence obligations](FOUNDATIONAL_LAW_CONSEQUENTIAL_FORMATION.md). The [research status ledger](RESEARCH_STATUS.md) distinguishes measurements, interpretations, working hypotheses and speculative extensions.
 
@@ -160,6 +160,22 @@ Route to Chapters 01–12, 18, 22–30, 37–40, 43–48, 52–65 and 66–72, e
 **Universality of Systemic Expertise and Natural Math:** James's longstanding teaching concerns transfer of deep systemic understanding across domains. Melissa's December 5–10 handoff reports frozen spring, electrostatic and chemical models, information-preservation tests, limited cross-domain transfer with failures, and a preliminary AI memory pilot. The five distinctions (connection, influence, change, persistence, inherited state) guide the proposed fourth domain, geyser cycles. Retain existing mathematics, compare against conventional organization, and conduct the proposed matched 45-run experiment before claiming memory benefit. No new theorem, physical validation, universal mechanism or predictive superiority established.
 
 **Routing:** Chapters 01–12, 13–24, 25–36, 43–48, 55–65, 67–72; primary homes 09, 18, 31–36, 57, 65, 70–72. Compare withheld-cycle predictions, matched history and reset controls, residue intervention, full lifecycle energy and cross-domain transfer with explicit counterexamples. Preserve all 72 chapter IDs and the Principle of Non-Exemption.
+
+---
+
+## Foundational research milestone — December 10, 2026: Bioglobe Isolation, inscription and Entroresilience
+
+[Read the continuity dossier](research/continuity/2026-12-10-bioglobe-inscription-representation-entroresilience.md).
+
+**Representational Non-Obligation (RNO)** provisionally extends DNO: investigate whether increasing comparative rate, differential grounding and direct formative participation can reduce historically necessary compression and symbolic reconstruction. Preserve representation wherever it earns utility; test question-relative information loss, sensing limits, fidelity, latency and lifecycle expenditure. Melissa's blasphemy analogy motivates scrutiny of representational supremacy: verified physical observations need not conform to a description; descriptions must earn correspondence. Preserve established measurements and apply the same obligation to CF.
+
+**Solar-Referenced Consequential Formation and Bioglobe Isolation:** select the Sun within the solar system as a common initial physical reference, retain measured Sun–Earth–Moon relationships, and provisionally withhold other influences during reconstruction subject to evidence and frame expansion. Melissa's Petri dish and James's suspended globe/grow-light are investigative analogies, not cosmological or orbital models. Observe uninterrupted causal inheritance, rise, decline, sediment and renewed recruitment without an obligatory human culmination. Boundaries remain useful relative descriptions, not absolute interior/exterior. Sediment as “sentimental nostalgia” preserves the founder's metaphor for retained residue, not a claim of intact former capability. Monumental achievements, including Webb, are candidate markers of extended formative participation and probe development, not comprehensive records or ranked intellectual peaks.
+
+**Inscription and embodied reasoning:** investigate organized retention as developmental continuation of physical retention through organisms, glyphs, mathematics, language, electronic storage and distributed recruitment. James: “There is no separation whatsoever between what we create and what we are.” Preserve distinctions of mechanism, capability and interpretation without introducing an ontological separation. Compare direct recruitment of retained physical relationships with representational computation. Natural Math supplies question-relative transfer and information-preservation checks.
+
+**Entroresilience:** James explicitly identified the existing research program as the connection between runaway expansion, formative accommodation and cooperation without presumed central physical enforcement. Measure continuation across the dependencies that afford it, not only at the locally benefiting realization. Include exported burdens, replenishment, delayed consequences, recovery and comparative capability. Preserve the existing flatline criterion's declared residuals, weights and recoverable range. Equilibrium does not establish moral outcomes or guarantee cooperation. No universal metric, validated social architecture, monotonic intelligence growth or physical demonstration claimed.
+
+**Routing:** Chapters 01–06, 07–24, 25–36, 37–54, 55–65 and 66–72; preserve all 72 chapter IDs. Compare representational and embodied architectures, bounded reference models, retention interventions, probe reach and dependency-aware burden accounting against conventional controls. All proposed names remain provisional; Principle of Non-Exemption applies.
 
 ---
 
@@ -530,6 +546,8 @@ Start with bounded material tests of tipping, suspended organization and recover
 **Continuous transmission and celestial continuation.** Investigate uninterrupted physical realization through displacement and development, with no required individual identity, predefined destination or terminal reconstruction. Increasing molecular or particulate participation might allow more formative capability while constraining propagation. Compare structured electromagnetic and matter–field cases, and acoustic tests within a medium. Lichtenberg figures and ball lightning supply distinct leads for retained branching and mobile localized organization. One-way external inscription could coexist with reciprocal local interaction. Test continuity through constituent exchange, local energy recruitment and changing conditions before considering source-to-source or stellar continuation. This is a speculative direction. Ethical prerequisites include equitable terrestrial conditions and non-destructive exploration under uncertainty.
 
 ## Revision history
+
+- **December 10, 2026 (0.14):** Bioglobe Isolation, Solar-Referenced CF, Representational Non-Obligation, inscription as organized retention, monumental probes and dependency-aware Entroresilience. [Continuity dossier](research/continuity/2026-12-10-bioglobe-inscription-representation-entroresilience.md). No chapter renumbering or evidence promotion.
 
 - **December 10, 2026 (0.13):** Pregeometry, Melissa's consequential gearing, cyclic event morphology, formative tolerance, gravity-assisted escapement, systemic expertise and Natural Math convergence; [continuity dossier](research/continuity/2026-12-09-10-pregeometry-event-cycles-natural-math.md). No chapter renumbering or evidence promotion.
 
