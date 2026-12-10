@@ -59,3 +59,16 @@ Developmental Non-Obligation (DNO) is a proposed architectural research principl
 | Working hypotheses and thought experiments | Pregeometry, universal systemic expertise, radial terrestrial development, plant-only removal, formative reach, constraint relinquishment and event-cycle retention. No universal law, historical reconstruction or shared mechanism established. |
 | Proposed experiments | Geyser-cycle observation, withheld-cycle prediction, residue intervention, formative accommodation sweeps, gravity-assisted selective routing with full lifecycle costs, Natural Math transfer and memory controls. No completed physical demonstration. |
 | External source leads | Appozai/Alpöge announcements, linked Zenodo paper and historical/molecular switching literature are recorded as leads; no independent source audit or verified mathematical result in this update. |
+
+
+## December 10, 2026 — Bioglobe, inscription and Entroresilience addendum (v0.14)
+
+[Continuity dossier](research/continuity/2026-12-10-bioglobe-inscription-representation-entroresilience.md).
+
+| Evidence class | Record and limitations |
+| --- | --- |
+| Proposed research methodology | Solar-Referenced CF and Bioglobe Isolation select a Sun-centered investigative frame, not a new cosmology. Grow-light/globe and Petri dish are analogies; preserve measured Sun–Earth–Moon relationships and admit omitted influences when relevant. |
+| Proposed architectural principle | Representational Non-Obligation extends DNO; compare direct participation, differential retention and explicit representation at matched task fidelity, sensing, cost and lifecycle expenditure. No universal elimination or efficiency advantage established. |
+| Working hypotheses and analogies | Uninterrupted Causal Inheritance, sediment as retained residue, inscription as organized retention, embodied reasoning, monumental achievements as probe milestones. No identical mechanisms, complete recoverability, monotonic collective intelligence or validated integrated realization demonstrated. |
+| Extension of existing research | Entroresilience: audit continuation across dependencies, exported burdens, replenishment, delays and recovery, retaining declared residuals, weights and recoverable range. No universal equilibrium, inevitable cooperation, moral conclusion or validated societal metric established. |
+| Proposed experiments | Matched representation-removal controls, bounded reference models, retention interventions, probe reach comparisons and dependency-aware burden accounting; no completed new physical test or independent reproduction. Natural Math frozen models and proposed 45-run experiment unchanged. |
