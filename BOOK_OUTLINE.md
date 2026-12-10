@@ -1,6 +1,6 @@
 # The Consequential Formation Reference
 
-## Editorial version 0.12 — December 9, 2026
+## Editorial version 0.13 — December 10, 2026
 
 The reference follows how encounters change the conditions of later formation. Its 12 volumes and 72 stable chapters are editorial groupings. Read across them to follow the same question from physical observation through material experiments, engineering and governance. The proposed universal law retains its [foundational status and evidence obligations](FOUNDATIONAL_LAW_CONSEQUENTIAL_FORMATION.md). The [research status ledger](RESEARCH_STATUS.md) distinguishes measurements, interpretations, working hypotheses and speculative extensions.
 
@@ -148,6 +148,20 @@ Founder hypothesis: externality may be a developed representational probe for na
 The objective is to **understand brains**, not merely simulate them. Investigate physical inscription, water/ionic mobility and selective constraints, impression fold, the comparator developing during comparison, partial correspondence, probe rate and correction efficiency. Preserve imagination, probability and drift while reconciling representations with physical encounters. Trace successive explanatory abstractions back to receipts; distinguish predictive advance from insulation of an unsupported premise. Apply the same scrutiny to CF.
 
 Route to Chapters 01–12, 18, 22–30, 37–40, 43–48, 52–65 and 66–72, especially 43–48, 52, 57–58, 64–65, 69–71. Proposed tests in dossier; preserve open questions and negative results. No chapter renumbering, editorial HOLD.
+
+## Foundational research milestone — December 9–10, 2026: Pregeometry, Event Cycles and Natural Math
+
+[Read the public continuity dossier](research/continuity/2026-12-09-10-pregeometry-event-cycles-natural-math.md).
+
+**Formation is pregeometry; the gears themselves develop through engagement.** Melissa Clow originated the gearing analogy. James Clow's clarification distinguishes the ongoing physical operation from the geometry assigned to a selected impression. Helium, fracture, radial terrestrial development, the plant-only removal round, solar reference, Brutalism and human construction as extended probe motivate uninterrupted developmental inquiry. Retain operational distinctions without granting exceptionalism, exclusivity or absolute exteriority explanatory privilege. The originating X exchange on absolute shtuka motivates examination of physical versus mathematical causal priority; its reported results and linked physics paper are not independently verified here.
+
+**Corrected Architecture in Suspension scope:** a three-dimensional Chladni-like figure is a single observational frame anywhere in a propagative/recessional event, not necessarily a stationary acoustic pattern. Repeating geyser cycles provide a candidate coupled multiphase comparator: measure recharge, threshold, propagation, recession, fallout and retained effects on subsequent cycles. Distinguish transmission, accommodation, tolerance, development and retention; rate ratio is proposed scaffolding, not a universal threshold. Consequential Escapement and gravity-assisted routing recruit available motion through selective constraint release; full restoration, friction, energy and error accounting required. Molecular analogues do not imply literal gravitational freefall.
+
+**Universality of Systemic Expertise and Natural Math:** James's longstanding teaching concerns transfer of deep systemic understanding across domains. Melissa's December 5–10 handoff reports frozen spring, electrostatic and chemical models, information-preservation tests, limited cross-domain transfer with failures, and a preliminary AI memory pilot. The five distinctions (connection, influence, change, persistence, inherited state) guide the proposed fourth domain, geyser cycles. Retain existing mathematics, compare against conventional organization, and conduct the proposed matched 45-run experiment before claiming memory benefit. No new theorem, physical validation, universal mechanism or predictive superiority established.
+
+**Routing:** Chapters 01–12, 13–24, 25–36, 43–48, 55–65, 67–72; primary homes 09, 18, 31–36, 57, 65, 70–72. Compare withheld-cycle predictions, matched history and reset controls, residue intervention, full lifecycle energy and cross-domain transfer with explicit counterexamples. Preserve all 72 chapter IDs and the Principle of Non-Exemption.
+
+---
 
 ## Volume I — The Wall and the Physical Foundation
 
@@ -516,6 +530,8 @@ Start with bounded material tests of tipping, suspended organization and recover
 **Continuous transmission and celestial continuation.** Investigate uninterrupted physical realization through displacement and development, with no required individual identity, predefined destination or terminal reconstruction. Increasing molecular or particulate participation might allow more formative capability while constraining propagation. Compare structured electromagnetic and matter–field cases, and acoustic tests within a medium. Lichtenberg figures and ball lightning supply distinct leads for retained branching and mobile localized organization. One-way external inscription could coexist with reciprocal local interaction. Test continuity through constituent exchange, local energy recruitment and changing conditions before considering source-to-source or stellar continuation. This is a speculative direction. Ethical prerequisites include equitable terrestrial conditions and non-destructive exploration under uncertainty.
 
 ## Revision history
+
+- **December 10, 2026 (0.13):** Pregeometry, Melissa's consequential gearing, cyclic event morphology, formative tolerance, gravity-assisted escapement, systemic expertise and Natural Math convergence; [continuity dossier](research/continuity/2026-12-09-10-pregeometry-event-cycles-natural-math.md). No chapter renumbering or evidence promotion.
 
 **December 7, 2026 · Editorial version 0.5.** Added Developmental Non-Obligation and clarified complementary hydrated, non-waterborne, centralized, distributed and suspended intelligence pathways. No chapter renumbering or new experimental validation.
 
