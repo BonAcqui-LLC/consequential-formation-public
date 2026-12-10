@@ -46,3 +46,16 @@ See the linked December 6 dossiers in the [book outline](BOOK_OUTLINE.md).
 Non-waterborne intelligence with developing operative physical morphology is an explicit program objective, not an established capability or priority claim. Existing silicon AI and adaptive material systems are mandatory comparators. Hydrated experiments remain investigative intermediaries; water dependence, causal acquisition, autonomy and lifecycle expenditure require controlled comparisons. [Research clarification](research/continuity/2026-12-07-non-waterborne-intelligence-developmental-succession.md).
 
 Developmental Non-Obligation (DNO) is a proposed architectural research principle, not a physical law or demonstrated integrated capability. Hydrated centralized intelligence and devices may be enduring realizations; non-waterborne and suspended pathways remain open and complementary. Test architectural necessities and tradeoffs against matched objectives and complete lifecycle expenditure. [DNO dossier](research/continuity/2026-12-07-developmental-non-obligation.md).
+
+
+## December 10, 2026 — Continuity evidence addendum
+
+[Pregeometry, event cycles and Natural Math](research/continuity/2026-12-09-10-pregeometry-event-cycles-natural-math.md).
+
+| Evidence class | Record and limitations |
+| --- | --- |
+| Reported internal computational findings | Melissa Clow's December 5–10 Natural Math handoff reports frozen spring, electrostatic and chemical models, eight information-preservation comparisons, retrospective transfer and a limited prospective transfer with failures. Not independently reproduced or physically validated; existing mathematical principles, not new theorem. |
+| Exploratory internal AI pilot | One pair, one grader, scores 4/54 vs 14/54; both agents failed core physics, both failed retrieval. No demonstrated reasoning or memory superiority. Proposed 45-run comparison against conventional organization not yet completed. |
+| Working hypotheses and thought experiments | Pregeometry, universal systemic expertise, radial terrestrial development, plant-only removal, formative reach, constraint relinquishment and event-cycle retention. No universal law, historical reconstruction or shared mechanism established. |
+| Proposed experiments | Geyser-cycle observation, withheld-cycle prediction, residue intervention, formative accommodation sweeps, gravity-assisted selective routing with full lifecycle costs, Natural Math transfer and memory controls. No completed physical demonstration. |
+| External source leads | Appozai/Alpöge announcements, linked Zenodo paper and historical/molecular switching literature are recorded as leads; no independent source audit or verified mathematical result in this update. |
