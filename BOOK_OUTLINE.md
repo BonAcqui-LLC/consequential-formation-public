@@ -1,6 +1,6 @@
 # The Consequential Formation Reference
 
-## Editorial version 0.14 — December 10, 2026
+## Editorial version 0.15 — December 11, 2026
 
 The reference follows how encounters change the conditions of later formation. Its 12 volumes and 72 stable chapters are editorial groupings. Read across them to follow the same question from physical observation through material experiments, engineering and governance. The proposed universal law retains its [foundational status and evidence obligations](FOUNDATIONAL_LAW_CONSEQUENTIAL_FORMATION.md). The [research status ledger](RESEARCH_STATUS.md) distinguishes measurements, interpretations, working hypotheses and speculative extensions.
 
@@ -604,3 +604,12 @@ An existing project under development is a prospective demonstrator for MFP, not
 ## Open Externality Challenge and representation–realization discipline
 
 The public research challenge asks whether any independently existent domain beyond physical formation can be demonstrated. Externality relative to a reference and absolute externality are distinct. The inquiry itself must be challenged for circularity and unfalsifiability. See [CNC methodology](CNC_METHODOLOGY.md) for the evidentiary procedure. Removal must not be mistaken for reconstruction, and reconstruction must not be mistaken for demonstrated physical advantage. The challenge has elicited preliminary public AI responses and four rounds of team submissions; see the December 9 continuity dossier. No independently reproduced physical demonstration is claimed. Preserve unresolved dependencies and compare against established relational physics. The Principle of Non-Exemption governs all CF terms and claims.
+
+
+## December 10–11, 2026 — Formative Inclination, Geometry of Possibility and foundational reset
+
+[Continuity dossier and Gemini research lineage](research/continuity/2026-12-10-11-formative-inclination-geometry-and-externality.md). Six team rounds and Kimi's separate report are preserved in the private working repository. Preserve Gemini's original Orthogonality-of-Escape proposal **and subsequent narrowing**, coupled scalar-field encounter construction, and Self-Developing Accessibility Tensors with unexecuted code and explicit limitations. No new physical mechanism or independent reproduction is claimed.
+
+Formative Inclination, Admissibility Angle, Recursive Inclination and Transitional Admissibility Window are provisional terms for directional redistribution and changing opportunities during ongoing motion. The founder's 70° hypothesis is explicitly material-, state-, and constraint-dependent; distinguish angular reference, branching, dihedral, displacement, phase and dynamic response. The fixed-pivot rod's conditional 70.5288° zero vertical reaction does not imply zero total support or universal optimum. Investigate successive lateral switching before arrest, perturbation, cycle rate, preflex, wave interfaces, DSA and full lifecycle expenditure. Distinguish trigger leverage from net energy savings. Route to Chapters 07–48, 55–60 and 61–72; preserve stable chapter identifiers.
+
+Trace Logic, Mombot and the Hoffman–Levin proposed reciprocal experiment provide mathematical and experimental leads, not evidence of independently existing ontology. Ventura's hard-problem article provides collaboration leads, not endorsement of CF. CNC removal preserves measurable sensation, discrimination, retention, reaction and reports; confidence in physical grounding does not excuse any CF hypothesis from counterexample testing. Keep OEC open, preserve source receipts and recruit investigative willingness rather than agreement.
