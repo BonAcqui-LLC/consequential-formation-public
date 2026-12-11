@@ -87,3 +87,18 @@ Developmental Non-Obligation (DNO) is a proposed architectural research principl
 | External literature leads | Animal preflex, walking transitions, cockroach pitch/roll, penguin energy recovery, passive fish/jellyfish propulsion, Arp2/3, vascular/stream branching, friction modulation and breaking-wave slopes; source audit pending. Iversen angle reference unresolved. Do not pool distinct angular observables. |
 | Proposed experiments | Matched rest/motion and phase-dependent lateral switching, normal/total contact force, full energy budget, material and frequency sweep; execute Gemini models and ablate inherited biases; measure second and higher moments separately; negative retention; Trace Logic information loss and two-way physical intervention. No completed new physical tests. |
 | Methodology and public discussion | Hoffman–Levin transcript and Ventura article are research leads, not evidence of externality or endorsement of CF. CNC and OEC preserve measurable phenomena, leave unresolved claims open, and exempt no framework. Founder historical-fork interpretation remains hypothesis. |
+
+
+## December 11, 2026 — Nature's pen and circulation (v0.16)
+
+[Continuity dossier](research/continuity/2026-12-11-falling-sideways-natures-pen-and-circulation.md).
+
+| Evidence class | Record and limitations |
+| --- | --- |
+| External reported computation and code inspection | Sharpe's Platonic Rotation reports high paired embedding retrieval, but lower neighbor agreement; preprocessing includes held-out rows, and Lohe pipeline needs auditing. Orthogonality and normalization are imposed. No independent run, general geometry or external ontology established. Noncommercial license. |
+| Conditional mechanics and physical comparators | Static N=mg and dynamic N=m(g+a_y) under stated force assumptions; stationary ideal pivot does no work at contact. Slinky, passive walkers, cheetah gallop and arterial compliance compare different forms of motion recruitment, not identical mechanisms. Zero vertical reaction is not zero total reaction or demonstrated net savings. |
+| External source leads | Popov friction modulation, 2026 normal vibration velocity amplitude, Lishanski rocking transport, energy store/release across friction and animals, channelization cascade, contact electrification and droplet memory/printing. Source details retained from discussion; new primary-source audit not performed. |
+| External reported droplet findings | Slide electrification (2019), surface charge printing (2019), history-dependent contact-line pinning (2025): reported 6.3 s relaxation, 10–100 drop transient, >50% electrostatic pinning contribution are preparation-specific leads requiring exact source checks. No confirmed original source of founder recollection; no independent reproduction. |
+| Working hypotheses | Falling sideways, nature's pen, Graceful Falling of Consequence, low-cost inscription/comparison, perturbation before static accommodation, circulation as repeated recruitment, solar decomposition, electrical pathways and tier support. No universal print head, angular optimum, common EM/mechanical origin or verified net savings established. |
+| Proposed experiments | Phase-swept mechanical switching and controlled droplet charge/trajectory memory tests with neutralization, surface chemistry, humidity, preparation/erase cost and matched controls; integrate only after causal links demonstrated. Not executed. |
+| Methodology | Source recovery distinguishes recollection, reported evidence, verified measurement and inference. Attribution preserves provenance and credit; personal self-report is privately recorded, not evidence of originality or expertise. Prior Gemini archive unchanged. |
