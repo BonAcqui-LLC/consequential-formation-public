@@ -102,3 +102,17 @@ Developmental Non-Obligation (DNO) is a proposed architectural research principl
 | Working hypotheses | Falling sideways, nature's pen, Graceful Falling of Consequence, low-cost inscription/comparison, perturbation before static accommodation, circulation as repeated recruitment, solar decomposition, electrical pathways and tier support. No universal print head, angular optimum, common EM/mechanical origin or verified net savings established. |
 | Proposed experiments | Phase-swept mechanical switching and controlled droplet charge/trajectory memory tests with neutralization, surface chemistry, humidity, preparation/erase cost and matched controls; integrate only after causal links demonstrated. Not executed. |
 | Methodology | Source recovery distinguishes recollection, reported evidence, verified measurement and inference. Attribution preserves provenance and credit; personal self-report is privately recorded, not evidence of originality or expertise. Prior Gemini archive unchanged. |
+
+
+## December 12, 2026 — Full formative cycle (v0.17)
+
+[Developmental dossier](research/continuity/2026-12-12-full-cycle-natures-pen.md) | [Independent team commission](research/team-rounds/2026-12-12-full-cycle-commission.md).
+
+| Evidence class | Record and limitations |
+| --- | --- |
+| Established physical comparators | Driven terrestrial circulation, gravitational work, water transport, erosion/deposition, dissipation into other degrees of freedom, and reference-relative stationarity. Earth/Moon comparison is confounded; no universal origin derivation. |
+| Reported external model | Buehler loaded-chain fracture, local stiffness contrast, successive constraint release, retained wake; reported paper details and Lean link require fresh independent audit and compilation. No new source verification or simulation in this commit. |
+| Working hypotheses | Gravitational draw as driver within reciprocal formative exchange; matter as retained construction, EM as further developed relationship, incomplete resolution as continuation, pen generating its medium. No derived gravitational coupling, mass-energy relation, EM ordering, universal cycle or net efficiency established. |
+| Methodology | Melissa's informed bifurcations/Natural Math and developing gears; no demonstrated absolute stasis or externality, God Wall prior to determinable distinction. Preserve measurements, distinguish dissipated energy from lost observability, require explicit inherited assumptions. |
+| Proposed research | Whole-cycle adversarial reconstruction, bounded full-budget water or adaptive network tests, conventional controls, discriminating prediction, actual execution receipts and negative results. No new physical test completed. |
+| Speculation and contextual investigations | Johnny Appleseed recurrence/isolation, REMEDY intervention narrative, ecological correction, HALO distributed capability and adaptation. Not evidence of extraterrestrial intervention, unique Earth per Sun, universal equilibrium or geopolitical prediction. Personal sleep reports excluded from public record. |
