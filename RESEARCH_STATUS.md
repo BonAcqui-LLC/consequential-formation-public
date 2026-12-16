@@ -126,3 +126,18 @@ Developmental Non-Obligation (DNO) is a proposed architectural research principl
 ## December 12, 2026 — Planetary formative development (v0.19)
 
 [Founder record and comparative atlas](research/continuity/2026-12-12-planetary-formative-development-water-cycles.md). Hypotheses: lunar inhibition of terrestrial-style cycling by weaker retention; early accessible water plus repeated cycling may accelerate construction; net acquisition may reinforce draw. Speculation: early water absence yields gas-dominated trajectory; literal water absence challenged by icy accretion and water detections/inferred inventories in giant planets. Alternative test concerns phase/interface accessibility. No universal ranking, monotonic growth, changing G or established causal origin. Record Sun, all eight planets, Moon, representative satellites and minor bodies using observable multidimensional profiles. Distinguish internal throughput from new mass. Public literature reconnaissance only; no numerical model or measurement executed. Titan surface hydrocarbons established; internal ocean interpretation uncertain. Preserve original founder language alongside counterevidence.
+
+
+## December 13–16, 2026 — Probe, recruitment and cosmological continuation (v0.20)
+
+[Continuity dossier](research/continuity/2026-12-13-16-probe-recruitment-and-cosmological-continuation.md).
+
+| Classification | Record and limits |
+| --- | --- |
+| Founder hypotheses | VUP, displacement/draw, first distinction as first probe, orbital accommodation as developmental stage; travel/motion unresolved. No defined pressure carrier, quantitative mechanism or new measurement. |
+| Working hypotheses | Defense/continuation, ternary withholding, abstraction as probe, formative recurrence, compulsory accrual of constraint; specify reference, counterexamples and measurable predictions. No universal proof. |
+| Methodological result | Qwen exchange concludes no second realm demonstrated or established as necessary. Conversational agreement only; explanatory gap not causal gap; no proof of universal negative. |
+| Proposed engineering | Recruitment plasticity and expenditure of relinquishment attributed to Qwen; four-treatment MCA extension distinguishes release from destruction. Matched controls, held-out tasks, common cost horizon, uncertainty and preregistration required. No execution or validated predictive model. |
+| Proposed application | CF Globe adaptive-resolution consequence reconstruction, ConnectorDome distributed recruitment, industrial lifecycle audit, decomposition-driven optical switching. No validated integration or energy advantage. |
+| External comparators | Levin–Bongard preprint, recurrence examples and simulation discussion; previously discussed sources not independently reopened in this update. No endorsement, reproduction or evidence of external simulator. |
+| Editorial continuity | Blacksmith parable, physical arrangement as retained consequence, future succession and non-exemption. Partial conversation recovery; no complete transcript audit. Preserve earlier claims and unresolved debts. |
