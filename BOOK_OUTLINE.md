@@ -1,6 +1,6 @@
 # The Consequential Formation Reference
 
-## Editorial version 0.20 — December 16, 2026
+## Editorial version 0.21 — December 17, 2026
 
 The reference follows how encounters change the conditions of later formation. Its 12 volumes and 72 stable chapters are editorial groupings. Read across them to follow the same question from physical observation through material experiments, engineering and governance. The proposed universal law retains its [foundational status and evidence obligations](FOUNDATIONAL_LAW_CONSEQUENTIAL_FORMATION.md). The [research status ledger](RESEARCH_STATUS.md) distinguishes measurements, interpretations, working hypotheses and speculative extensions.
 
@@ -18,6 +18,10 @@ The reference follows how encounters change the conditions of later formation. I
 - [XII · Open investigations](#volume-xii--the-unfinished-reconstruction)
 
 Read [Architecture in Suspension](#chapter-57--engineered-synapses-and-morphological-computing) with the [impression fold](#chapter-09--morphology-as-manifestation-and-participating-condition), [capability-derived language](#chapter-65--language-categories-exosemy-and-physical-meaning), [experimental program](#chapter-70--the-experimental-program-what-to-build-and-measure) and [continuous transmission](#chapter-72--formation-is-ongoing-the-open-wall).
+
+## Research continuity — Pregeometry, elemental projection and Nature's Math (December 17, 2026)
+
+[Read the continuity dossier](research/continuity/2026-12-16-17-pregeometry-elemental-projection-and-natures-math.md). Investigate the physical relationships underlying numerical and geometric representation; trace elemental and consequential projection through nested construction, including stabilization as an observational window, and distinguish retained signatures from resemblance or information loss. Extend Nature's Pen from inscription to nested comparative gauges and instruction; compare the Levin ingression proposal and reported absolute shtukas as external research leads, not established equivalences. Preserve the frog thought experiment, public reply draft, and cultural aside at founder request. **Why should we require machine intelligence to reduce existence to human size when we developed the machine precisely to extend our reach beyond it?** Working hypotheses and proposed experiments only; no new proof, physical measurement or verified mathematical breakthrough. Route to physical foundation, morphology, memory/intelligence, Natural Math, material realization, Exosemy and experimental program; all 72 chapter identifiers unchanged.
 
 ## Bedrock governing rule — Compulsory Physical Grounding and Evidentiary Integrity (December 8, 2026)
 
