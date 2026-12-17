@@ -141,3 +141,16 @@ Developmental Non-Obligation (DNO) is a proposed architectural research principl
 | Proposed application | CF Globe adaptive-resolution consequence reconstruction, ConnectorDome distributed recruitment, industrial lifecycle audit, decomposition-driven optical switching. No validated integration or energy advantage. |
 | External comparators | Levin–Bongard preprint, recurrence examples and simulation discussion; previously discussed sources not independently reopened in this update. No endorsement, reproduction or evidence of external simulator. |
 | Editorial continuity | Blacksmith parable, physical arrangement as retained consequence, future succession and non-exemption. Partial conversation recovery; no complete transcript audit. Preserve earlier claims and unresolved debts. |
+
+
+## December 16–17, 2026 — Pregeometry, elemental projection and Nature's Math (v0.21)
+
+[Continuity dossier](research/continuity/2026-12-16-17-pregeometry-elemental-projection-and-natures-math.md).
+
+| Classification | Record and limits |
+| --- | --- |
+| Founder hypotheses | Elemental and consequential projection, pregeometry, recurring formative solutions, relative arrest as observation, morphology as glyph without assignment. Exact deterministic duplication, universal signature persistence and physical origin of all geometry not established. |
+| Working hypotheses | Inscription before deliberation, nested gauges, retained consequence becoming instruction. Distinguish acquired changes from heritable DNA, causal continuity from recoverability, and retention from comparative recruitment. |
+| External leads | Alpöge/absolute shtukas, reported Riemann Hypothesis proof, Levin ingression discussion. No fresh primary-source audit, proof verification, formal CF correspondence or endorsement. |
+| Proposed experiments | Controlled signature tracing, in situ versus arrested observations, surface-displacement retention interventions, matched representational architectures and independent mathematical review. Not executed. |
+| Editorial record | Public response drafts not verified as posted; Lucy aside retained as cultural illustration at founder request. Historical dates are recovered leads, not authenticated priority claims. No chapter renumbering. |
