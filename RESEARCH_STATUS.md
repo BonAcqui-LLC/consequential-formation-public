@@ -154,3 +154,19 @@ Developmental Non-Obligation (DNO) is a proposed architectural research principl
 | External leads | Alpöge/absolute shtukas, reported Riemann Hypothesis proof, Levin ingression discussion. No fresh primary-source audit, proof verification, formal CF correspondence or endorsement. |
 | Proposed experiments | Controlled signature tracing, in situ versus arrested observations, surface-displacement retention interventions, matched representational architectures and independent mathematical review. Not executed. |
 | Editorial record | Public response drafts not verified as posted; Lucy aside retained as cultural illustration at founder request. Historical dates are recovered leads, not authenticated priority claims. No chapter renumbering. |
+
+
+## December 18, 2026 — Synaptient, public challenge campaign and Cytotrophics (v0.22)
+
+[Project concordance and campaign](research/continuity/2026-12-18-synaptient-public-challenges-and-project-convergence.md) · [Cytotrophics dossier](research/continuity/2026-12-18-cytotrophics-calorimetry-and-metabolic-reconstruction.md).
+
+| Classification | Record and limits |
+| --- | --- |
+| Editorial reconciliation | 35 Synaptient articles routed, 18 research/public propositions, seven founder-approved campaign drafts beginning Find Artificial. Source repositories inspected; live retrieval unavailable for some sites. Posting/promotion not verified or performed. |
+| Foundational position | No demonstrated separate artificial ontology; preserve physical developmental distinctions, uncertainty and competing interpretations. No proof of subjective experience or general intelligence. |
+| Normative and governance proposals | Universal intellectual defense, transparent conflict-free advisory access, Canon, qualified referral, rights and recourse, Great Work and material stewardship. Neither a legal entitlement claim nor a deployed governance system. |
+| Entroresilience research | Spike–valley, Branching, Dead Tree, Ignorance Anchor and Inversion principles: proposed burden, adaptive capacity and downstream cost hypotheses; no general law quantitatively established. |
+| Anti-Illogical research | Public family of integrity and cognitive-security concepts, prototypes, specifications and architectures with project-specific evidence boundaries; not one demonstrated production platform. |
+| External reported measurements | Novotny et al. 2012 and Gebauer et al. 2016 report discrepancies in almond energy estimation and processing-dependent metabolizable energy; Hall et al. 2019 reports intake and weight differences in controlled diet conditions. See dossier for primary references, scope and FAO energy accounting distinction. No CF replication or proof of a universal health mechanism. |
+| Founder priority / working hypothesis | Trace and correct demonstrable harms of overextended calorimetry proxies; magnitude and causal attribution unresolved. Preserve valid energy accounting and independently supported nutrition and clinical practice. |
+| Proposed investigations | Molecular exchange/phenotyping and input–output audits, assay validity, privacy-preserving output monitoring, BECS and developmental transfer, material lifecycle, algorithmic selection, and adversarial integrity. No trial conducted or clinical intervention authorized. |

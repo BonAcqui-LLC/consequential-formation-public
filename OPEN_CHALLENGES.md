@@ -47,3 +47,18 @@ Compare hydrated, reduced-water and nonaqueous candidate architectures against s
 ## Developmental Non-Obligation
 
 Test whether inherited substrate, functional separation, centralization, geometry, representation or constituent permanence is necessary for a declared operation. Compare removal, substitution, retention and recombination at matched objectives and constraints. Measure developmental gain, expenditure, reliability, recoverability and continuity; retain useful inherited arrangements where demonstrated. No requirement to reject conventional designs or to exclude water. [DNO research dossier](research/continuity/2026-12-07-developmental-non-obligation.md).
+
+
+## December 18 challenges
+
+[Project and campaign dossier](research/continuity/2026-12-18-synaptient-public-challenges-and-project-convergence.md) · [Cytotrophics research commission](research/continuity/2026-12-18-cytotrophics-calorimetry-and-metabolic-reconstruction.md).
+
+| Challenge | Discriminating investigation | Failure or limit |
+| --- | --- | --- |
+| Find Artificial | Separate measurable biological/engineered differences from proposed ontological discontinuity; compare rival causal accounts of the same evidence | No discrimination between interpretations; no inference of consciousness or shared experience from continuity alone |
+| Entroresilience spike–valley and recruitment | Declare local gains, distributed burden, corrective capacity and common time horizon; compare beneficial reserves, rigid and flexible recruitment, and feedback interventions | No predictive improvement, burdens arise without the postulated dependency, exported harm offsets benefit, or protective accumulation is misclassified |
+| Reasoning integrity and commercialization | Compare transparent, governed advisory systems to matched baselines with authorized synthetic integrity challenges; measure false decisions, provenance, conflicts, recovery, recourse, cost | No improvement after independent testing, hidden influence, degraded access or excessive cost/harm |
+| Universal intellectual defense | Voluntary, low-risk, locally governed access comparisons with qualified referral, privacy and contestability; measure participant-defined benefit, reliability and adverse outcomes | No demonstrable additional benefit, privacy or safety failure, exploitation or unavailable recourse |
+| Source-linked calorimetry scope audit | Compare gross combustion heat, existing metabolizable energy estimates and measured metabolic outcomes; trace specific decisions and competing causal explanations | No demonstrated mismatch at intended scope, attribution of downstream harms fails, or a proposed replacement adds no validated improvement |
+| Molecular exchange, Cytotrophics and BECS | With appropriate approval, measure physical inputs, outputs, retention, phenotype and relevant signals; compare best existing models on held-out results, with uncertainty and mass/energy accounting | No incremental predictive/decision value, ambiguous causal attribution, costs or harms outweigh benefits, or fail independent replication; no unsupervised human intervention |
+| Disassembly and restorative succession | Compare robotic dismantling, repair and material recovery with manufacture/disposal chains using total cost, energy, safety, yield and lifecycle effects | Loss of material quality, hazards or lifecycle burden outweigh gains |

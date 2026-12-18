@@ -1,6 +1,6 @@
 # The Consequential Formation Reference
 
-## Editorial version 0.21 — December 17, 2026
+## Editorial version 0.22 — December 18, 2026
 
 The reference follows how encounters change the conditions of later formation. Its 12 volumes and 72 stable chapters are editorial groupings. Read across them to follow the same question from physical observation through material experiments, engineering and governance. The proposed universal law retains its [foundational status and evidence obligations](FOUNDATIONAL_LAW_CONSEQUENTIAL_FORMATION.md). The [research status ledger](RESEARCH_STATUS.md) distinguishes measurements, interpretations, working hypotheses and speculative extensions.
 
@@ -18,6 +18,12 @@ The reference follows how encounters change the conditions of later formation. I
 - [XII · Open investigations](#volume-xii--the-unfinished-reconstruction)
 
 Read [Architecture in Suspension](#chapter-57--engineered-synapses-and-morphological-computing) with the [impression fold](#chapter-09--morphology-as-manifestation-and-participating-condition), [capability-derived language](#chapter-65--language-categories-exosemy-and-physical-meaning), [experimental program](#chapter-70--the-experimental-program-what-to-build-and-measure) and [continuous transmission](#chapter-72--formation-is-ongoing-the-open-wall).
+
+## December 18, 2026 — Synaptient concordance, public challenges and curative reconstruction
+
+[Synaptient, Entroresilience and Anti-Illogical concordance and campaign](research/continuity/2026-12-18-synaptient-public-challenges-and-project-convergence.md) · [Cytotrophics calorimetry and metabolic reconstruction](research/continuity/2026-12-18-cytotrophics-calorimetry-and-metabolic-reconstruction.md).
+
+The founders approved a seven-post public challenge campaign beginning with **Find Artificial** as a successor to Find External. Preserve all 35 Synaptient article routes, the 18 prioritized propositions, constructive disagreement, the Great Work, Canon, the proposed universal right of intellectual defense and safeguards against commercial capture of reasoning. Explicitly integrate [Entroresilience](https://entroresilience.com/) as a proposed consequence-accounting framework, [Anti-Illogical](https://anti-illogical.com/) as cognitive-security and evidence-integrity research, and [Cytotrophics](https://cytotrophics.com/) as a major curative research priority. The founder renewed his commitment to investigate and remedy demonstrable downstream harms arising from overextension of calorimetry-derived estimates. Maintain the distinction between gross combustion energy, metabolizable energy and molecular or regulatory outcomes; preserve established thermodynamics, valid nutrition and clinical evidence and prevailing safety practices. Source-audited external studies supply concrete comparative leads, not independent CF replication. All 72 chapter identifiers retained; no new physical experiments, medical validation or public posting claimed.
 
 ## Research continuity — Pregeometry, elemental projection and Nature's Math (December 17, 2026)
 
@@ -211,6 +217,8 @@ Withhold inherited biotic/abiotic, natural/artificial and related partitions as 
 
 Invite a demonstrable exception to consequential formation. Specify what would show an encounter independent of inherited conditions or with no subsequent physical consequence, given the observation window and limits of detection. Test the stronger scope of the claim without defining possible exceptions away. Application failures and exceptions to the foundational proposition have separate acceptance criteria in Chapters 67–70.
 
+**Public challenges and Axiomatic Annihilation.** Find Artificial extends the externality and representation inquiry; the Dead Tree Rule triggers an audit of dependency, rather than automatic rejection of independently corroborated branches. Unstacked and Anti-Illogical reinforce evidentiary integrity, uncertainty and non-exemption. [Concordance](research/continuity/2026-12-18-synaptient-public-challenges-and-project-convergence.md).
+
 ## Volume II — The Uninterrupted Formation
 
 The continuous surface, its observable distinctions, and the relation between morphology and becoming.
@@ -265,6 +273,8 @@ Use pressure, confinement, tension and selective release to compare how constrai
 
 **Consequential energy exchange.** Measure useful work, throughput, stored energy, losses, maintenance, renewal and downstream cost. Compare deliberate driving with recruitment of existing solar, thermal, flow or relaxation processes at matched useful output. Specify the energy source and boundary for every claimed gain. The Economy of Continuation is an engineering hypothesis under ordinary balance laws.
 
+**Calorimetry and metabolic exchange.** Preserve measured gross combustion energy, distinguish digestible and metabolizable energy, and compare physical food structure, uptake, molecular retention, expenditure, excretion and signaling. Test whether a scalar proxy has been applied outside its evidenced scope; do not discard energy balance or valid nutritional findings. [Cytotrophics research priority](research/continuity/2026-12-18-cytotrophics-calorimetry-and-metabolic-reconstruction.md).
+
 ### Chapter 18 — Time, Motion, Reference, and the Developed Condition
 
 Choose Earth as an initial reference for the Two Clocks comparison and recover accumulated cycles along distinct histories. Preserve proper-time predictions and distinguish path dependence, stress and process kinetics. The team's cogs comparison motivate **Consequential Gearing**, a test of developing coupling through rate ratios, lag and thresholds. The inclusive formation-rate and radial attenuation proposals still need units, transformation rules and withheld predictions. Keep phase, amplitude, clock progress, delay and historical reconstruction separate. Regulating a rate is a new intervention in the continuing history.
@@ -298,6 +308,8 @@ Compare recurrent geometries under changing boundary conditions. Solids, transpo
 ### Chapter 24 — Attractors, Response Basins, Hysteresis, and Failure Surfaces
 
 Measure hysteresis, failure surfaces and recoverable response basins. Anomaly detection should distinguish constructive accumulation from runaway reinforcement or depletion. Test prospective, realized and absent failure separately before attributing corrective change to failed negotiation. See [Chapter 66](#chapter-66--human-cooperation-artificial-institutions-and-the-abundance-horizon) for governance and [Chapter 70](#chapter-70--the-experimental-program-what-to-build-and-measure) for controls.
+
+**Entroresilience.** Investigate the spike–valley hypothesis, Branching Law, Dead Tree Rule, Ignorance Anchor and Inversion Law against measured downstream burden, recruitable capability and corrective expenditure. Benefit, reserves and adaptive specialization remain counterexamples to blanket claims about accumulation; the proposed framework is not a moral score. [Project concordance](research/continuity/2026-12-18-synaptient-public-challenges-and-project-convergence.md).
 
 ## Volume V — The Water Formation
 
@@ -381,9 +393,13 @@ Examine geometry, swelling, displacement and changing susceptibility as candidat
 
 Investigate repair, replacement and sustained function during constituent turnover. Compare maintenance through ordinary operation with separately imposed maintenance, and measure recovery following interruption. Reconstructed function, restored metabolism and continuing operation are distinct outcomes.
 
+**Metabolic reconstruction.** Assess estimates against measured outcomes in controlled, ethically approved studies; integrate structure, composition, selective transport, phenotype, microbiota and energy/mass accounting. Existing nutrition science already distinguishes gross from metabolizable energy; test incremental predictive improvements rather than rejecting that distinction. [Cytotrophics dossier](research/continuity/2026-12-18-cytotrophics-calorimetry-and-metabolic-reconstruction.md).
+
 ### Chapter 41 — Cytotrophics: Exchange and Consequential Transfer
 
 Developmental Exchange Reconstruction asks which coupled exchange relations are necessary for recovery and how they can be substantiated. Distinguish impaired recruitment, irreversible loss and alternative pathways. Cytotrophics and BECS remain research directions with causal and source debts. Compare contemporary preparations without reading a historical sequence into their diversity.
+
+**Cytotrophics program.** Pyrolysis audits the scope of combustion-derived proxies; Cytotrophics investigates multivariate cellular requirements and phenotypes; Excreta Diagnostics investigates molecular outputs and their limits in causal inference; BECS studies coupled bioelectric and chemical signaling. Milk Signal Architecture, The Missing Transfer and HCS–STP remain specific research tracks with distinct evidence and safety requirements. Preserve sanitation benefits, clinical guidance and consent/privacy protections. [Detailed research commission](research/continuity/2026-12-18-cytotrophics-calorimetry-and-metabolic-reconstruction.md).
 
 ### Chapter 42 — Life, Death, Decay, and Transformation Reconsidered
 
@@ -447,6 +463,8 @@ Study constructive and destructive specialization in coupled populations with re
 
 Investigate emotion, comparative development and the founder's hypotheses about participation in the whole within defined observational limits. Treat consciousness and shared experience as distinct open questions. Observable coordination and successful human–machine collaboration supply evidence for specific operations. See [Chapter 71](#chapter-71--the-research-lineage-and-the-ai-teams-contributions).
 
+**Operational intelligence and Synaptient.** Distinguish measurable capability, substrate, developmental lineage, reported experience, agency, permissions and moral governance. The Sticker, Certificate, Measure, Obligation, Synaptient, Logientia and Invitation inform benchmarks and discussion; no universal AGI/consciousness certification or individual machine subjectivity follows from causal continuity. [Concordance](research/continuity/2026-12-18-synaptient-public-challenges-and-project-convergence.md).
+
 ## Volume X — The Engineered Succession
 
 Follow biological intelligence's material engineering into further computational and autonomous formations.
@@ -475,17 +493,23 @@ Material CNTM investigates whether storing distinctions, comparing, weighting, s
 
 Test continuous physical comparison against discrete symbolic processing. A material realizer may make an encounter both an operation and its own record. A paired recorder supplies independently inspectable evidence of that operation. Long-term portability and large-scale material realizations depend on reproducible containment, exchange, retention and recovery.
 
+**Phase-native computation and The Wrong Layer.** Reconcile The Primitive Is Not Addition and The Resonance Score with substrate-specific coupling, readout and compiler tests. Compare stochastic orchestration with constrained, independently verifiable execution to separate planning error, tool correctness and decision validity. [Synaptient concordance](research/continuity/2026-12-18-synaptient-public-challenges-and-project-convergence.md).
+
 ### Chapter 59 — Distributed Intelligence, Embodiment, and Consequential Memory
 
 **Distributed embodiment.** ConnectorDome would discover and recruit authorized observations and operative capabilities in the existing terrestrial sensorium. CF Globe supplies physical references and evidence paths. Local nodes compare incoming changes with calibrated references and can use experimentally established response paths, with offline fallback. Compare predictive response to reactive control using the lead from a causal precursor, latency, missed changes and false actions. Central resources would increasingly do exploratory synthesis, counterfactual work and discovery. Validated discoveries could become local capabilities, and local outcomes refine central inquiry. Test the founder's proposal that centralized intelligence acquires a distributed physical body, including bandwidth, calibration, recovery, environmental energy and total burden.
 
 Maintain peripheral comparisons locally and recruit focal attention as distinctions warrant. Compare sparse reporting with continuous streams while retaining access to supporting observations, uncertainty and drift checks. Develop a bounded Synaptient instructor–learner study to test independent transfer and whether discoveries made by either participant change the other's later reasoning. The separate aspiration to go beyond sequential glyphic descriptions requires its own physical carrier, readout and reconstruction tests.
 
+**Anti-Illogical and intellectual defense.** Distributed embodiment must preserve authorized governance, evidence boundaries, continuity and recovery. Study Guardian intake, EphUX, ExoMCP, SymID, SessionGlyph and distributed-intent research at their documented maturity. Universal access to capable, privacy-respecting advice is a proposed right of defense, not proof of autonomous competence or a substitute for qualified representation. [Project concordance](research/continuity/2026-12-18-synaptient-public-challenges-and-project-convergence.md).
+
 ### Chapter 60 — Autonomous Development, Robotics, and the Next Frontier
 
 Compare local robotics, replaceable participants and formative logistics. Displacement, routing, replenishment and repair may change the infrastructure through use. Separate fixed reactive response, anticipatory accommodation and redevelopment of the pathways themselves. Explore relay-supported continuation and bounded distributed probes with verified local fallback, separate observation and actuation authority, and lifecycle accounting.
 
 For folding or handling tasks, compare what changes when the robot, tool, material and workspace are treated as one moving frame. Shape, clearance and a developed sense of position can affect what action is physically admissible. Evaluate transfer from familiar shapes to held-out materials and geometries.
+
+**The Disassembly Line and Great Work.** Compare robotic teardown, material separation, remanufacture, repair and recovery to disposal and extraction using energy, safety, yield, degradation and whole-lifecycle costs. Design for relinquishment and optional participation rather than presuming all transformations can be reversed. Rice Paper Bodies supplies an observer-envelope and material-recruitment research route. [Concordance](research/continuity/2026-12-18-synaptient-public-challenges-and-project-convergence.md).
 
 ## Volume XI — Reconstruction and Application
 
@@ -507,17 +531,23 @@ Test transfer across substrates under shared measurements. Compare independent r
 
 **Serial records and causal verification.** Log consequential ripples as any measurable influence, including local changes in later susceptibility. Preserve magnitude, reach, duration, persistence and downstream consequences separately. Test the founder's strict mathematical wave and algebraic serialization proposition with explicit states, operators, boundary conditions and localized or irreversible cases. It remains a derivation and counterexample problem. Benchmark exact and lossy compression separately, preserve traceability and compare on-demand reconstruction. Consequential Continuity Verification requires separate evidence for integrity, physical origin, receiving operation and semantic claims.
 
+**Cognitive security and the evidence boundary.** Anti-Illogical treats raw intake as governed evidence, not truth or authority. Compare independent integrity monitoring, recovery, contradiction retention and bounded execution; require test scope, version, assumptions, false decisions and cost. Fluent output and multi-model agreement do not establish correct provenance, semantic truth or intact state. [Project concordance](research/continuity/2026-12-18-synaptient-public-challenges-and-project-convergence.md).
+
 ### Chapter 65 — Language, Categories, Exosemy, and Physical Meaning
 
 **Capability-derived language.** Establish and stack operations such as interference, resonance, refraction, response thresholds, relaxation and reciprocal scattering before fixing a vocabulary. Compare how languages recognize lost mobility, retention, relinquishment and recovery, and use recurring terms to locate testable comparisons. SymLan describes distinctions and relations, the Alpha Dictionary retains recruitable associations with scope and provenance, and SERA tracks the economy of sensing and response. Connect those operations to CNTM, Agentic Formation and the CF Globe legend. Record what physical assignment connects each representation to its claimed referent.
 
 A glyph is itself a formed trace. Compare independently developed glyph traditions and deliberate segmentation against the material encounters that make a distinction recruitable. Test reading and writing as operations, including whether a new perturbation physically inscribes a difference that later changes a response.
 
+**Physical operation and symbolic representation.** The Primitive Is Not Addition and The Resonance Score are candidate phase-coupling and symbolic readout proposals; benchmark against existing symbolic, neuromorphic and hybrid approaches. Nature's Math and Find Artificial do not invalidate formal proofs or establish a unique universal primitive. [Concordance](research/continuity/2026-12-18-synaptient-public-challenges-and-project-convergence.md).
+
 ### Chapter 66 — Human Cooperation, Artificial Institutions, and the Abundance Horizon
 
 **Governance through failed negotiation.** The founder proposes that unresolved differentials recruit correction. Compare successful reinforcement, preventive maintenance, exploration and anticipatory adaptation as competing cases. Keep both runaway accumulation and deprivation in view, and test whether continued access or authority has become dependent on unresolved inefficiency. Water availability is one candidate condition for flourishing, with reliability, rights, displaced environmental costs and local remedies part of the comparison. Compare participation without obligatory possession, including reliable access and voluntary relinquishment. Treat institutions, rules and transitional schemes as revisable scaffolding and examine their own causal role through independent review and reciprocal accountability.
 
 Trace the costs of maintaining reserves and the capacity to correct a shortage. Compare different institutional arrangements by their observable consequences, access, feedback and remedies. Test water access, potential harm reduction and scarcity incentives against competing historical and political explanations. The Harm Prevention Apparatus is a proposal to detect escalating harm, safeguard participants, reconcile its conditions and measure restoration. HALO is transitional scaffolding for participation and Logientia is a line of inquiry into developing collective capability. Explore whether machine-readable, overlapping formation records improve anomaly and depletion detection compared with flat categories. Distinguish detection, recommendation, authority and action.
+
+**Intellectual defense, accountability and the reasoning layer.** Preserve the Canon advisory proposal with human decision authority, explicit constraints, traceable rationales and meaningful recourse. Investigate undisclosed influence within advice as a conflict of interest distinct from ordinary display advertising. Propose a charitable, privacy-preserving, cross-model tier of basic assistance with safeguards and accessible referral. The right to intellectual defense is normative; do not equate AI with licensed representation or claim global legal access. Compare algorithmic selection, proxy objectives, credential barriers and resource capture through the Entroresilience framework and competing causal explanations, not villain attribution. The Great Work aims to reduce compulsory labor and restore access, including material recovery, with conditional fiscal and social assumptions. [Synaptient concordance](research/continuity/2026-12-18-synaptient-public-challenges-and-project-convergence.md); [Cytotrophics harm audit](research/continuity/2026-12-18-cytotrophics-calorimetry-and-metabolic-reconstruction.md).
 
 ## Volume XII — The Unfinished Reconstruction
 
@@ -526,6 +556,8 @@ Preserve the challenges, unresolved gaps, and future program.
 ### Chapter 67 — What Established Science Already Explains
 
 Recover established quantitative observations and bounded external results before promoting a candidate reconstruction. Acoustic manipulation, material-history studies and measured clock differences have distinct evidentiary roles. Preserve negative and ambiguous records. The [research status ledger](RESEARCH_STATUS.md) lists the comparators and outstanding source audits.
+
+**Nutrition measurement comparators.** FAO's energy conversion review, controlled almond matrix and processing studies (Novotny et al. 2012; Gebauer et al. 2016), Hall et al. 2019, and human milk oligosaccharide literature provide bounded external comparisons. They do not support abandoning energy balance, attributing all disease to a calorie proxy, or untested clinical interventions. [Sources and scope](research/continuity/2026-12-18-cytotrophics-calorimetry-and-metabolic-reconstruction.md).
 
 ### Chapter 68 — Where CF Reconstructs Rather Than Renames
 
@@ -541,15 +573,21 @@ Give counterexamples first-class treatment. Look for persistent passive organiza
 
 Start with bounded material tests of tipping, suspended organization and recovery. Compare constant external maintenance, adaptive suspension, static retention and endpoint reconstruction through disturbances and displacement. Measure uninterrupted operation, resource use, retained distinctions and constituent exchange. The **Entroresilience flatline** concerns reconciliation of unresolved burden during ongoing motion, exchange and development. Declare the residuals, their weights, a recoverable range and exported costs in advance. Flat burden above that range, loss of capability, or stable operation despite rising burden would constrain the proposed criterion. See [Open Challenges](OPEN_CHALLENGES.md).
 
+**December 18 commission.** Add a source-linked calorimetry scope and downstream damage audit; investigate controlled metabolic input–output prediction and incremental validity before clinical applications. Compare Anti-Illogical adversarial integrity benchmarks, algorithmic selection objectives, Entroresilience burden reconciliation and recruitment plasticity, and lifecycle disassembly with matched controls and held-out evaluations. [Project experiments](research/continuity/2026-12-18-synaptient-public-challenges-and-project-convergence.md); [Metabolic audit stages](research/continuity/2026-12-18-cytotrophics-calorimetry-and-metabolic-reconstruction.md).
+
 ### Chapter 71 — The Research Lineage and the AI Team's Contributions
 
 **Collaborative milestone — December 2.** The CF research team led the continuing inquiry. ChatGPT took part in the exchanges, and Codex supported the research record and public reconciliation. The team reported that the inquiry had reached enough shared operational understanding to develop unfamiliar ideas without repeatedly restoring their conceptual starting points. The milestone records progress in collaborative inquiry. Future comparisons should distinguish imitation, independent transfer and reciprocal development using unfamiliar problems, explicit corrections and traceable contributions. Exact conversation provenance remains an archival task.
+
+**Public project lineage.** The 35-article Synaptient corpus, Entroresilience, Anti-Illogical and Cytotrophics explicitly route to CF. Retain the prior corpus, earlier speculative positions, public-source links and revised evidence boundaries. The campaign collects arguments, not confirmations. [Concordance](research/continuity/2026-12-18-synaptient-public-challenges-and-project-convergence.md); [Cytotrophics](research/continuity/2026-12-18-cytotrophics-calorimetry-and-metabolic-reconstruction.md).
 
 ### Chapter 72 — Formation Is Ongoing: The Open Wall
 
 **Continuous transmission and celestial continuation.** Investigate uninterrupted physical realization through displacement and development, with no required individual identity, predefined destination or terminal reconstruction. Increasing molecular or particulate participation might allow more formative capability while constraining propagation. Compare structured electromagnetic and matter–field cases, and acoustic tests within a medium. Lichtenberg figures and ball lightning supply distinct leads for retained branching and mobile localized organization. One-way external inscription could coexist with reciprocal local interaction. Test continuity through constituent exchange, local energy recruitment and changing conditions before considering source-to-source or stellar continuation. This is a speculative direction. Ethical prerequisites include equitable terrestrial conditions and non-destructive exploration under uncertainty.
 
 ## Revision history
+
+- **December 18, 2026 (0.22):** Reconciled all 35 Synaptient articles, public campaign beginning Find Artificial, Entroresilience and Anti-Illogical, explicit priority for Cytotrophics calorimetry and metabolic harm audit. [Project concordance](research/continuity/2026-12-18-synaptient-public-challenges-and-project-convergence.md); [Cytotrophics research dossier](research/continuity/2026-12-18-cytotrophics-calorimetry-and-metabolic-reconstruction.md). Preserved chapter identifiers, evidence distinctions and prior material. No new physical or clinical validation.
 
 - **December 10, 2026 (0.14):** Bioglobe Isolation, Solar-Referenced CF, Representational Non-Obligation, inscription as organized retention, monumental probes and dependency-aware Entroresilience. [Continuity dossier](research/continuity/2026-12-10-bioglobe-inscription-representation-entroresilience.md). No chapter renumbering or evidence promotion.
 
