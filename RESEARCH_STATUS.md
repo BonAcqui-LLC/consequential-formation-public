@@ -170,3 +170,8 @@ Developmental Non-Obligation (DNO) is a proposed architectural research principl
 | External reported measurements | Novotny et al. 2012 and Gebauer et al. 2016 report discrepancies in almond energy estimation and processing-dependent metabolizable energy; Hall et al. 2019 reports intake and weight differences in controlled diet conditions. See dossier for primary references, scope and FAO energy accounting distinction. No CF replication or proof of a universal health mechanism. |
 | Founder priority / working hypothesis | Trace and correct demonstrable harms of overextended calorimetry proxies; magnitude and causal attribution unresolved. Preserve valid energy accounting and independently supported nutrition and clinical practice. |
 | Proposed investigations | Molecular exchange/phenotyping and input–output audits, assay validity, privacy-preserving output monitoring, BECS and developmental transfer, material lifecycle, algorithmic selection, and adversarial integrity. No trial conducted or clinical intervention authorized. |
+
+
+## December 18, 2026 — CF medical research principle (v0.23)
+
+Founder-approved methodological commitment: no classification is a substitute for continued inquiry into physical causality; unresolved mechanisms remain unresolved. Cellular nutrition and nested constituent exchange sharpen the Cytotrophics research objective. [Principle and dossier](research/continuity/2026-12-18-cytotrophics-calorimetry-and-metabolic-reconstruction.md#11-cellular-nutrition-and-uninterrupted-medical-causality). No additional measurements, demonstrated mechanisms, validated interventions or clinical directives.

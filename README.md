@@ -4,7 +4,7 @@ Consequential Formation (CF) investigates how physical interactions inherit cond
 
 CNC is the program's method for withholding the explanatory authority of inherited categories while keeping the measurements and successful predictions associated with them. The reference follows one continuing developmental account from physical encounters through retention, discrimination and engineering. Its claims must earn predictive, explanatory and operational authority. A conventional account or a competing reconstruction can prevail.
 
-- [Book outline — editorial version 0.22, December 18, 2026](BOOK_OUTLINE.md)
+- [Book outline — editorial version 0.23, December 18, 2026](BOOK_OUTLINE.md)
 - [Foundational proposition and evidence obligations](FOUNDATIONAL_LAW_CONSEQUENTIAL_FORMATION.md)
 - [CNC methodology and independent team challenge](CNC_METHODOLOGY.md)
 - [Open scientific challenges](OPEN_CHALLENGES.md)

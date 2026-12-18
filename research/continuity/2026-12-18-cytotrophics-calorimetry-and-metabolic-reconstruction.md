@@ -10,6 +10,18 @@ James and Melissa Clow prioritize investigating and correcting harms that may ar
 
 [Cytotrophics](https://cytotrophics.com/) brings together Pyrolysis, the Cytotrophics Framework, Excreta Diagnostics, Axiomatic Annihilation, BECS, Milk Signal Architecture, The Missing Transfer and further research dossiers. The public [Cytotrophics source repository](https://github.com/BonAcqui-LLC/cytotrophics) supplied the site pages when live retrieval was unavailable. Retain the founders' original questions; distinguish the strong public rhetoric from individually established findings.
 
+### 1.1 Cellular nutrition and uninterrupted medical causality
+
+**Governing principle for CF medical research — founder-approved December 18, 2026**
+
+> No classification, however accurate, shall be permitted to terminate an investigation into physical causality. Where a mechanism remains unknown, we shall record our ignorance rather than confer explanatory authority upon an abstraction.
+
+**The abstraction belongs to the investigator. The condition belongs to the formation.**
+
+This is an investigative obligation, not a requirement to defer effective treatment until all mechanisms are known. Preserve diagnostic classifications, evidence-based interventions, documented uncertainty and existing safety safeguards as useful operations; none is exempt from further causal investigation. Do not assume a metaphysical disconnect between thought, environment and physiology; test physical mediators without denying the reality of psychological experience or treating an unresolved mechanism as evidence of a separate realm. Cellular nutrition treats host cells and associated microbial populations as both functional constituents and participants in the larger organism's continuation. Follow their selective exchanges, mutual dependencies, inherited conditions, prior injury, regulatory responses, retained consequences and changing environmental constraints. Compare contribution to the whole and local persistence, including protective responses that become harmful under prolonged or altered recruitment. No diagnosis, treatment or universal causal pathway is established by this principle.
+
+The founder emphasizes cellular nutrition as the primary constructive direction of Cytotrophics: investigate each constituent's material requirements, admissible molecular forms, physical dependencies and contribution to collective continuation. Genetics, trauma, environmental exposures, psychosocial circumstances and other conditions can interact; follow their measured mechanisms and competing causal histories rather than collapsing them into a single explanatory category. Existing research on gene–environment interactions ([NIEHS](https://www.niehs.nih.gov/health/topics/science/gene-env)) and stress regulation ([McEwen, 2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC5573220/)) supplies bounded comparators, not independent establishment of CF. Evaluate Cytotrophics, BECS, Excreta Diagnostics and Entroresilience together while preserving the distinct measurements and validation requirements of each.
+
 ## 2. The measurement is not the realization
 
 A bomb calorimeter measures energy released as heat during complete combustion under specified conditions. That is a valid physical measurement. It is not, by itself, a measurement of intestinal absorption, microbial transformation, molecular incorporation, tissue-specific utilization, endocrine signaling, or net metabolic energy. The calorie remains a unit of energy; it is not an assertion that every food has identical biological effects.

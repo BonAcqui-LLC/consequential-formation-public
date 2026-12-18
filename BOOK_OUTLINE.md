@@ -1,6 +1,6 @@
 # The Consequential Formation Reference
 
-## Editorial version 0.22 — December 18, 2026
+## Editorial version 0.23 — December 18, 2026
 
 The reference follows how encounters change the conditions of later formation. Its 12 volumes and 72 stable chapters are editorial groupings. Read across them to follow the same question from physical observation through material experiments, engineering and governance. The proposed universal law retains its [foundational status and evidence obligations](FOUNDATIONAL_LAW_CONSEQUENTIAL_FORMATION.md). The [research status ledger](RESEARCH_STATUS.md) distinguishes measurements, interpretations, working hypotheses and speculative extensions.
 
@@ -18,6 +18,18 @@ The reference follows how encounters change the conditions of later formation. I
 - [XII · Open investigations](#volume-xii--the-unfinished-reconstruction)
 
 Read [Architecture in Suspension](#chapter-57--engineered-synapses-and-morphological-computing) with the [impression fold](#chapter-09--morphology-as-manifestation-and-participating-condition), [capability-derived language](#chapter-65--language-categories-exosemy-and-physical-meaning), [experimental program](#chapter-70--the-experimental-program-what-to-build-and-measure) and [continuous transmission](#chapter-72--formation-is-ongoing-the-open-wall).
+
+## Governing principle — CF medical research and physical causality (December 18, 2026)
+
+**Governing principle for CF medical research — founder-approved December 18, 2026**
+
+> No classification, however accurate, shall be permitted to terminate an investigation into physical causality. Where a mechanism remains unknown, we shall record our ignorance rather than confer explanatory authority upon an abstraction.
+
+**The abstraction belongs to the investigator. The condition belongs to the formation.**
+
+This is an investigative obligation, not a requirement to defer effective treatment until all mechanisms are known. Preserve diagnostic classifications, evidence-based interventions, documented uncertainty and existing safety safeguards as useful operations; none is exempt from further causal investigation. Do not assume a metaphysical disconnect between thought, environment and physiology; test physical mediators without denying the reality of psychological experience or treating an unresolved mechanism as evidence of a separate realm. Cellular nutrition treats host cells and associated microbial populations as both functional constituents and participants in the larger organism's continuation. Follow their selective exchanges, mutual dependencies, inherited conditions, prior injury, regulatory responses, retained consequences and changing environmental constraints. Compare contribution to the whole and local persistence, including protective responses that become harmful under prolonged or altered recruitment. No diagnosis, treatment or universal causal pathway is established by this principle.
+
+[Research treatment and implementation obligations](research/continuity/2026-12-18-cytotrophics-calorimetry-and-metabolic-reconstruction.md#11-cellular-nutrition-and-uninterrupted-medical-causality); also see Chapters 6, 40–41, 43–54 and 67–70.
 
 ## December 18, 2026 — Synaptient concordance, public challenges and curative reconstruction
 
@@ -401,6 +413,8 @@ Developmental Exchange Reconstruction asks which coupled exchange relations are 
 
 **Cytotrophics program.** Pyrolysis audits the scope of combustion-derived proxies; Cytotrophics investigates multivariate cellular requirements and phenotypes; Excreta Diagnostics investigates molecular outputs and their limits in causal inference; BECS studies coupled bioelectric and chemical signaling. Milk Signal Architecture, The Missing Transfer and HCS–STP remain specific research tracks with distinct evidence and safety requirements. Preserve sanitation benefits, clinical guidance and consent/privacy protections. [Detailed research commission](research/continuity/2026-12-18-cytotrophics-calorimetry-and-metabolic-reconstruction.md).
 
+**Cellular nutrition and continuation.** Investigate constituent populations as nested, mutually dependent participants; trace material requirements, signaling, admissibility, exchange, retention and downstream responses. Apply the [governing principle for CF medical research](#governing-principle--cf-medical-research-and-physical-causality-december-18-2026) without displacing validated diagnosis or care.
+
 ### Chapter 42 — Life, Death, Decay, and Transformation Reconsidered
 
 Track decay as continued transformation of constituents and relationships. Compare failed continuation of an organization, retained effects in its surroundings and material recruitment by later formations. Dormancy, relinquishment, repair and destructive arrest require separate measures of recoverability.
@@ -586,6 +600,8 @@ Start with bounded material tests of tipping, suspended organization and recover
 **Continuous transmission and celestial continuation.** Investigate uninterrupted physical realization through displacement and development, with no required individual identity, predefined destination or terminal reconstruction. Increasing molecular or particulate participation might allow more formative capability while constraining propagation. Compare structured electromagnetic and matter–field cases, and acoustic tests within a medium. Lichtenberg figures and ball lightning supply distinct leads for retained branching and mobile localized organization. One-way external inscription could coexist with reciprocal local interaction. Test continuity through constituent exchange, local energy recruitment and changing conditions before considering source-to-source or stellar continuation. This is a speculative direction. Ethical prerequisites include equitable terrestrial conditions and non-destructive exploration under uncertainty.
 
 ## Revision history
+
+- **December 18, 2026 (0.23):** Founder approved the CF medical research governing principle and maxim verbatim; foregrounded cellular nutrition, nested constituency and uninterrupted physical causality. Linked the Cytotrophics dossier. No changes to chapter numbering, clinical guidance or evidence status.
 
 - **December 18, 2026 (0.22):** Reconciled all 35 Synaptient articles, public campaign beginning Find Artificial, Entroresilience and Anti-Illogical, explicit priority for Cytotrophics calorimetry and metabolic harm audit. [Project concordance](research/continuity/2026-12-18-synaptient-public-challenges-and-project-convergence.md); [Cytotrophics research dossier](research/continuity/2026-12-18-cytotrophics-calorimetry-and-metabolic-reconstruction.md). Preserved chapter identifiers, evidence distinctions and prior material. No new physical or clinical validation.
 
