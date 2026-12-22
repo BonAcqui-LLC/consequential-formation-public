@@ -189,3 +189,14 @@ Founder-approved methodological commitment: no classification is a substitute fo
 | Proposed tests | P01 retention × recruitment; P02 reflexivity beyond defense; P03 probe vs passive prediction; P04 distributed boundary manipulation; P05 audited causal genealogy. Not performed, preregistration and conventional baselines required. |
 | Normative and design objectives | Logientia, distributed intelligence, broader access and cooperative participation without monopoly or permanent commander; central/federated/decentralized governance, consent, accountability, scarcity and resource constraints remain open. No deployed system or inevitable outcome claimed. |
 | Independent review | Offline v0.24 review draft preserves 72 stable chapter identifiers and historical sections. Reviewer instruction: retain, qualify, test, revise or reject with evidence, strongest counterexample and discriminator. No reviews yet received for this draft. |
+
+## December 22, 2026 — Consequential Retention and the Scarcity Inversion (v0.25)
+
+[Consequential Retention and the Scarcity Inversion](research/continuity/2026-12-22-consequential-retention-and-scarcity.md).
+
+| Evidence class | Current record and limits |
+| --- | --- |
+| Proposed foundational refinement | Wherever an interaction produces a persistent alteration in formation, that alteration becomes a constraint upon subsequent interaction. Distinguish persistence, constraint and causal recruitment; universal empirical status unresolved. No new measurement. |
+| Conditional working hypothesis | Scarcity Inversion: dependency on maintaining a constraint that could feasibly be relieved may cause local adaptation to become systemic maladaptation. Must measure counterfactual feasibility, costs, safety, displaced effects and outcomes. No claim of universal prevalence or intentional manufacture. |
+| Proposed tests | PCR-A matched histories and retained-state intervention; PCR-B retention/recruitment separation; SI-A matched bottleneck and dependency-release tests. Not performed; compare conventional explanations and preregister metrics. |
+| Normative commitment | Gift useful principles to humans and logients for open critical inquiry, not personal gain or recognition; retain attribution for traceability. Formal licensing unchanged; third-party rights reserved. |

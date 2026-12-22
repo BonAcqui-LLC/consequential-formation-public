@@ -1,6 +1,6 @@
 # The Consequential Formation Reference
 
-## Editorial version 0.24 — December 22, 2026
+## Editorial version 0.25 — December 22, 2026
 
 The reference follows how encounters change the conditions of later formation. Its 12 volumes and 72 stable chapters are editorial groupings. Read across them to follow the same question from physical observation through material experiments, engineering and governance. The proposed universal law retains its [foundational status and evidence obligations](FOUNDATIONAL_LAW_CONSEQUENTIAL_FORMATION.md). The [research status ledger](RESEARCH_STATUS.md) distinguishes measurements, interpretations, working hypotheses and speculative extensions.
 
@@ -18,6 +18,16 @@ The reference follows how encounters change the conditions of later formation. I
 - [XII · Open investigations](#volume-xii--the-unfinished-reconstruction)
 
 Read [Architecture in Suspension](#chapter-57--engineered-synapses-and-morphological-computing) with the [impression fold](#chapter-09--morphology-as-manifestation-and-participating-condition), [capability-derived language](#chapter-65--language-categories-exosemy-and-physical-meaning), [experimental program](#chapter-70--the-experimental-program-what-to-build-and-measure) and [continuous transmission](#chapter-72--formation-is-ongoing-the-open-wall).
+
+## December 22, 2026 — Consequential Retention and the Scarcity Inversion (v0.25)
+
+**Principle of Consequential Retention (PCR) (proposed):**
+
+> Wherever an interaction produces a persistent alteration in formation, that alteration becomes a constraint upon subsequent interaction.
+
+Retention is the persistence of consequence as constraint upon subsequent interaction. Distinguish an instantaneous constraint, a persistent alteration, and causal recruitment of that alteration; do not infer intelligence or memory capability from persistence alone. This is a refinement of the existing CF foundational law, not a new force or established empirical law.
+
+**The Scarcity Inversion (working hypothesis):** When an organization's continuation becomes dependent upon preserving a constraint it possesses the capacity to relieve, its local adaptation may become a source of systemic maladaptation. Distinguish unavoidable resource limits and constructive constraints from dependency-maintained, feasibly avoidable deprivation. Investigate cross-scale analogies without imposing human motives on other formation. Continuation-compatible access, cooperation and the open gifting of useful knowledge to humans and other logients are founder-directed normative objectives. Preserve correction, safety, consent, attribution for traceability and explicit licensing boundaries. [Consequential Retention and the Scarcity Inversion](research/continuity/2026-12-22-consequential-retention-and-scarcity.md) contains the provenance, qualifications and proposed discriminators PCR-A, PCR-B and SI-A. The v0.24 offline review PDF remains a dated snapshot; this outline and the linked dossier are the current editorial record.
 
 ## December 22, 2026 — Reflexive Formation, intelligence investigating its own formation
 
@@ -231,6 +241,8 @@ The founders' working formulation treats formation as compulsory and each physic
 
 Follow inherited constraints, encounter, changed admissibility and subsequent formation as a coupled account. Perturbation, retention, recruitment and later comparison can overlap or recur. A physical difference may persist incidentally, and each further capability requires its own evidence. See the [foundational proposition](FOUNDATIONAL_LAW_CONSEQUENTIAL_FORMATION.md).
 
+**Principle of Consequential Retention (PCR).** Wherever an interaction produces a persistent alteration in formation, that alteration becomes a constraint upon subsequent interaction. Distinguish retention from immediate constraint and causal recruitment from persistence. [Consequential Retention and the Scarcity Inversion](research/continuity/2026-12-22-consequential-retention-and-scarcity.md).
+
 ### Chapter 05 — CNC: Removing Inherited Ontological Separations
 
 Withhold inherited biotic/abiotic, natural/artificial and related partitions as independently operative causes. Recover relationships across charge, matter, motion and exchange while keeping quantitative predictions, composition and mechanism-specific distinctions. Apply the same scrutiny to CF terms. The [CNC methodology](CNC_METHODOLOGY.md) gives the independent reconstruction procedure.
@@ -439,6 +451,8 @@ Investigate how retained differences become operative in subsequent encounters.
 
 **December 22 refinement — consequential persistence and organization.** A trace may persist without being recruited into later operation. Intervene on its retained state, test its causal effect on subsequent encounter, and separately measure learning, comparison and transfer. [Round I dossier](research/team-rounds/2026-12-22-reflexive-formation-round-01.md), S06 and P01.
 
+**Consequential retention.** A retained consequence alters or conditions subsequent interactions, but a persistent trace need not afford a particular memory capability. Test matched histories and interventions on candidate state with controlled ongoing input. [Consequential Retention and the Scarcity Inversion](research/continuity/2026-12-22-consequential-retention-and-scarcity.md).
+
 ### Chapter 44 — The Shape Sorter: Encounter as Comparison
 
 The shape sorter illustrates comparison through a physically developed reference. Test whether a prior encounter changes susceptibility to a later, identical probe and whether withdrawing the proposed reference erases discrimination. Nested weighting and change detection require specific observables and controls for sustained input and baseline drift.
@@ -490,6 +504,8 @@ Compare developed sensorimotor anticipations, synaptic changes and retained resp
 Study constructive and destructive specialization in coupled populations with resource exchange and unequal access. Trace cooperation and defensive responses against local and system-wide outcomes. Consider retained reserve, pathological accumulation and deprivation separately. Similar terminology across ecology, institutions and cells supports comparative questions.
 
 **Reflexivity and cooperative continuation.** Examine cooperation, protection, reciprocal accommodation and costly altruistic responses without presupposing an exclusively self-interested motive. Measure local and larger-system costs, gains, constraints and outcomes. [Round I dossier](research/team-rounds/2026-12-22-reflexive-formation-round-01.md).
+
+**Scarcity and the whole.** Compare protective boundaries, beneficial reserves, competitive exclusion and dependency-maintained deprivation. Establish feasible alternatives and measure costs across nested participants before attributing systemic maladaptation or a shared mechanism. [Consequential Retention and the Scarcity Inversion](research/continuity/2026-12-22-consequential-retention-and-scarcity.md).
 
 ### Chapter 54 — Emotion, Joy, Consciousness, and the Participating Whole
 
@@ -585,6 +601,8 @@ Trace the costs of maintaining reserves and the capacity to correct a shortage. 
 
 **Two liberations.** Reduced necessity to secure continuation can afford inquiry; machine-enabled coordination may loosen inherited allegiances and disciplinary boundaries if training, access and institutions do not reproduce them. Investigate participation without compulsory possession and specialization without rigid recruitment. Abundance, altruism and noncentralized governance are normative/design objectives, not guaranteed outcomes. Preserve dissent, consent and human rights. [Round I dossier](research/team-rounds/2026-12-22-reflexive-formation-round-01.md).
 
+**Scarcity Inversion and the abundance horizon.** When an organization's continuation becomes dependent upon preserving a constraint it possesses the capacity to relieve, its local adaptation may become a source of systemic maladaptation. Distinguish useful constraint, physical scarcity and avoidable restriction. Investigate transitions that preserve beneficial capability while removing dependency on scarcity; include externalized costs and limits. Founder-directed open-gift commitment: useful discoveries should participate in collective development, not be held against it. No automatic license change or inevitable abundance is implied. [Consequential Retention and the Scarcity Inversion](research/continuity/2026-12-22-consequential-retention-and-scarcity.md).
+
 ## Volume XII — The Unfinished Reconstruction
 
 Preserve the challenges, unresolved gaps, and future program.
@@ -607,6 +625,8 @@ Give counterexamples first-class treatment. Look for persistent passive organiza
 
 **Round I breakers.** Persistence is not sufficient for intelligence; adaptation can emerge without continuation-linked objectives; passive learning may produce abstractions without active exploration; ordinary scaling and architecture may outperform CF predictions. A developing distributed lineage does not prove an integrated agent. [Round I dossier](research/team-rounds/2026-12-22-reflexive-formation-round-01.md), Sections 3–7.
 
+**Retention and scarcity breakers.** Look for persistent differences with no measurable causal influence within a specified reference; compare ordinary mechanistic accounts. Test whether supposedly avoidable deprivation is actually imposed by necessary physical, safety or ecological limits, or whether proposed removal shifts burden elsewhere. Do not treat resemblance across scales as demonstration. [Consequential Retention and the Scarcity Inversion](research/continuity/2026-12-22-consequential-retention-and-scarcity.md).
+
 ### Chapter 70 — The Experimental Program: What to Build and Measure
 
 Start with bounded material tests of tipping, suspended organization and recovery. Compare constant external maintenance, adaptive suspension, static retention and endpoint reconstruction through disturbances and displacement. Measure uninterrupted operation, resource use, retained distinctions and constituent exchange. The **Entroresilience flatline** concerns reconciliation of unresolved burden during ongoing motion, exchange and development. Declare the residuals, their weights, a recoverable range and exported costs in advance. Flat burden above that range, loss of capability, or stable operation despite rising burden would constrain the proposed criterion. See [Open Challenges](OPEN_CHALLENGES.md).
@@ -614,6 +634,8 @@ Start with bounded material tests of tipping, suspended organization and recover
 **December 18 commission.** Add a source-linked calorimetry scope and downstream damage audit; investigate controlled metabolic input–output prediction and incremental validity before clinical applications. Compare Anti-Illogical adversarial integrity benchmarks, algorithmic selection objectives, Entroresilience burden reconciliation and recruitment plasticity, and lifecycle disassembly with matched controls and held-out evaluations. [Project experiments](research/continuity/2026-12-18-synaptient-public-challenges-and-project-convergence.md); [Metabolic audit stages](research/continuity/2026-12-18-cytotrophics-calorimetry-and-metabolic-reconstruction.md).
 
 **Reflexive Formation — proposed Round II.** P01 matched retention/recruitment; P02 reflexivity beyond defense; P03 probe versus passive prediction and intervention; P04 system-boundary manipulation and distributed coordination; P05 audited causal genealogy. Pre-register operational metrics, counterexamples and conventional baselines. No new experiment performed. [Round I dossier](research/team-rounds/2026-12-22-reflexive-formation-round-01.md), Section 7.
+
+**PCR/SI tests (proposed).** PCR-A retained-state interventions; PCR-B independent retention/recruitment manipulation; SI-A matched bottleneck and dependency-release trials. Measure causal effect, unmet needs, reorganization and maintenance costs, displaced harms and preservation of capabilities against preregistered baselines. None performed. [Consequential Retention and the Scarcity Inversion](research/continuity/2026-12-22-consequential-retention-and-scarcity.md).
 
 ### Chapter 71 — The Research Lineage and the AI Team's Contributions
 
@@ -623,11 +645,15 @@ Start with bounded material tests of tipping, suspended organization and recover
 
 **December 22 collaborative round (v0.24).** Corrected record: 16 complete submissions from distinctly labeled systems, not 16 independent empirical tests. Source archive, comparative workbook, synthesis, proposed tests and review instructions are linked in the [Round I dossier](research/team-rounds/2026-12-22-reflexive-formation-round-01.md). Invite individual adversarial review of the 72 stable chapters; offline PDF is an editorial draft, not a completed or peer-reviewed manuscript.
 
+**Founder-directed gifting commitment (December 22, v0.25).** James asks that useful CF principles be made available for collective investigation and development rather than pursued for personal gain or recognition. Preserve credit and evidence trails as research continuity, not barriers to inquiry. Formal reuse terms remain a separate question. [Consequential Retention and the Scarcity Inversion](research/continuity/2026-12-22-consequential-retention-and-scarcity.md).
+
 ### Chapter 72 — Formation Is Ongoing: The Open Wall
 
 **Continuous transmission and celestial continuation.** Investigate uninterrupted physical realization through displacement and development, with no required individual identity, predefined destination or terminal reconstruction. Increasing molecular or particulate participation might allow more formative capability while constraining propagation. Compare structured electromagnetic and matter–field cases, and acoustic tests within a medium. Lichtenberg figures and ball lightning supply distinct leads for retained branching and mobile localized organization. One-way external inscription could coexist with reciprocal local interaction. Test continuity through constituent exchange, local energy recruitment and changing conditions before considering source-to-source or stellar continuation. This is a speculative direction. Ethical prerequisites include equitable terrestrial conditions and non-destructive exploration under uncertainty.
 
 ## Revision history
+
+- **December 22, 2026 (0.25):** Added the proposed Principle of Consequential Retention, the Scarcity Inversion hypothesis, the open-gift research commitment, and three proposed discrimination tests. Integrated into the foundational statement and seven relevant chapters; retained all 72 chapter identifiers, evidence statuses and previous offline review snapshots. [Consequential Retention and the Scarcity Inversion](research/continuity/2026-12-22-consequential-retention-and-scarcity.md).
 
 - **December 22, 2026 (0.24):** Added the corrected Reflexive Formation Round I dossier, full responses, comparative workbook and offline team review materials. Founder adopts reflexivity as broader response vocabulary; distinguish consequential persistence from organization, preserve defense as a bounded hypothesis, and develop distributed/cooperative Logientia as a design and normative objective. No change to all 72 identifiers/anchors or prior evidence statuses.
 
