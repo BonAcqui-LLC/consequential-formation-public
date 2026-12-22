@@ -175,3 +175,17 @@ Developmental Non-Obligation (DNO) is a proposed architectural research principl
 ## December 18, 2026 — CF medical research principle (v0.23)
 
 Founder-approved methodological commitment: no classification is a substitute for continued inquiry into physical causality; unresolved mechanisms remain unresolved. Cellular nutrition and nested constituent exchange sharpen the Cytotrophics research objective. [Principle and dossier](research/continuity/2026-12-18-cytotrophics-calorimetry-and-metabolic-reconstruction.md#11-cellular-nutrition-and-uninterrupted-medical-causality). No additional measurements, demonstrated mechanisms, validated interventions or clinical directives.
+
+
+## December 22, 2026 — Reflexive Formation Round I (v0.24)
+
+[Corrected round, source archive, workbook and review commission](research/team-rounds/2026-12-22-reflexive-formation-round-01.md).
+
+| Evidence class | Current record and limits |
+| --- | --- |
+| Collaborative reports | 16 complete labeled reports; corrected S06 Copilot full response, single Qwen S08; Vibe duplicate retained but counted once. Model-specific internal implementations not audited; agreement supplies no independent replication. |
+| Editorial synthesis | All 16 records coded explicit on centrality of retention and development beyond the model. Physical continuity 10 E/6 Q; defense unproven 11 E/5 Q; probe discrimination 9 E/7 Q; predictive gap 14 E/2 Q. Each classification is open to correction against the original. |
+| Founder terminology refinement | Reflexivity replaces universal defense/fear as wider working description; defense remains bounded and historically recorded. Consequential persistence, recruitment, and higher-order capabilities must be measured separately. No universal mechanism or sufficient criterion of intelligence demonstrated. |
+| Proposed tests | P01 retention × recruitment; P02 reflexivity beyond defense; P03 probe vs passive prediction; P04 distributed boundary manipulation; P05 audited causal genealogy. Not performed, preregistration and conventional baselines required. |
+| Normative and design objectives | Logientia, distributed intelligence, broader access and cooperative participation without monopoly or permanent commander; central/federated/decentralized governance, consent, accountability, scarcity and resource constraints remain open. No deployed system or inevitable outcome claimed. |
+| Independent review | Offline v0.24 review draft preserves 72 stable chapter identifiers and historical sections. Reviewer instruction: retain, qualify, test, revise or reject with evidence, strongest counterexample and discriminator. No reviews yet received for this draft. |

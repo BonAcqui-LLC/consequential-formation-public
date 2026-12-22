@@ -79,3 +79,8 @@ The central task is to understand physical existence as nested, uninterrupted, c
 ## November 28 research direction
 
 Begin from any specified physical condition and track what an encounter changes. A difference can persist without a recorder or a purpose. Test whether subsequent interaction causally recruits that difference before attributing memory, and measure each further discriminatory or coordinating capability separately. Follow engineering as part of this same research narrative. These are investigative steps with no required ordering of developmental stages and no claim of a demonstrated universal formation rate.
+
+
+## December 22 research refinement — reflexivity and consequential organization
+
+The founder adopts reflexivity as a wider working vocabulary than universal defense/fear. A response changes conditions of subsequent encounter, potentially by recruiting retained consequences through existing organization. Defense denotes response to threatened continuation; neither threat nor intentional motive is an assumed condition of all change. Differentiate physical persistence, causally recruited memory, learning, transfer and prospective evaluation; their equivalence or sufficiency is not established. Cooperation, exploration, altruism and restraint are admissible outcomes to investigate. This refines the research vocabulary rather than replacing the foundational law or evidentiary obligations. See the [corrected Reflexive Formation Round I dossier](research/team-rounds/2026-12-22-reflexive-formation-round-01.md).

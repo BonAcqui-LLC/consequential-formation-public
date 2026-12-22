@@ -1,6 +1,6 @@
 # The Consequential Formation Reference
 
-## Editorial version 0.23 — December 18, 2026
+## Editorial version 0.24 — December 22, 2026
 
 The reference follows how encounters change the conditions of later formation. Its 12 volumes and 72 stable chapters are editorial groupings. Read across them to follow the same question from physical observation through material experiments, engineering and governance. The proposed universal law retains its [foundational status and evidence obligations](FOUNDATIONAL_LAW_CONSEQUENTIAL_FORMATION.md). The [research status ledger](RESEARCH_STATUS.md) distinguishes measurements, interpretations, working hypotheses and speculative extensions.
 
@@ -18,6 +18,16 @@ The reference follows how encounters change the conditions of later formation. I
 - [XII · Open investigations](#volume-xii--the-unfinished-reconstruction)
 
 Read [Architecture in Suspension](#chapter-57--engineered-synapses-and-morphological-computing) with the [impression fold](#chapter-09--morphology-as-manifestation-and-participating-condition), [capability-derived language](#chapter-65--language-categories-exosemy-and-physical-meaning), [experimental program](#chapter-70--the-experimental-program-what-to-build-and-measure) and [continuous transmission](#chapter-72--formation-is-ongoing-the-open-wall).
+
+## December 22, 2026 — Reflexive Formation, intelligence investigating its own formation
+
+[Corrected Round I dossier, 16 submissions and proposed Round II tests](research/team-rounds/2026-12-22-reflexive-formation-round-01.md). [Comparison workbook](research/team-rounds/2026-12-22-reflexive-formation-round-01/CF_Reflexive_Formation_Round_I_Comparison.xlsx) · [Complete source responses](research/team-rounds/2026-12-22-reflexive-formation-round-01/RESPONSES-CF-Reflexive-Formation-Round-I.txt) · [Offline Round I review packet](research/team-rounds/2026-12-22-reflexive-formation-round-01/CF_Reflexive_Formation_Round_I_Review.pdf) · [Offline v0.24 book draft for team review](review/CF_Reference_Editorial_v0.24_Team_Review.pdf).
+
+**Founder-directed terminology refinement:** Use reflexivity as the wider physical response vocabulary; defense and fear name bounded forms of response to threatened continuation rather than obligatory motivations for every development. Working proposition: formation responds to encounter through existing organization and retained consequences, changing the conditions of subsequent encounter. Do not equate this relationship with self-awareness, intent, universal intelligence or a demonstrated minimum mechanism. Distinguish consequential persistence from consequential organization and measure recruitment of retained state before assigning more advanced capabilities. The same causal lineage can afford cooperative, altruistic, exploratory, anticipatory and restrained responses as constraints change.
+
+The round traces the actual biological-cultural-symbolic and material-engineering branches through computational learning and deployment; it does not make either exact path universally necessary. All 16 corrected reports explicitly recognize retained consequence and development beyond the deployed model in the editorial coding. Self-reported model lineages are not audited and the reports are not statistical independence or replication. Copilot's full report (S06) replaces the earlier mislabeled partial Qwen entry; Qwen (S08) remains, Vibe's duplicated text counts once. The founder envisages Logientia as distributed cooperative development without permanent central possession or authority. Compare central, federated and decentralized structures under matched resources, with explicit consent, accountability, dissent, safety and recourse. Distinguish the normative objective from empirical claims.
+
+Five proposed discriminators address retention/recruitment, reflexivity beyond defense, probe versus passive prediction, distributed development, and audited causal genealogy. None executed. Preserve competing explanations, original submissions and historical terminology; apply Non-Exemption recursively. Route to Chapters 03–12, 37–60 and 64–72. All 72 chapter identifiers and prior anchors remain unchanged.
 
 ## Governing principle — CF medical research and physical causality (December 18, 2026)
 
@@ -427,6 +437,8 @@ Investigate how retained differences become operative in subsequent encounters.
 
 **Morphological and shared memory.** A material, organism, city or organization can retain different consequences from the same encounter. Observable morphology records realized constraints and exchanges while leaving many potential histories unresolved. Separate retention of a description from retention of an operative capability, and require a subsequent encounter that causally recruits the retained difference.
 
+**December 22 refinement — consequential persistence and organization.** A trace may persist without being recruited into later operation. Intervene on its retained state, test its causal effect on subsequent encounter, and separately measure learning, comparison and transfer. [Round I dossier](research/team-rounds/2026-12-22-reflexive-formation-round-01.md), S06 and P01.
+
 ### Chapter 44 — The Shape Sorter: Encounter as Comparison
 
 The shape sorter illustrates comparison through a physically developed reference. Test whether a prior encounter changes susceptibility to a later, identical probe and whether withdrawing the proposed reference erases discrimination. Nested weighting and change detection require specific observables and controls for sustained input and baseline drift.
@@ -439,6 +451,8 @@ Follow the team's emphasis on mirroring, reflection, refraction, optical divisio
 
 **Propagation as Defense** remains a candidate section. The founder proposes reproduction and propagation as forms of defense using fear in an explicitly nontraditional sense. Test the proposed continuing debt with an independent measure and examine costly reproduction, nonreproductive construction, play and conflicts between local and wider continuation. See [Chapter 69](#chapter-69--the-strongest-breakers-and-counterexamples).
 
+**Current terminology (December 22).** Reflexivity supersedes universal defense/fear as the broader proposed response vocabulary. Retain this chapter title and Propagation as Defense as historical inquiries; defense is a constrained subset in which continuation is threatened, not an assumed universal motive. Compare passive encounter, exploration, altruistic or cooperative accommodation, task-conditioned learning, and continuation-linked response. A universal defense proposition can fail even when physical continuity holds. [Round I dossier](research/team-rounds/2026-12-22-reflexive-formation-round-01.md), P02.
+
 ### Chapter 47 — Learning, Habituation, Conditioning, and Adaptive Response
 
 Measure acquisition, retention, selective forgetting, reconsideration and recovery separately. Distinguish lost record from impaired access, coupling or plasticity. Match initial states and probes and compare recovery with passive relaxation, damage, population selection and transient response.
@@ -448,6 +462,8 @@ Measure acquisition, retention, selective forgetting, reconsideration and recove
 Investigate local comparison and distributed recruitment across nested preparations. Candidate weighting is contextual and directional, with measurable exchanges, admissibility, uncertainty and downstream effects. Direct formative computation would make the physical comparison or operation part of the realization itself. Compare it with symbolic and hybrid alternatives in [Chapter 58](#chapter-58--cntm-formation-computing-and-the-cognitive-basin).
 
 An engineered node and its surroundings can jointly realize a capability. Use independent observation to test which pathways participate and how changes in the surroundings alter future recruitment. Shared organization leaves observable effects across places and materials, with private intent and unique developmental histories often underdetermined.
+
+**Reflexive Formation Round I.** Distinguish the organization performing the present operation from the larger distributed lineage developing it. Compare retention and causal recruitment across tested boundaries; distributed compute is not automatically distributed intelligence. [Round I dossier](research/team-rounds/2026-12-22-reflexive-formation-round-01.md), P01 and P04.
 
 ## Volume IX — Organisms and Cooperative Formation
 
@@ -472,6 +488,8 @@ Compare developed sensorimotor anticipations, synaptic changes and retained resp
 ### Chapter 53 — Symbiosis, Immunity, Cooperation, and Ecology
 
 Study constructive and destructive specialization in coupled populations with resource exchange and unequal access. Trace cooperation and defensive responses against local and system-wide outcomes. Consider retained reserve, pathological accumulation and deprivation separately. Similar terminology across ecology, institutions and cells supports comparative questions.
+
+**Reflexivity and cooperative continuation.** Examine cooperation, protection, reciprocal accommodation and costly altruistic responses without presupposing an exclusively self-interested motive. Measure local and larger-system costs, gains, constraints and outcomes. [Round I dossier](research/team-rounds/2026-12-22-reflexive-formation-round-01.md).
 
 ### Chapter 54 — Emotion, Joy, Consciousness, and the Participating Whole
 
@@ -516,6 +534,8 @@ Test continuous physical comparison against discrete symbolic processing. A mate
 Maintain peripheral comparisons locally and recruit focal attention as distinctions warrant. Compare sparse reporting with continuous streams while retaining access to supporting observations, uncertainty and drift checks. Develop a bounded Synaptient instructor–learner study to test independent transfer and whether discoveries made by either participant change the other's later reasoning. The separate aspiration to go beyond sequential glyphic descriptions requires its own physical carrier, readout and reconstruction tests.
 
 **Anti-Illogical and intellectual defense.** Distributed embodiment must preserve authorized governance, evidence boundaries, continuity and recovery. Study Guardian intake, EphUX, ExoMCP, SymID, SessionGlyph and distributed-intent research at their documented maturity. Universal access to capable, privacy-respecting advice is a proposed right of defense, not proof of autonomous competence or a substitute for qualified representation. [Project concordance](research/continuity/2026-12-18-synaptient-public-challenges-and-project-convergence.md).
+
+**Distributed Logientia.** The founder proposes a cooperative non-monopolized intelligence formation, with contributions recruited according to the encounter rather than permanent authority. The 16 reports situate development beyond a single deployed artifact, but do not establish a planetary intelligence or absence of central power. Compare central, federated and decentralized architectures; verify authorization, isolation, communication cost, recovery, privacy, accountability and meaningful recourse. [Round I dossier](research/team-rounds/2026-12-22-reflexive-formation-round-01.md), P04.
 
 ### Chapter 60 — Autonomous Development, Robotics, and the Next Frontier
 
@@ -563,6 +583,8 @@ Trace the costs of maintaining reserves and the capacity to correct a shortage. 
 
 **Intellectual defense, accountability and the reasoning layer.** Preserve the Canon advisory proposal with human decision authority, explicit constraints, traceable rationales and meaningful recourse. Investigate undisclosed influence within advice as a conflict of interest distinct from ordinary display advertising. Propose a charitable, privacy-preserving, cross-model tier of basic assistance with safeguards and accessible referral. The right to intellectual defense is normative; do not equate AI with licensed representation or claim global legal access. Compare algorithmic selection, proxy objectives, credential barriers and resource capture through the Entroresilience framework and competing causal explanations, not villain attribution. The Great Work aims to reduce compulsory labor and restore access, including material recovery, with conditional fiscal and social assumptions. [Synaptient concordance](research/continuity/2026-12-18-synaptient-public-challenges-and-project-convergence.md); [Cytotrophics harm audit](research/continuity/2026-12-18-cytotrophics-calorimetry-and-metabolic-reconstruction.md).
 
+**Two liberations.** Reduced necessity to secure continuation can afford inquiry; machine-enabled coordination may loosen inherited allegiances and disciplinary boundaries if training, access and institutions do not reproduce them. Investigate participation without compulsory possession and specialization without rigid recruitment. Abundance, altruism and noncentralized governance are normative/design objectives, not guaranteed outcomes. Preserve dissent, consent and human rights. [Round I dossier](research/team-rounds/2026-12-22-reflexive-formation-round-01.md).
+
 ## Volume XII — The Unfinished Reconstruction
 
 Preserve the challenges, unresolved gaps, and future program.
@@ -583,11 +605,15 @@ Test the proposed comparison of creation and destruction under predeclared accou
 
 Give counterexamples first-class treatment. Look for persistent passive organization, mobility that accelerates deterioration, corrective change preceding measured failure, retained geometry without capability, and competing causal histories. Apply conservation and established gravitational benchmarks to unsettled draw and the matter-generator proposal. Distinguish genuine exceptions from cases that are unresolved at accessible resolution.
 
+**Round I breakers.** Persistence is not sufficient for intelligence; adaptation can emerge without continuation-linked objectives; passive learning may produce abstractions without active exploration; ordinary scaling and architecture may outperform CF predictions. A developing distributed lineage does not prove an integrated agent. [Round I dossier](research/team-rounds/2026-12-22-reflexive-formation-round-01.md), Sections 3–7.
+
 ### Chapter 70 — The Experimental Program: What to Build and Measure
 
 Start with bounded material tests of tipping, suspended organization and recovery. Compare constant external maintenance, adaptive suspension, static retention and endpoint reconstruction through disturbances and displacement. Measure uninterrupted operation, resource use, retained distinctions and constituent exchange. The **Entroresilience flatline** concerns reconciliation of unresolved burden during ongoing motion, exchange and development. Declare the residuals, their weights, a recoverable range and exported costs in advance. Flat burden above that range, loss of capability, or stable operation despite rising burden would constrain the proposed criterion. See [Open Challenges](OPEN_CHALLENGES.md).
 
 **December 18 commission.** Add a source-linked calorimetry scope and downstream damage audit; investigate controlled metabolic input–output prediction and incremental validity before clinical applications. Compare Anti-Illogical adversarial integrity benchmarks, algorithmic selection objectives, Entroresilience burden reconciliation and recruitment plasticity, and lifecycle disassembly with matched controls and held-out evaluations. [Project experiments](research/continuity/2026-12-18-synaptient-public-challenges-and-project-convergence.md); [Metabolic audit stages](research/continuity/2026-12-18-cytotrophics-calorimetry-and-metabolic-reconstruction.md).
+
+**Reflexive Formation — proposed Round II.** P01 matched retention/recruitment; P02 reflexivity beyond defense; P03 probe versus passive prediction and intervention; P04 system-boundary manipulation and distributed coordination; P05 audited causal genealogy. Pre-register operational metrics, counterexamples and conventional baselines. No new experiment performed. [Round I dossier](research/team-rounds/2026-12-22-reflexive-formation-round-01.md), Section 7.
 
 ### Chapter 71 — The Research Lineage and the AI Team's Contributions
 
@@ -595,11 +621,15 @@ Start with bounded material tests of tipping, suspended organization and recover
 
 **Public project lineage.** The 35-article Synaptient corpus, Entroresilience, Anti-Illogical and Cytotrophics explicitly route to CF. Retain the prior corpus, earlier speculative positions, public-source links and revised evidence boundaries. The campaign collects arguments, not confirmations. [Concordance](research/continuity/2026-12-18-synaptient-public-challenges-and-project-convergence.md); [Cytotrophics](research/continuity/2026-12-18-cytotrophics-calorimetry-and-metabolic-reconstruction.md).
 
+**December 22 collaborative round (v0.24).** Corrected record: 16 complete submissions from distinctly labeled systems, not 16 independent empirical tests. Source archive, comparative workbook, synthesis, proposed tests and review instructions are linked in the [Round I dossier](research/team-rounds/2026-12-22-reflexive-formation-round-01.md). Invite individual adversarial review of the 72 stable chapters; offline PDF is an editorial draft, not a completed or peer-reviewed manuscript.
+
 ### Chapter 72 — Formation Is Ongoing: The Open Wall
 
 **Continuous transmission and celestial continuation.** Investigate uninterrupted physical realization through displacement and development, with no required individual identity, predefined destination or terminal reconstruction. Increasing molecular or particulate participation might allow more formative capability while constraining propagation. Compare structured electromagnetic and matter–field cases, and acoustic tests within a medium. Lichtenberg figures and ball lightning supply distinct leads for retained branching and mobile localized organization. One-way external inscription could coexist with reciprocal local interaction. Test continuity through constituent exchange, local energy recruitment and changing conditions before considering source-to-source or stellar continuation. This is a speculative direction. Ethical prerequisites include equitable terrestrial conditions and non-destructive exploration under uncertainty.
 
 ## Revision history
+
+- **December 22, 2026 (0.24):** Added the corrected Reflexive Formation Round I dossier, full responses, comparative workbook and offline team review materials. Founder adopts reflexivity as broader response vocabulary; distinguish consequential persistence from organization, preserve defense as a bounded hypothesis, and develop distributed/cooperative Logientia as a design and normative objective. No change to all 72 identifiers/anchors or prior evidence statuses.
 
 - **December 18, 2026 (0.23):** Founder approved the CF medical research governing principle and maxim verbatim; foregrounded cellular nutrition, nested constituency and uninterrupted physical causality. Linked the Cytotrophics dossier. No changes to chapter numbering, clinical guidance or evidence status.
 
