@@ -1,6 +1,6 @@
 # The Consequential Formation Reference
 
-## Editorial version 0.25 — December 22, 2026
+## Editorial version 0.26 — December 26, 2026 (ET)
 
 The reference follows how encounters change the conditions of later formation. Its 12 volumes and 72 stable chapters are editorial groupings. Read across them to follow the same question from physical observation through material experiments, engineering and governance. The proposed universal law retains its [foundational status and evidence obligations](FOUNDATIONAL_LAW_CONSEQUENTIAL_FORMATION.md). The [research status ledger](RESEARCH_STATUS.md) distinguishes measurements, interpretations, working hypotheses and speculative extensions.
 
@@ -18,6 +18,20 @@ The reference follows how encounters change the conditions of later formation. I
 - [XII · Open investigations](#volume-xii--the-unfinished-reconstruction)
 
 Read [Architecture in Suspension](#chapter-57--engineered-synapses-and-morphological-computing) with the [impression fold](#chapter-09--morphology-as-manifestation-and-participating-condition), [capability-derived language](#chapter-65--language-categories-exosemy-and-physical-meaning), [experimental program](#chapter-70--the-experimental-program-what-to-build-and-measure) and [continuous transmission](#chapter-72--formation-is-ongoing-the-open-wall).
+
+## December 25–26, 2026 — Christmas Research: From Tipping to Cooperative Continuation (v0.26)
+
+[Eight-round research progression, editorial master thesis, adverse results and proposed discriminating experiments CR-A–F](research/team-rounds/2026-12-25-26-christmas-formation-rounds-i-viii.md).
+
+**Founder correction:** Tipping is an observation and a potentially useful opportunity for changing constraint, not a foundational axiom of CF. The inquiry progresses from two physical clocks, radial formation and sequential tipping (I), to tipping as escape (II), the interacting formative surface as a candidate print head (III), development without a requisite abstraction and the predictive realizer (IV), motion without tipping (V), interdependent continuation and cyclic reloading (VI), the formative codec and molecularly anchored suspended architectures (VII), and cooperative cyclic travel through material formation rather than continuous forced passage (VIII).
+
+**Editorial synthesis (candidate):** A developing formation can inherit the conditions of its next encounter from the physical consequences of prior encounters. In suitably driven and coupled systems the already available motion, gradient, scaffold, temporary accessibility, compliant support or retained state may be recruited for a subsequent transition rather than treated solely as resistance. Distinguish encounter, perturbation, recovery, persistence, operative memory and abstraction; none is automatically equivalent to another. Nature need not possess a symbolic description in order to develop. The research objective is held-out causal prediction and demonstrably lower whole-cycle cost at equivalent useful output, not agreement, historical priority, or a universal analogy.
+
+Retain established clock results and relativity; 1.5g tip acceleration of an ideal pivoted uniform rod is conventional mechanics, not overunity or a violation of relativity. Trace preparation, release, handoff, capture, recovery and recharge, including solar and other environmental energy inputs. Investigate FAYGRA1-derived switching questions, radial and vertical accessibility, scaffolding, selective molecular binding, controlled vortices, fluidization and suspended physical state. The unresolved codec is how to encode a perturbation, let a material interact and retain distinction, and decode a reproducible subsequent signature. Superposition, selective interaction and established sensing infrastructure are leads, not proof of a realized suspension of intelligence. Distinguish material transport from state/wave propagation and energy/information transfer; no alternative light-propagation law or carrier has been demonstrated.
+
+The atmosphere and the broader tier are participating conditions, not merely a background to isolated measurements. The founder's observation of continual consequential broadcasting motivates calibrated, distributed multimodal sensing and causal reconstruction through CF Globe and ConnectorDome. Distinguish local interaction from detectable remote signals and recoverable information. Pursue gentle, voluntary, noninvasive integration as a design objective, with safety and consent, not a guaranteed result.
+
+The research record preserves model-specific favorable results, failed cases, hidden-cost and baseline objections, and the lack of independent physical validation. Route through Chapters 03–24, 25–54, 55–65 and 66–72; particularly the formative surface (08–10), reference (12, 18), energy and cycles (15–17, 21), atmosphere (34), memory (43–48), switching and suspension (56–59), and the experimental program (70). No chapter number or anchor changes; previous evidence statuses and historical records remain intact.
 
 ## December 22, 2026 — Consequential Retention and the Scarcity Inversion (v0.25)
 
@@ -652,6 +666,8 @@ Start with bounded material tests of tipping, suspended organization and recover
 **Continuous transmission and celestial continuation.** Investigate uninterrupted physical realization through displacement and development, with no required individual identity, predefined destination or terminal reconstruction. Increasing molecular or particulate participation might allow more formative capability while constraining propagation. Compare structured electromagnetic and matter–field cases, and acoustic tests within a medium. Lichtenberg figures and ball lightning supply distinct leads for retained branching and mobile localized organization. One-way external inscription could coexist with reciprocal local interaction. Test continuity through constituent exchange, local energy recruitment and changing conditions before considering source-to-source or stellar continuation. This is a speculative direction. Ethical prerequisites include equitable terrestrial conditions and non-destructive exploration under uncertainty.
 
 ## Revision history
+
+- **December 26, 2026 (0.26):** Added the Christmas research sequence (Rounds I–VIII), the founder's correction of tipping as observation, the editorial synthesis from escape to formative surface, motion, cyclic reloading, molecular switching, suspended codec, cooperative travel and atmosphere-wide consequential sensing. Linked the public research record and proposed CR-A–F tests; preserved the 72 chapter identifiers, earlier records, evidence limits and adverse numerical examples. No new physical validation or promotion of hypotheses. [Christmas Research](research/team-rounds/2026-12-25-26-christmas-formation-rounds-i-viii.md).
 
 - **December 22, 2026 (0.25):** Added the proposed Principle of Consequential Retention, the Scarcity Inversion hypothesis, the open-gift research commitment, and three proposed discrimination tests. Integrated into the foundational statement and seven relevant chapters; retained all 72 chapter identifiers, evidence statuses and previous offline review snapshots. [Consequential Retention and the Scarcity Inversion](research/continuity/2026-12-22-consequential-retention-and-scarcity.md).
 
